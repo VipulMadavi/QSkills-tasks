@@ -1,0 +1,1461 @@
+Id,LotArea,YearBuilt,YearRemodeled,BedRooms,BathRooms,GrLivArea,TotalSqFt,Basement,GarageSpaces,PoolArea,YearSold,Neighborhood,HouseStyle,OverallQuality,Condition,GarageType,RoofType,HasFireplace,HasPatio,SalePrice
+1,17095,1979,1958,4,3.0,953,3633,1315.0,2.0,0.0,2021,Historic,Victorian,Good,Good,Detached,Slate,Yes,Yes,466798
+2,2160,1973,2013,4,3.0,4248,1298,848.0,1.0,500.0,2022,Suburb,Victorian,Excellent,Average,Attached,Wood Shake,Yes,Yes,768189
+3,39458,1969,1982,2,4.0,3885,2023,1879.0,2.0,0.0,2019,Modern,Colonial,Average,Good,Detached,Slate,No,No,581543
+4,46032,1883,2001,4,3.0,5964,4607,916.0,2.0,0.0,2020,Modern,Victorian,Good,Good,Built-in,Metal,Yes,No,874138
+5,12584,1890,1963,2,2.5,1931,5428,2945.0,2.0,300.0,2021,Green,Bungalow,Average,Good,Detached,Tile,No,Yes,406116
+6,7565,1972,2002,4,2.0,3123,3388,798.0,1.0,200.0,2021,Historic,Ranch,Excellent,Good,Built-in,Wood Shake,Yes,No,763580
+7,18150,1915,2008,4,2.0,4275,3190,875.0,2.0,400.0,2018,Suburb,Modern,Average,Good,Built-in,Tile,No,Yes,608359
+8,38494,1920,1990,2,1.0,4961,4591,1760.0,,400.0,2019,Green,Modern,Very Good,Good,Attached,Asphalt,Yes,Yes,714259
+9,23262,1888,2017,3,2.5,2273,1741,2333.0,2.0,400.0,2020,Green,Bungalow,Average,Good,Attached,Wood Shake,Yes,Yes,432523
+10,48491,1945,2017,5,2.0,3608,1190,2731.0,1.0,0.0,2022,Green,Victorian,Very Good,Very Good,Attached,Asphalt,No,Yes,659851
+11,45431,1928,1957,4,1.0,5412,1027,818.0,2.0,200.0,2020,Green,Ranch,Average,Good,Attached,Wood Shake,No,Yes,709245
+12,17323,1926,1951,3,1.0,2325,1995,2168.0,2.0,300.0,2022,Hill,Victorian,Average,Excellent,Attached,Metal,No,No,359806
+13,42390,1918,1990,4,2.0,4698,4325,944.0,3.0,500.0,2020,Modern,Cape Cod,Average,Good,Carport,Tile,Yes,Yes,690192
+14,2985,1883,2004,4,2.5,4583,3393,906.0,2.0,0.0,2020,Green,Colonial,Average,Average,None,Tile,No,Yes,686383
+15,2069,1933,1965,3,2.0,4215,1392,12.0,3.0,0.0,2019,Historic,Victorian,Very Good,Very Good,Attached,Slate,Yes,No,739804
+16,3733,1951,2011,6,2.5,4103,886,602.0,2.0,400.0,2018,Downtown,Colonial,Good,Good,Attached,Wood Shake,Yes,No,773939
+17,6611,1954,1997,4,2.0,5298,1749,199.0,2.0,0.0,2020,Waterfront,Modern,Good,Excellent,Attached,Wood Shake,No,Yes,883875
+18,39119,1879,1979,3,2.5,5708,3028,2633.0,,200.0,2021,Historic,Ranch,Excellent,Good,Built-in,Asphalt,Yes,Yes,977077
+19,40488,2020,1961,4,1.5,5380,5003,1791.0,2.0,0.0,2021,Valley,Contemporary,Good,Fair,Attached,Wood Shake,Yes,Yes,843032
+20,18868,1952,1984,5,1.0,2658,4028,447.0,2.0,0.0,2021,Modern,Cape Cod,Excellent,Average,Detached,Tile,Yes,Yes,639412
+21,21069,1989,1960,2,2.5,4709,1397,1811.0,2.0,0.0,2018,Green,Colonial,Average,Good,Detached,Wood Shake,Yes,Yes,631694
+22,29993,1896,2013,3,2.0,3435,1210,840.0,2.0,0.0,2020,Modern,Victorian,Very Good,Very Good,Built-in,Slate,No,Yes,571444
+23,7696,1960,1999,3,1.0,5191,4195,589.0,,400.0,2022,Green,Cape Cod,Poor,Good,Attached,Slate,Yes,No,711563
+24,28780,1883,1970,4,2.0,3874,3186,1153.0,2.0,0.0,2022,Hill,Victorian,Good,Average,Attached,Tile,Yes,Yes,671192
+25,42734,2014,2018,4,1.0,1101,5012,2936.0,3.0,0.0,2019,Hill,Cape Cod,Good,Good,Attached,Tile,No,Yes,361908
+26,26958,1930,1997,4,2.0,1674,915,2090.0,2.0,,2018,Valley,Modern,Good,Good,Attached,Tile,Yes,No,467439
+27,20242,1980,1969,5,2.0,923,1971,519.0,2.0,0.0,2020,Modern,Bungalow,Good,Fair,Carport,Wood Shake,Yes,Yes,398774
+28,19731,1897,2016,4,2.5,5313,4680,1036.0,2.0,200.0,2021,Green,Cape Cod,Good,Average,Attached,Wood Shake,Yes,Yes,845040
+29,4047,1918,1993,2,3.0,935,4762,724.0,2.0,0.0,2018,Suburb,Contemporary,Excellent,Average,Attached,Metal,Yes,No,392778
+30,1489,1903,1982,3,2.0,4198,2931,2670.0,3.0,0.0,2018,Waterfront,Bungalow,Excellent,Average,Carport,Asphalt,Yes,No,829406
+31,20418,1881,2022,3,3.5,4911,3015,987.0,3.0,200.0,2020,Suburb,Victorian,Excellent,Average,Attached,Wood Shake,No,Yes,838390
+32,37073,1887,2010,3,2.0,3934,1595,802.0,,400.0,2019,Valley,Bungalow,Excellent,Fair,Attached,Metal,Yes,Yes,718413
+33,3199,2016,1958,4,2.5,925,1309,2582.0,2.0,500.0,2019,Valley,Cape Cod,Very Good,Very Good,Carport,Metal,Yes,No,464882
+34,2567,2022,2017,5,2.5,2977,3544,2349.0,2.0,200.0,2019,Waterfront,Contemporary,Excellent,Average,Built-in,Slate,Yes,Yes,830400
+35,32851,1897,1984,3,2.5,4977,1492,526.0,2.0,0.0,2021,Valley,Contemporary,Very Good,Average,Attached,Wood Shake,Yes,Yes,773722
+36,12694,1957,2014,4,2.0,2041,1781,1665.0,4.0,0.0,2021,Valley,Ranch,Good,Average,Built-in,Metal,No,Yes,489234
+37,4856,2006,1957,4,2.0,4736,4870,1138.0,1.0,0.0,2020,Modern,Bungalow,Very Good,Good,Built-in,Slate,Yes,Yes,784358
+38,5190,1885,1994,3,1.0,909,2273,459.0,0.0,0.0,2019,Historic,Ranch,Excellent,Good,Attached,Asphalt,No,No,414187
+39,42906,1950,1996,2,1.0,4427,4061,,0.0,300.0,2020,Green,Victorian,Very Good,Average,Detached,Slate,Yes,Yes,670857
+40,32040,1988,1989,3,2.0,4628,4316,2552.0,2.0,0.0,2019,Modern,Victorian,Good,Good,Detached,Asphalt,Yes,No,704074
+41,15802,1878,2003,2,2.0,5689,2256,931.0,3.0,300.0,2018,Waterfront,Victorian,Fair,Good,None,Tile,Yes,No,808079
+42,23077,2008,1995,5,2.0,3503,2873,1986.0,0.0,0.0,2022,Hill,Modern,Very Good,Average,None,Tile,No,No,639009
+43,11927,1986,1996,2,1.5,1809,3076,324.0,2.0,0.0,2022,Suburb,Bungalow,Excellent,Good,Attached,Slate,Yes,Yes,526937
+44,10092,1943,1964,3,2.5,2726,1391,578.0,2.0,0.0,2019,Hill,Colonial,Good,Good,Detached,Tile,Yes,No,533302
+45,44623,1930,1968,3,3.0,1093,4684,2808.0,2.0,,2020,Hill,Contemporary,Average,Average,Attached,Wood Shake,No,Yes,338010
+46,44321,1953,1975,6,3.5,1543,1207,2898.0,2.0,400.0,2021,Historic,Colonial,Average,Good,Attached,Slate,No,Yes,515987
+47,9733,1987,2001,2,2.0,2224,2897,1537.0,3.0,0.0,2019,Suburb,Victorian,Good,Very Good,Attached,Metal,Yes,No,423567
+48,44301,2017,1971,2,2.5,1303,4982,2549.0,0.0,0.0,2019,Hill,Cape Cod,Average,Good,Detached,Wood Shake,No,Yes,271882
+49,12316,1974,1970,1,3.0,1281,2634,2000.0,2.0,0.0,2021,Green,Cape Cod,Good,Average,Detached,Slate,No,Yes,368119
+50,25197,1888,2000,2,2.0,2639,2854,2381.0,2.0,300.0,2019,Waterfront,Bungalow,Excellent,Very Good,Attached,Asphalt,Yes,Yes,628037
+51,3912,1885,1987,3,2.0,832,5035,,2.0,200.0,2018,Suburb,Cape Cod,Good,Good,Built-in,Tile,Yes,Yes,363041
+52,24783,1979,1969,4,3.5,3538,1476,474.0,3.0,400.0,2021,Downtown,Ranch,Good,Average,Built-in,Tile,Yes,No,632895
+53,49855,1916,1978,3,2.0,4085,1234,1077.0,2.0,300.0,2018,Historic,Colonial,Excellent,Average,Built-in,Tile,Yes,Yes,854640
+54,18459,1969,2000,1,2.0,4470,2968,1481.0,1.0,400.0,2022,Green,Cape Cod,Good,Good,Attached,Slate,No,Yes,592786
+55,46274,2002,1953,4,1.5,2968,3040,1602.0,2.0,0.0,2021,Hill,Victorian,Average,Very Good,Built-in,Wood Shake,Yes,No,493744
+56,42294,1908,2004,3,1.0,1675,1132,1443.0,2.0,200.0,2021,Green,Colonial,Good,Average,Carport,Asphalt,Yes,Yes,326875
+57,15841,1979,2020,3,3.0,2513,4768,631.0,2.0,300.0,2020,Green,Colonial,Good,Average,Attached,Tile,No,No,557263
+58,37220,1910,1977,3,2.5,3963,4599,702.0,2.0,0.0,2020,Valley,Contemporary,Very Good,Good,Attached,Wood Shake,Yes,Yes,714944
+59,27831,1886,1953,6,2.0,2243,3401,2456.0,0.0,0.0,2021,Suburb,Colonial,Excellent,Very Good,None,Metal,No,Yes,615910
+60,2885,1991,1971,2,1.5,3535,2163,981.0,2.0,300.0,2022,Downtown,Victorian,Average,Average,Detached,Metal,No,Yes,496463
+61,5243,1875,1994,5,2.0,3438,2515,1327.0,1.0,0.0,2019,Valley,Contemporary,Average,Very Good,Detached,Asphalt,No,Yes,523277
+62,25239,1964,2016,4,2.5,2057,3681,1958.0,3.0,0.0,2020,Green,Victorian,Fair,Good,Attached,Tile,No,No,453195
+63,20757,2012,2015,2,1.5,4834,4563,558.0,0.0,0.0,2022,Downtown,Modern,Very Good,Good,Detached,Metal,Yes,Yes,700106
+64,2321,1887,1983,6,3.0,2016,3130,221.0,2.0,200.0,2022,Green,Cape Cod,Very Good,Good,Attached,Wood Shake,Yes,No,568486
+65,12953,1979,2004,3,1.0,861,4372,1556.0,0.0,0.0,2020,Hill,Modern,Good,Average,Attached,Wood Shake,Yes,Yes,259778
+66,44873,1997,1950,2,2.0,2609,1554,2205.0,0.0,0.0,2019,Green,Cape Cod,Good,Good,Attached,Metal,Yes,Yes,474418
+67,14717,1926,2021,4,2.5,1827,880,347.0,2.0,200.0,2020,Valley,Modern,Excellent,Very Good,Attached,Tile,Yes,Yes,504892
+68,42057,1905,1987,4,2.0,4570,3582,1182.0,2.0,0.0,2022,Hill,Colonial,Excellent,Average,Built-in,Asphalt,Yes,Yes,777982
+69,10992,1884,1955,4,3.0,2358,2891,888.0,0.0,0.0,2018,Valley,Bungalow,Average,Good,None,Tile,No,Yes,402205
+70,47058,2012,1974,2,2.5,3825,2092,921.0,0.0,500.0,2020,Suburb,Victorian,Very Good,Average,Attached,Slate,No,No,648992
+71,8173,1889,1966,3,3.0,2663,4761,1258.0,0.0,0.0,2022,Green,Modern,Good,Average,Detached,Metal,Yes,Yes,483560
+72,6975,1967,2010,4,1.0,5853,3247,2709.0,2.0,200.0,2020,Modern,Bungalow,Average,Good,Attached,Slate,Yes,Yes,822707
+73,1461,1994,1961,3,1.5,2989,2889,404.0,2.0,0.0,2022,Waterfront,Modern,Average,Average,Attached,Metal,Yes,Yes,642120
+74,38365,1910,1955,3,2.0,1666,4053,1280.0,0.0,0.0,2019,Modern,Cape Cod,Average,Good,None,Asphalt,No,Yes,309740
+75,27857,1917,1976,1,2.0,1589,3527,676.0,2.0,200.0,2022,Waterfront,Modern,Average,Average,Attached,Tile,No,Yes,342446
+76,35063,1900,1957,2,2.5,3761,1707,588.0,2.0,200.0,2021,Modern,Bungalow,Good,Excellent,Attached,Tile,Yes,Yes,629570
+77,33906,1933,2014,5,3.0,4329,4353,1620.0,3.0,0.0,2018,Downtown,Modern,Good,Average,Attached,Metal,Yes,No,704653
+78,12834,1887,2006,3,2.5,3889,1044,2605.0,3.0,500.0,2022,Historic,Colonial,Good,Fair,Detached,Wood Shake,Yes,Yes,700852
+79,30427,1992,1989,6,3.5,3448,3581,2952.0,2.0,0.0,2020,Valley,Colonial,Good,Fair,Attached,Slate,No,Yes,641568
+80,41697,1881,1963,3,2.5,2366,4163,2526.0,1.0,0.0,2020,Hill,Contemporary,Fair,Very Good,Attached,Tile,Yes,Yes,449094
+81,27151,1974,1984,4,2.0,3766,2739,2534.0,1.0,400.0,2022,Historic,Colonial,Very Good,Average,Built-in,Tile,Yes,Yes,791162
+82,2316,1955,1997,3,1.5,2141,2867,1594.0,2.0,300.0,2021,Suburb,Ranch,Good,Poor,Attached,Metal,No,Yes,488198
+83,25553,2004,2005,3,2.5,1767,4273,565.0,4.0,300.0,2022,Suburb,Contemporary,Good,Very Good,Attached,Wood Shake,No,Yes,442812
+84,25576,1936,1998,2,1.5,4923,3127,,,0.0,2019,Suburb,Modern,Excellent,Very Good,Attached,Slate,No,Yes,764180
+85,24547,1874,1962,3,1.0,3623,4431,703.0,2.0,0.0,2021,Waterfront,Ranch,Average,Very Good,Attached,Wood Shake,Yes,No,600755
+86,25600,2013,2010,3,2.0,4953,2974,2868.0,2.0,500.0,2022,Hill,Victorian,Good,Average,Detached,Wood Shake,No,No,692566
+87,9829,1991,1998,6,3.0,4556,3630,857.0,2.0,500.0,2018,Suburb,Bungalow,Good,Average,Detached,Metal,Yes,Yes,851309
+88,18562,1939,1995,4,1.0,1526,4007,1284.0,2.0,400.0,2021,Suburb,Victorian,Very Good,Good,Built-in,Wood Shake,Yes,Yes,556299
+89,10568,2017,2011,2,3.0,5307,596,584.0,2.0,0.0,2022,Modern,Ranch,Very Good,Good,Attached,Slate,Yes,No,806785
+90,22571,1908,1957,1,3.0,4685,4358,2733.0,0.0,0.0,2018,Downtown,Colonial,Average,Average,Attached,Asphalt,Yes,No,613280
+91,13485,1944,1992,2,2.0,2792,3208,231.0,2.0,400.0,2022,Valley,Cape Cod,Good,Average,Attached,Asphalt,Yes,No,487935
+92,22543,2014,1969,4,1.0,3879,3836,2317.0,2.0,0.0,2019,Valley,Modern,Fair,Excellent,Attached,Slate,No,No,593352
+93,40399,1920,1988,4,1.5,5238,956,2987.0,0.0,0.0,2020,Green,Contemporary,Excellent,Average,Attached,Metal,Yes,Yes,889990
+94,9871,1992,1998,5,2.5,4601,4868,2921.0,0.0,300.0,2022,Valley,Cape Cod,Average,Good,Attached,Tile,No,No,644757
+95,41276,1959,2013,1,2.5,3062,3487,1245.0,2.0,0.0,2021,Historic,Cape Cod,Very Good,Good,Attached,Metal,Yes,No,623042
+96,39344,2011,2011,3,3.0,2924,4588,51.0,3.0,300.0,2022,Modern,Modern,Average,Good,Detached,Slate,Yes,Yes,572244
+97,42074,1908,2003,3,2.5,2426,4384,2163.0,2.0,0.0,2022,Modern,Colonial,Good,Good,Attached,Wood Shake,Yes,Yes,508865
+98,3868,1932,1958,4,1.5,2706,1531,537.0,0.0,200.0,2022,Downtown,Modern,Excellent,Average,Attached,Asphalt,No,Yes,602319
+99,3327,1995,1986,4,1.5,966,707,540.0,2.0,300.0,2022,Waterfront,Bungalow,Very Good,Average,Attached,Wood Shake,Yes,Yes,535440
+100,3995,1910,1998,4,2.5,1537,2437,1042.0,2.0,,2021,Historic,Cape Cod,Average,Good,Attached,Metal,No,Yes,463486
+101,49490,1934,1990,4,1.5,5284,1646,814.0,,300.0,2021,Downtown,Bungalow,Good,Average,Detached,Slate,Yes,Yes,824482
+102,6558,1917,1966,2,2.0,5497,4799,1415.0,2.0,300.0,2022,Suburb,Bungalow,Average,Good,Attached,Asphalt,No,Yes,725263
+103,23302,1959,1970,4,2.0,1386,3064,2838.0,3.0,300.0,2020,Hill,Victorian,Good,Good,Attached,Slate,Yes,Yes,425428
+104,40804,1882,2000,2,1.0,4061,942,1652.0,2.0,0.0,2022,Historic,Colonial,Average,Good,Attached,Asphalt,No,Yes,622491
+105,34459,1933,2008,4,1.5,5791,5284,2665.0,4.0,0.0,2021,Historic,Bungalow,Average,Average,Attached,Asphalt,Yes,No,882077
+106,15286,1948,1988,3,2.0,1056,1332,418.0,4.0,300.0,2019,Suburb,Ranch,Good,Average,Built-in,Asphalt,No,Yes,341365
+107,13966,1923,2004,3,2.0,4515,1961,2356.0,3.0,0.0,2022,Suburb,Bungalow,Average,Good,None,Metal,No,No,630951
+108,39960,1875,1990,5,1.5,1571,4016,863.0,2.0,0.0,2022,Hill,Contemporary,Good,Fair,Attached,Slate,Yes,No,418085
+109,4861,1930,1988,5,2.5,2673,1659,185.0,2.0,0.0,2022,Valley,Victorian,Average,Excellent,Detached,Tile,No,No,446757
+110,28154,1943,1962,4,3.0,5347,886,260.0,2.0,0.0,2022,Historic,Ranch,Average,Excellent,Attached,Tile,Yes,Yes,880948
+111,40252,2019,2013,3,1.5,2510,2541,1551.0,,200.0,2018,Downtown,Cape Cod,Very Good,Fair,Attached,Tile,Yes,Yes,558633
+112,23962,1964,1960,4,3.0,5118,3053,,1.0,400.0,2022,Waterfront,Colonial,Poor,Fair,Attached,Slate,No,Yes,848514
+113,9692,1934,1968,3,2.0,3341,2218,2207.0,2.0,300.0,2021,Suburb,Colonial,Good,Average,Carport,Wood Shake,Yes,Yes,606991
+114,31835,1925,1960,5,2.0,2928,5275,2917.0,2.0,0.0,2021,Suburb,Contemporary,Good,Excellent,Attached,Slate,Yes,No,571922
+115,14367,1988,1995,3,3.0,4091,4550,761.0,3.0,0.0,2018,Waterfront,Cape Cod,Good,Average,None,Asphalt,Yes,Yes,782677
+116,49333,1981,1994,6,2.5,4878,3909,223.0,0.0,0.0,2022,Downtown,Bungalow,Good,Average,Attached,Wood Shake,No,Yes,817867
+117,24899,1945,1950,5,3.0,3050,1189,1279.0,1.0,0.0,2020,Green,Ranch,Good,Good,Attached,Asphalt,Yes,No,569636
+118,36522,1978,1989,4,1.5,5057,1669,179.0,2.0,200.0,2022,Suburb,Contemporary,Average,Average,Built-in,Asphalt,Yes,No,682996
+119,13137,1928,1968,3,1.0,5579,5488,2067.0,2.0,0.0,2021,Waterfront,Ranch,Very Good,Average,Carport,Slate,No,No,921344
+120,15339,1874,2021,2,3.0,5709,1452,1647.0,1.0,200.0,2019,Modern,Bungalow,Excellent,Average,Built-in,Tile,No,Yes,885822
+121,32118,1991,2021,5,2.0,3439,5379,631.0,4.0,0.0,2019,Suburb,Cape Cod,Poor,Good,Built-in,Wood Shake,No,Yes,638402
+122,20415,1877,2010,2,2.0,5739,5090,1536.0,2.0,0.0,2020,Valley,Bungalow,Good,Average,Attached,Metal,No,Yes,717386
+123,12265,1876,1961,5,2.5,3430,3996,,,0.0,2022,Valley,Modern,Average,Good,Attached,Tile,No,Yes,569667
+124,25838,1876,2010,3,3.0,2018,4417,,3.0,400.0,2018,Suburb,Modern,Average,Very Good,Attached,Metal,Yes,No,374688
+125,43830,1925,1982,3,3.0,2235,5342,1963.0,2.0,0.0,2022,Modern,Bungalow,Average,Good,Attached,Slate,Yes,Yes,463558
+126,6356,1918,1994,5,2.0,5484,2984,614.0,2.0,0.0,2020,Suburb,Victorian,Good,Good,None,Wood Shake,No,Yes,866412
+127,33782,1880,2018,4,3.0,3143,2354,561.0,3.0,300.0,2020,Green,Contemporary,Average,Fair,Built-in,Slate,No,No,546984
+128,49016,1970,1957,4,1.0,2472,3939,2421.0,0.0,500.0,2020,Green,Modern,Excellent,Average,Built-in,Metal,No,Yes,550114
+129,9410,1891,1974,4,1.0,3909,3731,621.0,2.0,500.0,2019,Valley,Bungalow,Good,Fair,Attached,Asphalt,Yes,No,601292
+130,15073,1993,1995,3,2.5,5634,3097,2135.0,0.0,0.0,2022,Green,Ranch,Average,Good,Detached,Slate,Yes,No,735045
+131,28566,1932,1979,4,1.0,1577,4483,1013.0,0.0,300.0,2022,Modern,Contemporary,Very Good,Average,Carport,Wood Shake,Yes,No,399416
+132,18712,1994,1996,3,2.0,3570,2691,2061.0,3.0,500.0,2018,Green,Cape Cod,Poor,Average,Attached,Slate,No,Yes,557672
+133,34570,1953,1998,5,2.5,3900,3135,2180.0,2.0,200.0,2020,Suburb,Modern,Good,Fair,Attached,Tile,No,Yes,662574
+134,8210,1933,1996,5,2.0,4844,1156,1960.0,2.0,0.0,2020,Modern,Cape Cod,Average,Average,Built-in,Slate,Yes,No,678950
+135,46753,2016,1967,3,1.5,4447,4312,1057.0,3.0,0.0,2021,Downtown,Victorian,Average,Good,Detached,Metal,Yes,No,660719
+136,26746,1874,2015,4,2.0,3536,3840,2939.0,3.0,0.0,2021,Downtown,Contemporary,Average,Good,None,Slate,No,Yes,573534
+137,1506,1884,2017,4,2.0,992,4411,591.0,3.0,0.0,2019,Hill,Contemporary,Fair,Fair,Attached,Wood Shake,No,Yes,358382
+138,22818,1991,1982,3,2.0,2351,2296,582.0,2.0,0.0,2022,Downtown,Colonial,Average,Good,Attached,Slate,Yes,Yes,429704
+139,23661,1996,1985,6,3.0,5331,4863,1613.0,2.0,400.0,2018,Historic,Ranch,Average,Good,Attached,Slate,Yes,No,850193
+140,24719,1960,1968,1,2.5,5106,2262,1101.0,1.0,0.0,2018,Modern,Victorian,Excellent,Good,Attached,Wood Shake,No,Yes,819459
+141,42823,1944,1977,3,2.0,1236,4972,288.0,2.0,0.0,2020,Historic,Victorian,Poor,Very Good,Detached,Slate,No,Yes,414632
+142,46451,1939,1989,3,3.0,3386,3785,1568.0,2.0,0.0,2018,Historic,Cape Cod,Average,Average,Attached,Wood Shake,Yes,Yes,670060
+143,23703,2013,1964,3,1.0,933,2085,2926.0,2.0,500.0,2020,Suburb,Victorian,Excellent,Average,Carport,Metal,Yes,Yes,479689
+144,19441,1972,1990,4,1.5,3352,4063,,2.0,0.0,2022,Suburb,Ranch,Good,Good,Carport,Wood Shake,Yes,No,638565
+145,16120,1969,1988,4,3.0,3074,2940,6.0,4.0,400.0,2018,Waterfront,Victorian,Good,Very Good,Attached,Metal,Yes,Yes,700496
+146,41642,1882,1951,4,2.0,2972,5084,1183.0,2.0,0.0,2020,Modern,Colonial,Fair,Good,Attached,Metal,Yes,Yes,554442
+147,7674,1976,2012,4,4.0,1666,5317,239.0,,300.0,2022,Historic,Modern,Good,Very Good,Detached,Wood Shake,Yes,Yes,556508
+148,2978,1938,1978,2,2.0,1589,3600,1986.0,2.0,400.0,2022,Historic,Ranch,Average,Good,Built-in,Slate,Yes,Yes,435053
+149,35127,1994,2015,3,3.0,4563,3744,1446.0,0.0,0.0,2020,Downtown,Victorian,Good,Good,Attached,Tile,No,Yes,703284
+150,17498,1900,2000,3,2.0,4100,1540,2583.0,2.0,400.0,2020,Valley,Bungalow,Excellent,Good,Attached,Wood Shake,Yes,Yes,720417
+151,11214,2008,1959,3,2.0,734,3627,1749.0,2.0,400.0,2019,Modern,Modern,Good,Average,Detached,Slate,Yes,Yes,369410
+152,29190,1947,1963,4,2.0,5242,2773,2117.0,1.0,500.0,2022,Valley,Cape Cod,Average,Good,Detached,Metal,Yes,No,712566
+153,23599,1880,2000,2,2.5,4223,4129,1903.0,2.0,0.0,2020,Modern,Contemporary,Good,Good,Attached,Asphalt,Yes,Yes,698463
+154,44885,1911,2022,3,2.0,2463,2614,2263.0,2.0,0.0,2022,Modern,Ranch,Good,Good,Built-in,Tile,Yes,No,455002
+155,44989,1896,1988,3,3.5,3991,2177,1077.0,1.0,0.0,2018,Hill,Bungalow,Good,Average,None,Slate,Yes,Yes,625566
+156,43857,1876,1977,5,1.5,3188,3594,2853.0,2.0,0.0,2021,Waterfront,Contemporary,Good,Fair,Attached,Tile,No,Yes,658513
+157,45320,2010,1952,5,1.0,3400,1498,2377.0,2.0,0.0,2021,Valley,Bungalow,Good,Good,Detached,Asphalt,No,Yes,661256
+158,3993,1995,2019,4,2.0,2258,2784,847.0,2.0,0.0,2020,Hill,Victorian,Good,Good,Attached,Asphalt,No,Yes,447184
+159,30767,1909,1976,5,2.5,5390,2089,1311.0,2.0,400.0,2020,Downtown,Ranch,Excellent,Excellent,Attached,Asphalt,No,Yes,952791
+160,31023,1943,1951,4,3.0,2976,1661,2092.0,2.0,0.0,2022,Waterfront,Cape Cod,Very Good,Average,Attached,Wood Shake,No,Yes,780570
+161,47999,2004,1987,4,2.0,4706,3020,,2.0,0.0,2020,Waterfront,Victorian,Average,Fair,Attached,Tile,Yes,Yes,800718
+162,4927,1961,1952,1,2.5,5139,4355,2245.0,3.0,,2022,Historic,Contemporary,Very Good,Fair,Built-in,Wood Shake,No,Yes,840707
+163,27239,2017,1965,4,2.0,1803,5148,1239.0,2.0,0.0,2020,Modern,Cape Cod,Average,Good,Detached,Asphalt,Yes,Yes,420496
+164,44241,1908,1989,4,2.5,2119,1194,1504.0,4.0,500.0,2022,Green,Colonial,Very Good,Fair,Attached,Slate,Yes,Yes,528477
+165,23134,1931,1951,4,3.0,2178,4912,1332.0,1.0,500.0,2020,Modern,Bungalow,Average,Very Good,Attached,Asphalt,Yes,Yes,526097
+166,19347,1899,1990,4,1.5,4614,5363,2943.0,2.0,0.0,2019,Suburb,Colonial,Good,Average,Detached,Wood Shake,No,No,710694
+167,27405,1952,1961,3,2.0,4442,4298,2379.0,2.0,0.0,2022,Modern,Contemporary,Very Good,Very Good,Attached,Asphalt,No,Yes,692384
+168,11530,1985,1984,4,4.0,5947,4183,695.0,2.0,0.0,2019,Modern,Victorian,Average,Good,Attached,Asphalt,No,No,816884
+169,17007,1911,2014,5,3.0,3656,2471,26.0,1.0,300.0,2019,Modern,Cape Cod,Very Good,Very Good,Detached,Wood Shake,Yes,Yes,720724
+170,23276,1916,2004,3,2.0,2082,2003,2365.0,2.0,0.0,2019,Historic,Cape Cod,Good,Average,Carport,Wood Shake,Yes,No,481967
+171,45562,1933,1994,4,2.0,3274,3749,2412.0,1.0,0.0,2019,Downtown,Cape Cod,Good,Good,Attached,Slate,No,Yes,526270
+172,25076,1964,2011,3,2.0,4084,4718,959.0,1.0,200.0,2018,Modern,Modern,Good,Fair,Detached,Wood Shake,No,No,632513
+173,31380,1986,1998,4,2.0,2269,3742,1526.0,4.0,0.0,2021,Green,Bungalow,Excellent,Average,Attached,Slate,No,Yes,647679
+174,2606,1938,1974,4,3.0,2594,2368,1868.0,3.0,0.0,2018,Historic,Modern,Average,Average,Detached,Metal,Yes,Yes,620856
+175,8076,1927,1972,1,2.5,2943,2171,372.0,2.0,0.0,2020,Green,Ranch,Good,Good,Detached,Metal,Yes,Yes,497307
+176,28551,1911,1973,4,2.0,2566,1582,1949.0,2.0,0.0,2020,Waterfront,Bungalow,Good,Poor,Built-in,Wood Shake,No,Yes,599964
+177,10774,1969,1987,3,1.5,728,2228,244.0,4.0,0.0,2021,Historic,Colonial,Excellent,Very Good,Detached,Asphalt,Yes,No,511550
+178,41594,1911,1977,4,1.5,1405,4351,1840.0,,0.0,2021,Modern,Modern,Very Good,Fair,Attached,Tile,No,Yes,461863
+179,23259,1962,1970,3,1.5,1720,2642,1676.0,1.0,400.0,2021,Hill,Contemporary,Good,Average,Attached,Asphalt,Yes,Yes,364296
+180,6830,1904,2003,4,1.0,2763,1648,2525.0,3.0,0.0,2019,Historic,Ranch,Very Good,Fair,Attached,Wood Shake,No,Yes,625177
+181,30620,1877,1967,2,2.0,2146,753,124.0,2.0,0.0,2018,Valley,Bungalow,Very Good,Good,Detached,Slate,Yes,Yes,463067
+182,5048,2018,1985,4,1.0,4364,4602,536.0,2.0,400.0,2020,Downtown,Cape Cod,Very Good,Fair,Carport,Asphalt,No,Yes,732332
+183,33268,1951,1994,3,1.5,3687,4042,2753.0,2.0,200.0,2018,Downtown,Contemporary,Fair,Very Good,Detached,Metal,Yes,Yes,556765
+184,33862,1963,2022,5,2.0,4302,3275,1919.0,2.0,0.0,2018,Waterfront,Ranch,Good,Good,Built-in,Wood Shake,Yes,Yes,831452
+185,14845,1968,2002,5,1.5,5762,5137,1635.0,,0.0,2018,Historic,Colonial,Good,Very Good,Attached,Asphalt,Yes,Yes,981420
+186,1963,1930,1979,6,1.0,4385,3833,1425.0,2.0,0.0,2021,Green,Cape Cod,Good,Average,Attached,Asphalt,No,Yes,671015
+187,36066,1930,2009,4,2.0,4068,4684,1540.0,4.0,0.0,2021,Green,Contemporary,Average,Good,Attached,Slate,No,Yes,588156
+188,9294,1919,1981,4,1.5,4281,3779,530.0,3.0,500.0,2020,Waterfront,Bungalow,Average,Good,Attached,Slate,Yes,Yes,728594
+189,29321,1884,2016,3,2.0,3462,4808,2833.0,2.0,0.0,2020,Waterfront,Ranch,Good,Very Good,Attached,Slate,No,Yes,693307
+190,31603,1978,2016,3,1.0,4737,3381,253.0,2.0,200.0,2020,Hill,Victorian,Average,Average,Built-in,Tile,Yes,Yes,639241
+191,4604,1916,1977,3,2.5,1272,765,2168.0,,0.0,2018,Suburb,Bungalow,Average,Very Good,Attached,Wood Shake,Yes,No,318567
+192,47876,1960,1993,4,3.0,4788,2840,660.0,0.0,0.0,2021,Waterfront,Bungalow,Good,Fair,Detached,Wood Shake,Yes,Yes,855044
+193,40653,1971,1990,5,2.5,1314,3648,1801.0,1.0,,2019,Suburb,Cape Cod,Very Good,Good,Built-in,Metal,No,No,467482
+194,18975,1878,2012,2,2.0,4750,3859,1060.0,2.0,0.0,2018,Green,Bungalow,Good,Average,Attached,Metal,Yes,Yes,731937
+195,45717,2004,1972,5,3.0,1025,1504,1365.0,2.0,0.0,2022,Suburb,Cape Cod,Average,Fair,Built-in,Wood Shake,Yes,No,393539
+196,25238,1916,1997,4,2.5,4440,2594,1036.0,1.0,400.0,2018,Downtown,Bungalow,Average,Average,Attached,Asphalt,No,Yes,674723
+197,24964,1929,1981,4,0.5,1058,5217,1206.0,2.0,300.0,2021,Green,Victorian,Good,Very Good,Attached,Wood Shake,No,Yes,327346
+198,2936,1902,2006,2,2.0,4477,3771,2135.0,3.0,300.0,2022,Valley,Contemporary,Very Good,Excellent,Attached,Tile,Yes,Yes,768855
+199,21380,1894,1982,2,3.0,3071,5022,2093.0,2.0,,2018,Green,Contemporary,Good,Average,Attached,Metal,No,Yes,527648
+200,29028,2009,1973,4,2.0,2421,709,1142.0,3.0,300.0,2021,Valley,Contemporary,Average,Very Good,Built-in,Metal,No,No,406790
+201,28036,1978,1988,4,1.0,2049,1387,2980.0,2.0,0.0,2021,Historic,Colonial,Good,Good,Carport,Metal,Yes,Yes,618651
+202,29973,1910,1983,3,2.5,4396,653,1554.0,2.0,0.0,2019,Hill,Victorian,Very Good,Good,Attached,Wood Shake,No,Yes,727385
+203,38805,1953,2005,4,3.0,4596,4093,1755.0,0.0,200.0,2018,Hill,Victorian,Average,Poor,Attached,Metal,Yes,Yes,696593
+204,48623,1971,1977,5,1.5,4960,914,1965.0,2.0,0.0,2021,Valley,Ranch,Good,Good,Attached,Metal,No,No,732541
+205,47945,1873,1986,4,2.0,2296,3924,744.0,2.0,0.0,2020,Historic,Modern,Average,Fair,Detached,Wood Shake,Yes,Yes,584513
+206,2154,1948,1956,5,1.5,2327,1784,1629.0,1.0,200.0,2021,Green,Contemporary,Average,Average,Attached,Asphalt,No,Yes,421002
+207,25848,1883,2017,3,2.5,3202,3648,966.0,2.0,,2019,Modern,Modern,Fair,Good,Detached,Metal,Yes,Yes,504642
+208,39923,1910,1986,3,2.0,5972,1268,762.0,2.0,0.0,2021,Valley,Ranch,Good,Very Good,Built-in,Metal,No,Yes,777727
+209,8692,1884,2005,4,2.0,4508,1482,2809.0,2.0,0.0,2018,Green,Victorian,Poor,Good,Attached,Metal,Yes,No,662937
+210,48017,1917,2014,3,3.0,5946,3702,793.0,2.0,0.0,2018,Historic,Ranch,Fair,Very Good,None,Tile,Yes,No,868954
+211,22856,1984,2014,2,2.0,892,5174,743.0,2.0,400.0,2022,Historic,Bungalow,Average,Very Good,Attached,Wood Shake,Yes,Yes,304292
+212,39859,1888,1996,3,2.5,3374,4026,1069.0,2.0,0.0,2018,Historic,Ranch,Fair,Average,None,Metal,No,Yes,597372
+213,27609,1975,1969,3,2.0,4545,3287,1531.0,4.0,200.0,2022,Historic,Ranch,Good,Average,Attached,Tile,Yes,No,805843
+214,23219,1969,1968,3,2.0,3277,2710,557.0,3.0,0.0,2020,Downtown,Cape Cod,Average,Good,Attached,Asphalt,Yes,Yes,535475
+215,6231,1959,1978,3,2.5,791,1538,1994.0,4.0,0.0,2019,Green,Bungalow,Average,Very Good,Built-in,Asphalt,Yes,No,249673
+216,34270,1980,2009,3,1.5,4934,4432,525.0,2.0,0.0,2020,Downtown,Cape Cod,Very Good,Excellent,Built-in,Tile,No,Yes,782523
+217,45515,1941,1967,1,2.0,1180,1041,2644.0,2.0,0.0,2022,Valley,Modern,Good,Good,Built-in,Asphalt,Yes,No,267570
+218,13988,1945,1984,4,1.5,3616,858,839.0,2.0,0.0,2021,Historic,Bungalow,Good,Good,Attached,Slate,No,No,706676
+219,26642,1934,1992,4,2.5,5135,1349,2.0,0.0,0.0,2021,Waterfront,Colonial,Fair,Good,Carport,Asphalt,Yes,Yes,804037
+220,38457,1931,1960,4,3.5,1775,5022,1051.0,3.0,0.0,2020,Historic,Ranch,Good,Average,Attached,Slate,Yes,No,587928
+221,3627,1950,1998,2,4.0,3213,3044,1404.0,2.0,0.0,2021,Waterfront,Ranch,Average,Average,Attached,Tile,Yes,Yes,636122
+222,42072,1908,1987,3,2.0,1498,5081,156.0,1.0,0.0,2022,Downtown,Cape Cod,Fair,Good,Attached,Slate,No,No,305761
+223,41845,1893,2013,4,1.5,5270,2331,2902.0,0.0,0.0,2019,Historic,Modern,Good,Very Good,Built-in,Asphalt,Yes,No,864288
+224,1497,2019,2018,4,2.0,4649,1972,,3.0,200.0,2018,Suburb,Cape Cod,Excellent,Excellent,Detached,Metal,Yes,Yes,840742
+225,24809,1967,1957,3,3.0,1304,1936,1954.0,0.0,0.0,2022,Valley,Victorian,Good,Average,Attached,Slate,Yes,Yes,346326
+226,35998,1939,1983,3,1.5,3679,829,510.0,0.0,0.0,2022,Historic,Bungalow,Fair,Good,Attached,Asphalt,Yes,Yes,627771
+227,45842,1888,1997,5,3.5,5616,4854,686.0,2.0,0.0,2018,Hill,Victorian,Very Good,Very Good,Attached,Metal,Yes,No,879178
+228,16387,1883,2005,3,2.0,1297,4738,1137.0,1.0,400.0,2018,Waterfront,Colonial,Fair,Good,Attached,Tile,No,No,354936
+229,23971,2021,2014,3,4.0,2232,4508,1412.0,3.0,0.0,2019,Modern,Bungalow,Very Good,Average,Attached,Tile,Yes,Yes,541425
+230,26484,2016,1980,4,3.0,1213,5222,1510.0,2.0,500.0,2019,Modern,Colonial,Good,Good,Detached,Wood Shake,Yes,No,453704
+231,29148,2009,1953,3,3.0,2577,1888,570.0,2.0,0.0,2019,Historic,Colonial,Good,Good,Detached,Tile,Yes,Yes,588819
+232,43407,1989,1999,3,2.0,4672,4685,714.0,3.0,0.0,2021,Green,Colonial,Good,Good,Carport,Wood Shake,Yes,Yes,716771
+233,21966,1893,2018,3,0.5,4543,1219,1338.0,2.0,0.0,2022,Suburb,Contemporary,Excellent,Good,Attached,Tile,No,Yes,708598
+234,45657,1991,1979,4,2.0,2399,3735,2286.0,2.0,0.0,2018,Waterfront,Bungalow,Very Good,Very Good,Attached,Tile,Yes,Yes,660937
+235,17008,1921,2008,3,2.0,1729,5076,2350.0,2.0,200.0,2022,Suburb,Bungalow,Good,Average,Attached,Tile,No,Yes,397311
+236,27670,1885,2016,2,1.0,5295,2631,2654.0,2.0,300.0,2022,Modern,Contemporary,Good,Average,Detached,Wood Shake,Yes,Yes,745829
+237,4111,1900,1994,3,2.0,1416,1600,990.0,2.0,0.0,2019,Valley,Modern,Good,Good,Attached,Wood Shake,No,Yes,326341
+238,48311,1996,1953,4,2.0,5937,1172,333.0,2.0,300.0,2019,Modern,Contemporary,Good,Average,Carport,Slate,Yes,No,849422
+239,7846,1878,1975,2,2.5,4786,1016,2160.0,3.0,0.0,2022,Valley,Ranch,Very Good,Excellent,Detached,Asphalt,Yes,Yes,803282
+240,36054,1900,1976,6,2.5,1365,3032,1644.0,2.0,300.0,2019,Valley,Victorian,Fair,Average,Attached,Asphalt,No,Yes,427281
+241,31506,2010,1995,3,1.5,2908,4170,361.0,4.0,0.0,2021,Downtown,Victorian,Average,Good,Attached,Asphalt,No,Yes,480865
+242,42406,1904,2013,6,4.0,1779,1281,1880.0,,400.0,2018,Modern,Colonial,Excellent,Very Good,Built-in,Tile,Yes,No,621815
+243,12711,2005,2000,5,1.5,927,4023,2848.0,2.0,500.0,2022,Green,Bungalow,Excellent,Fair,Built-in,Asphalt,Yes,Yes,552391
+244,4211,1982,1999,3,2.0,848,4058,2144.0,3.0,300.0,2018,Modern,Bungalow,Poor,Very Good,Attached,Wood Shake,Yes,No,256930
+245,3034,1950,1955,2,2.0,1769,2886,1981.0,0.0,400.0,2021,Suburb,Colonial,Average,Good,Attached,Slate,No,No,244862
+246,19527,1929,2008,2,3.0,5963,5282,2063.0,2.0,400.0,2019,Historic,Ranch,Excellent,Poor,Detached,Metal,Yes,Yes,1000617
+247,9980,1897,1964,3,1.0,5427,2089,2603.0,2.0,0.0,2020,Hill,Victorian,Good,Very Good,Detached,Slate,No,Yes,743998
+248,20660,1900,1979,4,2.0,2063,5495,1977.0,2.0,500.0,2021,Hill,Contemporary,Good,Poor,Attached,Asphalt,Yes,No,436884
+249,19643,1875,1991,3,2.5,5208,2001,375.0,1.0,200.0,2020,Green,Modern,Average,Good,Attached,Asphalt,Yes,Yes,732607
+250,7059,1970,1986,3,1.5,2455,4294,741.0,2.0,0.0,2018,Valley,Cape Cod,Very Good,Poor,Attached,Wood Shake,Yes,Yes,545219
+251,24378,2012,1991,3,2.5,1219,4818,389.0,,,2022,Green,Ranch,Average,Fair,Carport,Slate,Yes,Yes,325567
+252,36453,1910,1984,5,3.5,4244,3580,2667.0,2.0,0.0,2019,Hill,Bungalow,Average,Very Good,Attached,Wood Shake,Yes,No,669630
+253,12411,1886,1955,2,4.0,3022,1576,1240.0,3.0,300.0,2021,Green,Cape Cod,Average,Good,Built-in,Wood Shake,Yes,No,483559
+254,38804,1990,2017,1,1.0,1802,1600,823.0,3.0,500.0,2019,Waterfront,Colonial,Excellent,Average,Detached,Metal,No,No,579742
+255,3102,1900,1967,2,1.5,1297,1002,2367.0,2.0,300.0,2020,Suburb,Victorian,Good,Good,Attached,Wood Shake,Yes,Yes,320073
+256,9455,1946,2022,5,2.0,3973,1839,2243.0,3.0,500.0,2020,Suburb,Cape Cod,Very Good,Good,Detached,Wood Shake,No,Yes,707362
+257,9420,1987,1978,4,2.0,4749,4385,417.0,2.0,0.0,2022,Green,Colonial,Good,Very Good,Attached,Metal,Yes,Yes,785557
+258,40684,1903,2008,3,1.5,3305,1123,606.0,2.0,0.0,2020,Suburb,Bungalow,Very Good,Good,Detached,Tile,No,Yes,587207
+259,48325,2001,1996,2,1.5,2888,2386,567.0,2.0,200.0,2022,Waterfront,Colonial,Very Good,Very Good,Detached,Tile,No,No,597703
+260,48554,1955,1966,3,3.5,5525,3850,543.0,2.0,400.0,2021,Historic,Contemporary,Very Good,Good,Attached,Metal,No,Yes,999484
+261,23218,1893,1971,2,3.0,1288,1550,2278.0,1.0,500.0,2022,Downtown,Cape Cod,Excellent,Good,Attached,Wood Shake,No,Yes,453366
+262,21745,1898,2017,5,1.0,5172,4272,883.0,2.0,0.0,2020,Waterfront,Cape Cod,Good,Excellent,Built-in,Asphalt,Yes,Yes,887587
+263,31606,1952,2018,4,2.0,2107,4416,2568.0,2.0,0.0,2018,Suburb,Victorian,Good,Average,Attached,Slate,No,No,454144
+264,17946,1997,1986,3,2.0,5546,4518,702.0,2.0,400.0,2022,Suburb,Colonial,Very Good,Average,Attached,Asphalt,No,Yes,840189
+265,48143,1963,1998,5,1.5,5422,1829,1223.0,4.0,300.0,2019,Modern,Victorian,Very Good,Average,Attached,Asphalt,Yes,Yes,899327
+266,32365,1892,1962,3,2.5,4090,4614,2893.0,2.0,500.0,2018,Suburb,Cape Cod,Good,Average,Carport,Wood Shake,Yes,Yes,648842
+267,26499,1918,1983,4,2.5,4140,3867,2720.0,1.0,0.0,2022,Historic,Colonial,Fair,Average,Detached,Slate,Yes,Yes,692308
+268,43276,1972,2002,5,3.0,2329,4451,,2.0,0.0,2019,Hill,Colonial,Good,Good,Detached,Slate,Yes,No,543599
+269,17671,1955,2000,3,2.5,1694,2997,2068.0,2.0,0.0,2018,Downtown,Victorian,Good,Good,Attached,Tile,Yes,No,401515
+270,13135,1877,1952,4,2.0,5498,2073,2635.0,2.0,0.0,2022,Waterfront,Contemporary,Average,Average,Attached,Metal,Yes,Yes,866303
+271,47236,2018,1991,3,2.5,2759,3134,2945.0,0.0,0.0,2021,Green,Colonial,Very Good,Average,Attached,Wood Shake,Yes,No,564195
+272,3349,2002,1981,3,2.0,5975,3268,1786.0,2.0,,2019,Suburb,Contemporary,Average,Average,Attached,Slate,No,Yes,771285
+273,32916,1872,2000,2,2.5,5272,1711,1619.0,3.0,200.0,2021,Modern,Ranch,Good,Average,Detached,Wood Shake,Yes,No,745495
+274,39491,1929,1995,3,2.0,3686,1275,1457.0,2.0,0.0,2020,Modern,Modern,Good,Good,Detached,Tile,No,Yes,615088
+275,48657,1995,1970,4,1.5,1100,1660,2418.0,3.0,300.0,2022,Valley,Ranch,Good,Fair,Attached,Asphalt,Yes,No,317857
+276,22232,1886,1993,5,1.5,3555,2883,1583.0,3.0,400.0,2022,Downtown,Modern,Fair,Excellent,Detached,Slate,Yes,Yes,611645
+277,31155,1935,1960,4,2.0,2924,3154,1914.0,,0.0,2019,Modern,Ranch,Good,Average,Attached,Tile,Yes,Yes,515008
+278,8458,1896,2017,5,3.5,4112,4040,77.0,2.0,0.0,2022,Valley,Modern,Fair,Very Good,Attached,Wood Shake,Yes,Yes,666033
+279,44316,1895,1950,4,1.5,756,5197,1308.0,2.0,0.0,2020,Downtown,Colonial,Average,Fair,Carport,Tile,Yes,Yes,194109
+280,8700,1883,2012,2,2.0,2575,5135,647.0,2.0,0.0,2022,Suburb,Victorian,Poor,Good,Detached,Tile,Yes,Yes,435469
+281,43942,1889,1973,3,2.0,5243,1595,2187.0,2.0,0.0,2018,Downtown,Victorian,Average,Good,Detached,Tile,Yes,Yes,689292
+282,16451,1886,1962,2,2.5,4998,523,552.0,2.0,500.0,2021,Downtown,Bungalow,Average,Very Good,Attached,Tile,Yes,Yes,656655
+283,2454,1898,1960,4,1.0,4468,5219,997.0,1.0,300.0,2020,Green,Modern,Good,Good,Attached,Tile,Yes,Yes,681669
+284,5799,1943,2000,5,3.5,5533,4056,281.0,3.0,,2020,Suburb,Bungalow,Excellent,Excellent,Attached,Tile,Yes,Yes,934175
+285,7595,1931,1966,2,3.0,4997,1579,1281.0,2.0,0.0,2021,Historic,Contemporary,Good,Good,Carport,Metal,Yes,No,812161
+286,13483,2016,1973,4,2.5,2053,4818,1846.0,3.0,500.0,2021,Modern,Contemporary,Good,Good,Detached,Wood Shake,Yes,Yes,534597
+287,30599,1964,1968,4,2.5,3110,678,,,0.0,2020,Valley,Bungalow,Average,Very Good,Attached,Asphalt,Yes,Yes,553426
+288,14174,1924,1986,4,0.5,5687,3347,2487.0,3.0,200.0,2021,Green,Modern,Very Good,Good,Built-in,Wood Shake,Yes,No,848184
+289,34011,1879,1957,3,2.0,5011,2460,2317.0,2.0,0.0,2019,Green,Victorian,Good,Good,Attached,Slate,Yes,Yes,737534
+290,6839,1950,1977,3,3.0,3302,1973,1157.0,0.0,0.0,2021,Historic,Modern,Good,Average,Built-in,Slate,Yes,Yes,653335
+291,43705,1898,1954,1,1.0,3634,5388,2793.0,2.0,200.0,2018,Valley,Contemporary,Average,Very Good,Attached,Wood Shake,Yes,Yes,505256
+292,49654,1921,1966,3,2.0,722,5479,103.0,2.0,0.0,2018,Hill,Colonial,Average,Good,Attached,Tile,Yes,Yes,303450
+293,3857,2002,1985,1,2.5,2902,1712,765.0,2.0,200.0,2019,Modern,Bungalow,Good,Good,Attached,Metal,No,Yes,482774
+294,39660,1964,1968,4,1.5,1909,1309,2142.0,2.0,0.0,2021,Valley,Bungalow,Good,Fair,Attached,Asphalt,Yes,No,455045
+295,17782,1895,2013,2,3.5,2996,919,,0.0,0.0,2018,Valley,Contemporary,Very Good,Good,Built-in,Tile,Yes,Yes,548972
+296,3500,1931,1960,5,1.5,1448,4159,1596.0,2.0,0.0,2022,Downtown,Modern,Average,Good,Built-in,Wood Shake,No,No,367901
+297,48240,1993,2003,3,3.0,1504,4316,479.0,2.0,300.0,2021,Hill,Bungalow,Fair,Good,Detached,Wood Shake,No,Yes,377353
+298,4261,2002,1994,4,2.0,833,1778,2827.0,2.0,0.0,2019,Suburb,Victorian,Good,Average,Carport,Metal,Yes,Yes,363096
+299,48275,2019,1996,3,2.5,5116,3023,2060.0,2.0,0.0,2021,Suburb,Bungalow,Very Good,Average,Attached,Metal,No,No,825370
+300,22657,1917,1961,4,2.0,3137,1940,1963.0,4.0,,2020,Waterfront,Modern,Good,Average,Carport,Wood Shake,Yes,No,695795
+301,13269,1886,1970,5,2.0,1133,1840,2648.0,2.0,400.0,2020,Hill,Contemporary,Good,Good,Carport,Tile,Yes,No,388658
+302,4169,1888,1960,2,3.0,5841,2721,2142.0,2.0,0.0,2018,Downtown,Victorian,Average,Average,Attached,Tile,No,No,714689
+303,48060,1997,1954,3,2.0,5668,2892,2340.0,3.0,300.0,2020,Waterfront,Victorian,Good,Good,Attached,Tile,No,Yes,927908
+304,29943,1955,2005,4,2.0,4371,1861,2072.0,2.0,500.0,2019,Waterfront,Bungalow,Very Good,Good,Built-in,Asphalt,Yes,Yes,845412
+305,26036,1880,1969,2,2.0,4436,1091,,0.0,400.0,2018,Suburb,Modern,Very Good,Excellent,Attached,Asphalt,No,Yes,691290
+306,39767,1934,1990,2,2.5,4739,1026,1528.0,0.0,0.0,2019,Valley,Bungalow,Fair,Fair,Built-in,Tile,No,Yes,590803
+307,24628,1988,1995,3,2.0,2798,3003,1189.0,2.0,0.0,2019,Downtown,Cape Cod,Average,Fair,Attached,Wood Shake,Yes,Yes,494865
+308,27176,2001,1961,2,3.5,3617,1792,938.0,2.0,300.0,2020,Green,Colonial,Good,Good,Detached,Metal,Yes,Yes,618631
+309,22595,1959,2019,4,2.0,952,2154,761.0,2.0,300.0,2020,Green,Contemporary,Fair,Good,Detached,Slate,Yes,Yes,329539
+310,5287,1943,1966,3,2.0,5761,5406,653.0,,500.0,2019,Hill,Cape Cod,Good,Poor,Attached,Metal,No,No,785600
+311,23699,2010,1968,5,2.5,5534,687,1669.0,2.0,0.0,2020,Waterfront,Colonial,Good,Very Good,Attached,Metal,Yes,Yes,950259
+312,47514,1935,1975,4,2.5,1829,3258,2685.0,2.0,0.0,2020,Downtown,Victorian,Average,Good,Attached,Slate,No,Yes,432113
+313,35286,1943,1997,4,3.0,3964,1028,2538.0,4.0,400.0,2020,Suburb,Bungalow,Very Good,Average,Attached,Tile,Yes,Yes,736984
+314,22180,1892,2001,4,4.0,1001,933,1931.0,2.0,0.0,2021,Waterfront,Colonial,Average,Average,Built-in,Metal,Yes,Yes,472177
+315,6035,1889,2019,5,2.0,2677,4012,1126.0,3.0,,2019,Waterfront,Ranch,Excellent,Very Good,Attached,Slate,Yes,Yes,715948
+316,45364,1935,2004,3,1.0,3463,2304,1925.0,4.0,0.0,2022,Historic,Colonial,Very Good,Average,Built-in,Wood Shake,No,No,693032
+317,5855,1953,1982,5,1.0,4705,802,574.0,1.0,0.0,2019,Suburb,Bungalow,Good,Average,Attached,Wood Shake,Yes,Yes,784375
+318,43214,1981,2011,4,2.5,3941,4682,2341.0,2.0,0.0,2018,Green,Bungalow,Fair,Average,Detached,Wood Shake,Yes,No,616436
+319,42118,1966,1972,4,3.0,3757,937,2943.0,2.0,300.0,2020,Historic,Contemporary,Very Good,Good,Carport,Tile,Yes,Yes,806344
+320,46825,1903,1964,4,1.5,1250,3088,1329.0,3.0,500.0,2020,Suburb,Colonial,Very Good,Very Good,Attached,Metal,Yes,Yes,490328
+321,21130,1882,1976,3,1.5,2287,1332,1277.0,2.0,500.0,2022,Suburb,Bungalow,Average,Average,Carport,Metal,Yes,No,390465
+322,18729,1916,2013,3,1.0,2522,1296,1203.0,4.0,0.0,2018,Historic,Bungalow,Good,Average,Detached,Asphalt,No,Yes,571570
+323,8193,1904,2000,4,3.0,5960,1059,,0.0,0.0,2021,Green,Cape Cod,Average,Average,Attached,Wood Shake,Yes,Yes,825339
+324,15673,1973,2002,1,2.0,3917,4088,,2.0,300.0,2019,Modern,Contemporary,Excellent,Good,Carport,Tile,Yes,Yes,654459
+325,48633,2007,2000,4,2.0,4196,1261,519.0,2.0,300.0,2021,Downtown,Cape Cod,Very Good,Average,Attached,Slate,Yes,Yes,740984
+326,4736,1882,1996,3,2.0,5109,4074,1639.0,2.0,200.0,2018,Downtown,Contemporary,Excellent,Very Good,Attached,Tile,No,Yes,835696
+327,10054,1959,1953,2,3.0,4979,4285,2593.0,1.0,0.0,2022,Modern,Contemporary,Very Good,Fair,Detached,Metal,Yes,No,724224
+328,11977,1912,1956,2,2.5,1412,3014,2283.0,2.0,0.0,2018,Downtown,Cape Cod,Good,Poor,Built-in,Wood Shake,Yes,Yes,409094
+329,7195,2016,1984,1,2.5,2875,1184,462.0,0.0,500.0,2022,Valley,Contemporary,Average,Fair,Built-in,Asphalt,Yes,Yes,459042
+330,21038,1947,1997,3,1.5,4772,4733,1251.0,2.0,0.0,2021,Waterfront,Ranch,Average,Very Good,Attached,Tile,Yes,Yes,784224
+331,32046,1992,2022,3,2.0,4549,1077,1848.0,3.0,400.0,2021,Downtown,Victorian,Average,Good,None,Asphalt,Yes,Yes,714499
+332,49704,1917,2021,6,2.5,3133,5305,482.0,3.0,0.0,2018,Valley,Bungalow,Good,Excellent,Built-in,Metal,Yes,Yes,674797
+333,33652,1951,1994,4,4.0,4001,727,2477.0,2.0,300.0,2018,Waterfront,Modern,Excellent,Average,Carport,Slate,No,Yes,892953
+334,41090,1925,2021,2,1.5,970,2828,342.0,2.0,200.0,2020,Downtown,Contemporary,Excellent,Average,Attached,Tile,Yes,Yes,357532
+335,43219,1957,1968,4,0.5,2494,3231,1196.0,2.0,0.0,2022,Suburb,Victorian,Average,Good,Detached,Metal,Yes,Yes,424763
+336,6900,1963,2012,5,1.0,5606,1327,1462.0,1.0,0.0,2020,Modern,Contemporary,Good,Good,Carport,Wood Shake,Yes,Yes,811032
+337,30424,2019,1987,4,2.0,3162,930,1202.0,2.0,0.0,2019,Hill,Victorian,Good,Good,Attached,Tile,Yes,No,612963
+338,28943,1968,2016,2,3.0,4993,1563,1621.0,1.0,400.0,2019,Downtown,Modern,Good,Average,None,Asphalt,Yes,Yes,737926
+339,42064,1873,2008,5,0.5,4094,2209,2180.0,3.0,0.0,2018,Hill,Colonial,Good,Poor,Attached,Tile,No,No,603435
+340,10307,1904,2018,4,2.0,1779,1734,2398.0,3.0,0.0,2021,Downtown,Ranch,Good,Poor,Attached,Metal,No,Yes,466053
+341,47014,1948,1962,2,2.0,3578,801,2553.0,2.0,0.0,2019,Suburb,Bungalow,Excellent,Good,Carport,Metal,No,Yes,706680
+342,38710,1987,1996,2,1.0,5423,1920,2131.0,2.0,0.0,2019,Modern,Colonial,Good,Good,None,Asphalt,Yes,Yes,798366
+343,45380,2021,2010,4,2.0,1303,5128,992.0,,0.0,2020,Green,Cape Cod,Very Good,Very Good,Attached,Metal,No,Yes,408002
+344,41747,1974,1980,2,1.5,5957,1268,,2.0,0.0,2020,Modern,Modern,Average,Average,Attached,Tile,Yes,Yes,774547
+345,9508,1974,1971,4,2.0,5876,1904,2908.0,2.0,300.0,2019,Hill,Ranch,Average,Very Good,Built-in,Asphalt,No,No,761758
+346,19889,1961,1992,3,2.5,2285,943,2390.0,2.0,500.0,2018,Valley,Ranch,Good,Average,Carport,Metal,No,Yes,533525
+347,44784,1993,2016,5,2.0,3757,3604,2913.0,1.0,0.0,2020,Suburb,Ranch,Very Good,Fair,Detached,Metal,Yes,No,712617
+348,18753,2014,2003,4,1.5,5706,4855,1189.0,3.0,,2019,Hill,Modern,Excellent,Excellent,Detached,Tile,Yes,Yes,948694
+349,37512,1977,1959,2,3.5,4685,3805,2340.0,2.0,500.0,2021,Hill,Contemporary,Good,Good,Built-in,Metal,Yes,Yes,711923
+350,44825,1990,1991,2,2.5,5389,2038,1603.0,3.0,0.0,2020,Historic,Contemporary,Very Good,Good,Attached,Tile,No,Yes,918321
+351,48502,1920,2013,4,2.5,2095,4430,1193.0,3.0,,2019,Historic,Cape Cod,Good,Good,None,Wood Shake,Yes,Yes,595368
+352,33935,1975,1970,4,1.0,4388,1831,597.0,4.0,0.0,2022,Suburb,Contemporary,Average,Average,Attached,Tile,No,No,597758
+353,35128,1932,2015,4,1.0,1299,569,644.0,1.0,200.0,2020,Suburb,Colonial,Very Good,Good,Detached,Slate,Yes,No,450705
+354,20011,1994,1990,3,0.5,1213,3935,447.0,,0.0,2022,Suburb,Bungalow,Very Good,Very Good,Attached,Metal,Yes,Yes,389627
+355,4720,2005,1973,3,1.5,1766,980,2737.0,,0.0,2020,Waterfront,Ranch,Average,Average,Attached,Wood Shake,Yes,Yes,518664
+356,32516,1880,1984,1,2.0,3586,4594,2902.0,1.0,0.0,2020,Valley,Cape Cod,Average,Good,Built-in,Asphalt,No,Yes,518321
+357,1601,1877,2005,4,3.5,3353,3996,2549.0,2.0,0.0,2022,Downtown,Cape Cod,Good,Good,None,Slate,Yes,No,612117
+358,46536,1944,1979,2,2.0,5605,3293,763.0,2.0,0.0,2018,Green,Ranch,Average,Average,Detached,Asphalt,Yes,Yes,759407
+359,1999,1974,2006,3,2.0,1788,3392,734.0,2.0,200.0,2019,Historic,Colonial,Excellent,Average,Built-in,Slate,Yes,No,585826
+360,1490,1912,1996,4,2.0,5085,1698,1642.0,2.0,200.0,2018,Modern,Contemporary,Good,Fair,Attached,Wood Shake,Yes,Yes,761368
+361,11792,1985,1984,5,1.0,5564,2872,2297.0,3.0,200.0,2018,Modern,Ranch,Average,Good,Built-in,Wood Shake,No,No,827071
+362,37043,1879,1968,3,2.5,3214,2392,600.0,0.0,0.0,2019,Hill,Ranch,Average,Very Good,Attached,Wood Shake,Yes,No,460426
+363,7402,1943,1957,3,2.0,4669,2383,2172.0,2.0,500.0,2021,Historic,Modern,Excellent,Good,Attached,Slate,No,No,876044
+364,21078,1963,1975,4,3.0,3984,1297,2160.0,2.0,,2018,Downtown,Victorian,Very Good,Average,Attached,Tile,No,Yes,703317
+365,27941,1933,2020,4,4.0,5266,517,980.0,2.0,300.0,2018,Suburb,Cape Cod,Very Good,Good,Detached,Asphalt,Yes,Yes,868081
+366,35884,1955,1979,3,1.5,2896,543,1782.0,2.0,300.0,2018,Modern,Colonial,Fair,Very Good,None,Tile,No,Yes,449996
+367,34045,1933,1956,5,2.0,4883,654,2197.0,0.0,0.0,2021,Historic,Colonial,Very Good,Average,Detached,Tile,No,Yes,918714
+368,24393,1982,2016,4,3.0,1489,5462,2922.0,,0.0,2020,Valley,Contemporary,Good,Very Good,Attached,Metal,No,No,440113
+369,1869,1998,2014,3,3.0,4175,3948,2390.0,0.0,200.0,2022,Valley,Colonial,Good,Good,Attached,Asphalt,No,Yes,682855
+370,39510,1878,1985,3,2.0,3853,5338,579.0,1.0,300.0,2022,Green,Contemporary,Excellent,Poor,Detached,Slate,Yes,Yes,654245
+371,35963,1955,1974,3,3.5,2364,4580,782.0,2.0,0.0,2021,Waterfront,Modern,Fair,Average,Attached,Metal,Yes,Yes,567839
+372,37931,2003,1986,4,1.0,2009,1925,2368.0,2.0,0.0,2018,Historic,Modern,Good,Good,Attached,Metal,Yes,No,524425
+373,46981,2005,1950,1,3.5,1564,4820,2869.0,2.0,0.0,2022,Suburb,Bungalow,Fair,Good,Detached,Wood Shake,No,Yes,346569
+374,8755,1929,1964,4,1.0,4563,4812,531.0,,300.0,2021,Hill,Contemporary,Good,Very Good,None,Slate,No,Yes,763845
+375,5314,1893,1986,4,2.0,4063,4139,1512.0,4.0,,2019,Green,Cape Cod,Average,Good,Attached,Tile,Yes,Yes,571733
+376,12393,1998,1962,3,3.0,4224,4626,2539.0,4.0,0.0,2022,Green,Modern,Excellent,Average,Attached,Tile,Yes,Yes,837383
+377,19370,1874,1957,4,1.5,4486,2392,611.0,2.0,300.0,2019,Waterfront,Contemporary,Good,Average,Built-in,Tile,Yes,No,854093
+378,37077,1998,1954,5,2.0,723,1397,2299.0,2.0,0.0,2018,Suburb,Cape Cod,Good,Good,Built-in,Wood Shake,No,Yes,351006
+379,17838,1912,2009,1,2.0,3703,3924,2005.0,2.0,0.0,2022,Green,Cape Cod,Very Good,Average,Carport,Tile,Yes,Yes,616595
+380,12029,1977,2022,3,3.5,1010,5040,1100.0,2.0,0.0,2021,Waterfront,Colonial,Excellent,Good,Attached,Asphalt,Yes,Yes,606097
+381,35477,1885,1950,3,3.0,1931,1758,1670.0,2.0,300.0,2020,Historic,Bungalow,Good,Average,Attached,Tile,Yes,Yes,464973
+382,46317,1883,1985,5,2.5,4488,2515,1415.0,2.0,0.0,2022,Downtown,Victorian,Good,Fair,None,Tile,Yes,Yes,752785
+383,2084,1958,1984,5,2.5,3411,5333,1435.0,2.0,0.0,2022,Green,Ranch,Fair,Average,Attached,Asphalt,Yes,Yes,578278
+384,29051,1883,2015,3,3.0,5501,2202,,2.0,0.0,2022,Modern,Ranch,Poor,Average,Detached,Wood Shake,No,Yes,802533
+385,42164,2012,2012,4,2.0,1121,1373,874.0,1.0,0.0,2022,Historic,Bungalow,Good,Good,Attached,Metal,Yes,Yes,460678
+386,41628,1896,1972,3,2.0,2473,1065,2248.0,2.0,400.0,2021,Suburb,Contemporary,Fair,Average,Detached,Slate,No,No,389789
+387,13833,1916,1958,3,2.5,4268,2518,216.0,2.0,400.0,2021,Hill,Contemporary,Good,Very Good,Built-in,Wood Shake,Yes,No,694998
+388,41411,1993,1983,3,2.0,1646,2385,375.0,2.0,400.0,2020,Hill,Contemporary,Poor,Good,Attached,Tile,Yes,No,377440
+389,41274,2018,1995,3,1.0,1886,2623,1609.0,2.0,0.0,2021,Suburb,Victorian,Good,Good,Built-in,Metal,Yes,No,448478
+390,7101,1926,1953,3,1.0,2534,5142,10.0,2.0,0.0,2021,Waterfront,Cape Cod,Good,Average,Attached,Slate,No,Yes,620312
+391,20490,1971,1979,4,1.0,2264,2814,2939.0,2.0,0.0,2018,Valley,Ranch,Average,Good,None,Slate,No,Yes,402443
+392,40054,2007,2021,1,3.0,5644,4912,1613.0,2.0,200.0,2018,Suburb,Bungalow,Average,Poor,Attached,Slate,Yes,Yes,796871
+393,30892,1990,1952,5,2.0,2647,4383,2482.0,2.0,400.0,2019,Modern,Contemporary,Good,Excellent,Attached,Asphalt,No,Yes,613623
+394,11947,1924,1963,2,2.5,2008,3692,817.0,0.0,0.0,2020,Green,Modern,Good,Good,Attached,Asphalt,Yes,Yes,382944
+395,10016,1903,2009,3,2.0,3686,2359,1296.0,2.0,0.0,2018,Historic,Colonial,Good,Poor,Built-in,Metal,Yes,Yes,668450
+396,24655,1922,1994,3,1.5,1086,524,2978.0,2.0,200.0,2020,Hill,Victorian,Very Good,Good,Built-in,Tile,Yes,Yes,393916
+397,23309,1915,1983,4,2.0,1861,4003,690.0,2.0,0.0,2020,Downtown,Contemporary,Average,Average,Attached,Metal,No,Yes,382509
+398,25676,1953,1994,2,3.0,3958,4755,1599.0,2.0,0.0,2022,Hill,Ranch,Fair,Poor,Detached,Tile,Yes,Yes,642071
+399,46391,2017,2010,3,2.5,5511,1637,1532.0,3.0,300.0,2020,Valley,Colonial,Fair,Very Good,Built-in,Wood Shake,Yes,Yes,760132
+400,6080,2021,1965,5,3.5,4633,5495,1155.0,4.0,0.0,2022,Green,Bungalow,Good,Poor,Built-in,Slate,Yes,Yes,838239
+401,3668,1908,2015,3,2.5,3547,1689,2902.0,0.0,400.0,2019,Hill,Contemporary,Good,Good,Detached,Slate,Yes,Yes,558935
+402,13339,1967,1989,3,2.5,5221,5298,,4.0,400.0,2019,Valley,Ranch,Average,Excellent,Built-in,Asphalt,Yes,No,752354
+403,7955,1927,1966,4,2.5,2139,4596,783.0,2.0,300.0,2019,Green,Colonial,Good,Average,Detached,Wood Shake,Yes,Yes,558100
+404,42241,1976,1983,2,3.5,4142,3657,2366.0,2.0,500.0,2022,Modern,Modern,Good,Average,Attached,Wood Shake,Yes,Yes,728741
+405,5795,1930,1965,3,3.0,5180,2867,2891.0,0.0,0.0,2022,Green,Victorian,Excellent,Poor,Attached,Tile,No,Yes,855755
+406,12193,2002,2009,3,1.0,755,4977,1972.0,3.0,300.0,2019,Suburb,Bungalow,Very Good,Fair,None,Wood Shake,Yes,Yes,396343
+407,26847,1906,2015,3,2.0,4024,2241,1876.0,1.0,0.0,2022,Hill,Ranch,Good,Poor,Attached,Asphalt,Yes,Yes,645144
+408,23686,1964,2015,3,2.5,805,4188,2668.0,3.0,0.0,2021,Waterfront,Cape Cod,Good,Very Good,Attached,Tile,Yes,Yes,445579
+409,14703,1968,1962,2,2.5,3901,4246,784.0,,0.0,2021,Historic,Modern,Excellent,Very Good,Carport,Metal,Yes,No,831596
+410,33397,2006,2005,3,1.5,1369,1397,396.0,2.0,500.0,2022,Waterfront,Victorian,Excellent,Good,Attached,Tile,No,Yes,612336
+411,14421,1947,1980,1,3.0,5171,4523,1081.0,2.0,0.0,2022,Historic,Victorian,Good,Average,Built-in,Metal,Yes,Yes,822931
+412,12266,1920,1983,4,3.5,1442,1216,1503.0,1.0,0.0,2018,Hill,Cape Cod,Good,Very Good,Built-in,Tile,No,Yes,409094
+413,34921,1965,1988,3,1.5,1666,4467,2033.0,1.0,0.0,2018,Modern,Modern,Good,Good,None,Slate,No,Yes,377441
+414,29612,1895,2016,3,3.0,1007,4521,1614.0,2.0,200.0,2020,Hill,Ranch,Good,Average,Attached,Metal,No,Yes,354363
+415,23977,2019,1957,5,1.0,2838,3715,459.0,1.0,0.0,2020,Historic,Victorian,Good,Average,Attached,Asphalt,Yes,Yes,643948
+416,32589,1908,2004,4,1.0,4164,890,2108.0,2.0,300.0,2020,Modern,Bungalow,Average,Fair,Carport,Metal,Yes,No,636735
+417,32324,1875,1976,1,1.5,5597,4384,2416.0,2.0,400.0,2019,Downtown,Colonial,Excellent,Very Good,Attached,Metal,Yes,Yes,848670
+418,43975,1979,2002,5,1.0,809,2199,2766.0,3.0,300.0,2021,Modern,Bungalow,Good,Good,Detached,Tile,No,Yes,334637
+419,6077,1997,1988,3,3.0,4332,3537,545.0,2.0,300.0,2019,Hill,Contemporary,Very Good,Good,Built-in,Slate,Yes,Yes,727751
+420,31049,1891,2014,2,1.0,5135,732,2543.0,0.0,500.0,2022,Downtown,Victorian,Good,Good,Attached,Tile,Yes,No,702073
+421,16638,1921,1966,4,2.0,5774,2426,496.0,2.0,0.0,2018,Downtown,Colonial,Very Good,Good,Carport,Tile,Yes,Yes,861309
+422,3791,1967,1979,3,1.0,2615,3631,504.0,2.0,300.0,2022,Historic,Modern,Average,Poor,Detached,Slate,No,No,488991
+423,28536,1976,2002,3,2.0,4963,3806,1092.0,3.0,500.0,2022,Downtown,Colonial,Good,Good,Attached,Tile,No,No,724961
+424,49396,1988,1962,3,1.0,1256,3224,2208.0,3.0,0.0,2018,Downtown,Colonial,Good,Very Good,Attached,Slate,Yes,Yes,337445
+425,15899,1969,1970,3,2.5,5700,5301,1637.0,2.0,0.0,2022,Suburb,Cape Cod,Good,Poor,Attached,Asphalt,Yes,Yes,842506
+426,20808,1937,1968,3,1.5,804,733,717.0,0.0,0.0,2020,Modern,Colonial,Very Good,Excellent,Attached,Slate,Yes,No,329485
+427,4351,1950,2002,5,3.0,2747,1891,1592.0,3.0,0.0,2018,Green,Victorian,Average,Average,Built-in,Wood Shake,Yes,No,526965
+428,22906,1877,1968,3,3.0,845,3392,,3.0,400.0,2022,Waterfront,Cape Cod,Good,Average,Attached,Slate,No,Yes,499055
+429,22999,1910,2006,5,0.5,3463,1755,268.0,3.0,0.0,2020,Downtown,Cape Cod,Average,Good,Attached,Slate,No,Yes,481772
+430,2176,1986,1974,4,3.0,1573,3038,1946.0,3.0,,2020,Green,Contemporary,Very Good,Very Good,Carport,Wood Shake,Yes,Yes,495249
+431,33393,1996,1980,4,1.0,998,4190,1477.0,2.0,500.0,2021,Waterfront,Contemporary,Average,Good,Detached,Slate,Yes,Yes,396347
+432,5442,1883,2004,4,1.5,3938,1389,2746.0,1.0,0.0,2020,Green,Cape Cod,Good,Good,Attached,Metal,No,Yes,577048
+433,16502,2002,1972,4,1.0,1345,5187,1541.0,2.0,,2019,Downtown,Cape Cod,Average,Good,None,Tile,No,Yes,402137
+434,41034,1889,1981,3,2.0,5433,1245,864.0,2.0,200.0,2018,Waterfront,Ranch,Good,Good,Attached,Tile,No,Yes,933020
+435,8379,1911,2011,3,2.0,3778,2219,2397.0,2.0,,2018,Hill,Contemporary,Very Good,Fair,Carport,Asphalt,No,No,623866
+436,9287,1892,1959,3,3.0,3211,927,109.0,2.0,0.0,2018,Hill,Victorian,Average,Poor,Built-in,Asphalt,Yes,No,556962
+437,40867,2014,2021,5,2.0,1483,1231,2454.0,2.0,0.0,2022,Waterfront,Ranch,Good,Fair,Built-in,Wood Shake,No,Yes,563396
+438,30240,1970,2003,4,2.5,5692,1299,649.0,2.0,300.0,2022,Modern,Modern,Average,Average,Built-in,Metal,No,No,832433
+439,38533,1897,2001,3,1.5,1070,4797,2098.0,2.0,0.0,2019,Downtown,Modern,Good,Average,Detached,Asphalt,No,Yes,317583
+440,18319,1879,1969,2,2.5,1186,1335,1499.0,1.0,300.0,2020,Suburb,Modern,Good,Good,Built-in,Tile,Yes,Yes,339898
+441,47485,1971,1981,3,1.5,2737,634,1110.0,2.0,0.0,2022,Green,Modern,Good,Good,Built-in,Asphalt,No,No,534376
+442,19377,1958,1963,4,1.5,3896,3038,595.0,3.0,400.0,2020,Modern,Modern,Good,Poor,Attached,Asphalt,Yes,Yes,705287
+443,27558,1913,1999,3,1.5,2060,4218,978.0,3.0,0.0,2020,Waterfront,Bungalow,Good,Poor,Attached,Slate,Yes,Yes,554549
+444,22436,1885,1977,4,1.5,4987,540,730.0,2.0,300.0,2022,Modern,Cape Cod,Average,Fair,Carport,Asphalt,Yes,Yes,671972
+445,9611,1949,2002,6,2.0,5525,3867,56.0,2.0,0.0,2022,Green,Victorian,Good,Average,Detached,Wood Shake,Yes,Yes,853799
+446,18514,1873,1973,2,3.0,2961,2915,2785.0,0.0,0.0,2019,Valley,Ranch,Fair,Poor,Carport,Tile,Yes,No,385624
+447,15398,1990,1971,3,1.0,3321,2540,2243.0,2.0,500.0,2021,Suburb,Modern,Very Good,Good,Detached,Wood Shake,Yes,No,633368
+448,29551,1908,1979,3,2.5,1656,4839,1783.0,2.0,0.0,2018,Green,Bungalow,Very Good,Average,Detached,Wood Shake,No,No,447964
+449,39245,1940,2012,3,2.5,1080,3449,1701.0,,0.0,2022,Valley,Contemporary,Average,Good,Attached,Metal,No,No,299077
+450,48330,1912,1953,2,3.0,4349,4761,1286.0,3.0,200.0,2022,Green,Bungalow,Average,Good,Attached,Slate,No,Yes,618045
+451,27245,1933,2008,2,1.5,5593,3966,111.0,2.0,0.0,2020,Green,Bungalow,Fair,Average,Detached,Wood Shake,Yes,No,675999
+452,26616,1931,1957,5,2.0,938,3588,2812.0,0.0,300.0,2021,Waterfront,Victorian,Excellent,Average,Detached,Metal,No,Yes,559928
+453,33517,1996,1961,3,3.5,1805,5323,710.0,1.0,300.0,2022,Downtown,Modern,Very Good,Average,Detached,Tile,Yes,No,515407
+454,9608,1982,1980,3,2.5,2086,1615,1201.0,2.0,0.0,2021,Modern,Bungalow,Good,Poor,Built-in,Tile,Yes,Yes,448354
+455,7249,1885,1983,5,2.0,3252,5078,947.0,2.0,0.0,2018,Modern,Cape Cod,Good,Fair,Detached,Metal,Yes,No,600749
+456,2450,1955,1998,4,1.5,2949,3090,25.0,3.0,0.0,2020,Valley,Bungalow,Average,Good,Built-in,Wood Shake,No,Yes,487849
+457,25244,2001,2006,2,1.5,2227,4073,2457.0,2.0,0.0,2019,Modern,Modern,Good,Average,Attached,Wood Shake,Yes,Yes,440833
+458,35999,1941,1975,4,2.5,2367,3478,757.0,2.0,,2018,Waterfront,Victorian,Very Good,Excellent,Detached,Slate,Yes,Yes,635238
+459,10504,2016,1967,3,2.5,4832,2947,2578.0,2.0,400.0,2021,Suburb,Bungalow,Good,Average,Attached,Slate,Yes,No,737954
+460,2381,1994,1987,4,1.5,3391,1730,1800.0,2.0,,2021,Downtown,Ranch,Very Good,Good,Attached,Tile,Yes,No,701321
+461,30605,1960,1999,4,2.5,4372,3166,1555.0,2.0,0.0,2018,Valley,Colonial,Good,Good,Attached,Slate,No,Yes,693542
+462,18196,1899,1957,4,2.0,2696,5475,2796.0,2.0,200.0,2021,Modern,Contemporary,Average,Average,Attached,Metal,No,Yes,448472
+463,47475,1937,1990,3,2.0,2125,5425,1841.0,2.0,400.0,2019,Waterfront,Colonial,Good,Average,Attached,Tile,Yes,Yes,540956
+464,9105,1876,1955,4,2.5,3512,5354,2293.0,2.0,0.0,2019,Downtown,Colonial,Good,Good,Attached,Wood Shake,Yes,Yes,615093
+465,6537,1916,2018,2,3.0,3947,4758,1104.0,3.0,0.0,2021,Downtown,Victorian,Excellent,Very Good,Attached,Tile,Yes,Yes,798069
+466,21356,2022,1993,2,2.0,3292,3094,661.0,2.0,0.0,2021,Hill,Bungalow,Good,Average,None,Asphalt,No,Yes,595170
+467,46843,1918,2013,3,3.0,2190,3930,908.0,1.0,0.0,2019,Downtown,Colonial,Good,Fair,Attached,Tile,Yes,Yes,465697
+468,47252,1902,1978,2,1.5,1924,3417,2443.0,0.0,0.0,2021,Green,Colonial,Good,Average,Built-in,Slate,Yes,No,343915
+469,4643,2010,1977,3,1.5,3287,3452,521.0,0.0,0.0,2022,Waterfront,Contemporary,Good,Average,Detached,Metal,Yes,No,593270
+470,14800,1881,1960,4,1.5,3764,2495,1856.0,2.0,200.0,2020,Suburb,Modern,Good,Very Good,Attached,Wood Shake,Yes,Yes,599760
+471,30675,1989,2014,5,1.0,1532,4391,1759.0,1.0,300.0,2022,Historic,Cape Cod,Excellent,Good,Attached,Wood Shake,Yes,Yes,549313
+472,10962,1885,1968,3,1.5,5392,806,2973.0,0.0,0.0,2021,Hill,Cape Cod,Average,Fair,Attached,Slate,Yes,Yes,713803
+473,18264,1951,1958,3,1.0,3140,1862,2311.0,2.0,400.0,2021,Waterfront,Bungalow,Average,Average,Built-in,Slate,Yes,Yes,633866
+474,49193,1964,1976,3,3.0,5495,2602,789.0,2.0,500.0,2020,Waterfront,Bungalow,Very Good,Fair,Attached,Slate,Yes,Yes,960693
+475,9430,1881,1983,3,1.5,2346,3530,1297.0,0.0,0.0,2021,Waterfront,Contemporary,Poor,Very Good,Attached,Asphalt,No,Yes,482716
+476,20831,1947,1993,1,2.5,1140,832,1729.0,2.0,0.0,2020,Valley,Modern,Average,Very Good,Attached,Metal,Yes,Yes,240130
+477,2979,1965,2017,5,1.0,2229,3252,171.0,2.0,500.0,2019,Modern,Bungalow,Good,Fair,Detached,Asphalt,Yes,Yes,447353
+478,4806,1976,1964,3,3.5,3665,742,,4.0,0.0,2020,Valley,Cape Cod,Average,Average,Built-in,Slate,No,Yes,611770
+479,14584,1872,2000,3,2.5,3067,2384,,2.0,0.0,2020,Green,Cape Cod,Excellent,Very Good,Attached,Metal,No,Yes,647000
+480,8553,2004,1962,1,0.5,3986,1932,1049.0,1.0,200.0,2022,Suburb,Ranch,Good,Fair,Attached,Slate,Yes,Yes,618019
+481,20428,1891,1998,5,2.5,5890,3050,1492.0,2.0,0.0,2021,Green,Contemporary,Good,Average,Attached,Metal,No,No,923495
+482,29232,1879,2019,4,2.0,5363,802,1885.0,2.0,0.0,2019,Waterfront,Victorian,Average,Average,Attached,Wood Shake,Yes,Yes,838142
+483,10735,1872,2005,5,3.0,5031,4830,475.0,1.0,0.0,2018,Modern,Modern,Average,Poor,Attached,Asphalt,No,Yes,757263
+484,45378,1928,2000,4,2.0,2004,3609,2403.0,3.0,200.0,2020,Green,Contemporary,Good,Poor,Detached,Slate,No,Yes,476952
+485,14596,1935,1986,3,2.5,3734,2686,1049.0,2.0,0.0,2018,Valley,Colonial,Good,Excellent,Detached,Slate,Yes,Yes,629868
+486,31745,1989,1966,3,3.0,4388,4790,33.0,4.0,500.0,2021,Valley,Bungalow,Very Good,Good,Built-in,Tile,Yes,Yes,789125
+487,14545,1899,2007,4,2.0,4673,2050,2311.0,2.0,0.0,2020,Valley,Ranch,Average,Average,Detached,Wood Shake,Yes,Yes,677151
+488,30424,1992,1978,3,0.5,1885,2292,1161.0,2.0,200.0,2018,Suburb,Cape Cod,Good,Average,Attached,Slate,Yes,Yes,413342
+489,31199,1978,1982,4,3.0,3962,1146,815.0,2.0,400.0,2022,Suburb,Ranch,Average,Good,Attached,Asphalt,Yes,Yes,696098
+490,45219,1920,2009,1,2.0,5828,5156,,2.0,300.0,2018,Waterfront,Victorian,Good,Average,Attached,Wood Shake,No,Yes,867787
+491,44525,1991,2004,2,2.0,2807,1212,753.0,2.0,200.0,2022,Hill,Contemporary,Good,Average,Built-in,Slate,Yes,Yes,565655
+492,36547,1915,1959,3,0.5,2540,5008,565.0,3.0,0.0,2019,Green,Ranch,Average,Fair,Attached,Asphalt,Yes,Yes,401450
+493,30522,1927,1996,4,2.0,5020,1037,461.0,2.0,300.0,2021,Waterfront,Contemporary,Good,Good,Carport,Tile,Yes,Yes,786968
+494,27511,1982,1972,4,4.0,3447,734,,3.0,400.0,2018,Valley,Bungalow,Poor,Average,Detached,Tile,Yes,Yes,613813
+495,38520,2005,1970,2,2.0,5377,2896,2702.0,3.0,0.0,2020,Historic,Bungalow,Good,Fair,Attached,Asphalt,Yes,No,830018
+496,27946,1979,1962,3,2.0,4964,2004,80.0,4.0,500.0,2021,Green,Cape Cod,Good,Average,Detached,Wood Shake,Yes,Yes,731042
+497,39949,2019,1982,2,2.5,3833,1874,2804.0,2.0,0.0,2018,Modern,Ranch,Fair,Poor,Attached,Asphalt,No,Yes,605519
+498,24349,1985,1973,2,3.0,4120,5011,1937.0,2.0,400.0,2020,Valley,Bungalow,Excellent,Excellent,Attached,Asphalt,Yes,Yes,723508
+499,15369,1949,1960,3,2.0,2165,2409,869.0,1.0,300.0,2020,Downtown,Contemporary,Good,Good,Attached,Tile,No,Yes,456333
+500,33880,2001,1966,2,2.0,4809,1415,1430.0,2.0,300.0,2020,Historic,Cape Cod,Excellent,Average,Attached,Tile,Yes,Yes,956075
+501,33143,1908,2017,3,3.5,2911,4458,1069.0,,0.0,2020,Historic,Bungalow,Fair,Average,Built-in,Tile,No,Yes,542602
+502,4149,1891,1996,3,2.5,3504,580,598.0,2.0,0.0,2018,Modern,Cape Cod,Excellent,Good,Built-in,Slate,No,No,666071
+503,41458,1897,1974,3,1.0,2243,2583,1634.0,1.0,0.0,2019,Waterfront,Colonial,Fair,Average,Attached,Slate,Yes,Yes,521681
+504,24589,1900,2022,2,1.0,2389,3188,806.0,3.0,0.0,2022,Valley,Contemporary,Good,Good,Attached,Metal,Yes,Yes,432838
+505,45990,1872,1970,2,2.0,2271,2190,1934.0,3.0,400.0,2022,Valley,Cape Cod,Excellent,Good,Attached,Slate,Yes,Yes,558071
+506,36557,1990,1961,2,1.5,5847,1256,1076.0,2.0,300.0,2022,Hill,Modern,Average,Average,Built-in,Wood Shake,No,No,751428
+507,11123,1906,1986,2,1.5,5241,3170,703.0,2.0,400.0,2019,Downtown,Bungalow,Fair,Excellent,Attached,Wood Shake,Yes,No,675107
+508,43275,1930,1991,4,3.0,3979,4251,2523.0,2.0,200.0,2020,Waterfront,Bungalow,Very Good,Average,Attached,Tile,Yes,No,814950
+509,10840,1940,1966,3,1.0,4241,4052,2639.0,2.0,0.0,2020,Suburb,Contemporary,Good,Average,Attached,Asphalt,Yes,No,618073
+510,17664,1883,1997,3,2.5,5511,967,2063.0,2.0,500.0,2021,Waterfront,Victorian,Good,Good,Attached,Tile,No,No,839506
+511,5911,1891,1977,3,2.0,3723,1994,486.0,2.0,200.0,2022,Green,Modern,Fair,Very Good,Built-in,Asphalt,Yes,Yes,577895
+512,28963,1914,1990,4,2.5,1518,1519,705.0,2.0,0.0,2022,Green,Cape Cod,Good,Good,Built-in,Tile,Yes,No,399263
+513,39946,1997,1996,5,2.5,5221,1401,1525.0,2.0,0.0,2020,Historic,Modern,Average,Good,Detached,Tile,Yes,No,896779
+514,32277,1921,1967,4,0.5,1824,1172,1164.0,2.0,400.0,2022,Waterfront,Cape Cod,Excellent,Average,Detached,Wood Shake,Yes,Yes,668875
+515,30468,1900,2020,4,2.0,5645,938,619.0,2.0,200.0,2020,Hill,Modern,Good,Good,Detached,Asphalt,Yes,Yes,794295
+516,26771,1910,1962,3,1.5,1829,4722,776.0,4.0,400.0,2020,Waterfront,Ranch,Good,Average,Attached,Metal,Yes,Yes,560645
+517,23987,2022,1962,4,3.0,2402,2576,446.0,0.0,400.0,2020,Hill,Colonial,Average,Good,Attached,Metal,No,No,511969
+518,2151,1909,1980,4,3.0,2701,944,2337.0,2.0,400.0,2018,Historic,Colonial,Very Good,Average,Attached,Tile,No,No,635839
+519,19371,1955,1951,3,2.0,4578,1465,208.0,2.0,,2018,Hill,Victorian,Good,Poor,Built-in,Tile,No,No,719369
+520,8133,2022,1965,3,2.0,5072,4290,1498.0,0.0,300.0,2018,Modern,Modern,Very Good,Very Good,Carport,Wood Shake,Yes,No,804007
+521,13238,1999,1958,3,2.0,2506,963,2460.0,2.0,0.0,2018,Modern,Modern,Average,Average,Attached,Asphalt,No,Yes,473614
+522,36495,1997,2022,5,2.5,3647,2698,2724.0,2.0,500.0,2019,Green,Bungalow,Very Good,Average,Attached,Tile,Yes,Yes,711057
+523,27444,1916,1987,3,2.0,3909,2787,1450.0,2.0,0.0,2021,Valley,Cape Cod,Good,Average,Attached,Metal,Yes,Yes,690655
+524,5300,1923,2003,4,1.5,2852,4265,1877.0,2.0,500.0,2021,Suburb,Contemporary,Fair,Average,Built-in,Asphalt,No,Yes,459359
+525,6352,1951,2005,3,2.0,5341,3676,2711.0,2.0,0.0,2020,Historic,Ranch,Good,Good,Built-in,Tile,No,Yes,867919
+526,36806,1995,1994,3,1.0,4905,4508,2337.0,2.0,0.0,2022,Green,Ranch,Average,Fair,Attached,Asphalt,Yes,Yes,677002
+527,29374,1990,1983,2,2.5,1244,4004,1291.0,1.0,0.0,2018,Hill,Victorian,Average,Fair,Built-in,Wood Shake,No,Yes,305899
+528,39455,1879,1958,2,0.5,3101,1412,2198.0,2.0,0.0,2021,Downtown,Colonial,Good,Average,Built-in,Metal,No,No,435797
+529,42070,1956,1957,4,2.5,5538,996,1742.0,0.0,0.0,2021,Historic,Modern,Good,Average,Attached,Asphalt,Yes,Yes,858579
+530,33620,2000,1956,4,1.5,3064,1963,1278.0,3.0,0.0,2018,Downtown,Contemporary,Good,Fair,Attached,Metal,Yes,No,591410
+531,39604,1879,1985,3,1.5,1989,4753,1400.0,3.0,,2019,Suburb,Victorian,Good,Average,Detached,Tile,No,No,400082
+532,47547,1967,1967,4,2.5,4465,4767,1676.0,,500.0,2019,Hill,Cape Cod,Fair,Average,Attached,Slate,Yes,Yes,672511
+533,5213,1973,1952,3,4.0,2575,993,854.0,3.0,0.0,2021,Historic,Ranch,Very Good,Poor,Attached,Asphalt,Yes,Yes,709844
+534,18750,1876,1977,6,3.0,5884,1926,1381.0,2.0,500.0,2019,Historic,Ranch,Excellent,Very Good,Attached,Metal,No,No,1028409
+535,25407,1957,2019,3,1.5,5128,2192,2655.0,3.0,200.0,2018,Suburb,Ranch,Average,Very Good,Detached,Asphalt,Yes,Yes,751906
+536,22064,1905,1993,3,1.5,5952,2293,,2.0,0.0,2021,Valley,Modern,Average,Average,Built-in,Tile,Yes,Yes,779185
+537,44704,1926,1970,3,3.0,5387,3223,704.0,1.0,0.0,2018,Downtown,Modern,Good,Average,Detached,Tile,Yes,Yes,814184
+538,21791,1990,1977,2,2.0,1482,1158,825.0,3.0,0.0,2019,Historic,Modern,Good,Good,Attached,Metal,Yes,Yes,488420
+539,39794,1985,2003,2,1.5,1239,5261,1004.0,1.0,0.0,2018,Waterfront,Bungalow,Good,Good,Attached,Wood Shake,No,Yes,435774
+540,4673,2016,2003,4,3.0,3482,4962,376.0,1.0,0.0,2019,Downtown,Colonial,Good,Excellent,Detached,Asphalt,No,Yes,592846
+541,13461,1897,2014,5,3.0,3368,1049,972.0,2.0,0.0,2019,Green,Cape Cod,Average,Average,Attached,Asphalt,Yes,Yes,630540
+542,33296,2007,1970,4,4.0,5414,1142,117.0,2.0,0.0,2018,Hill,Ranch,Very Good,Good,Detached,Tile,No,Yes,910387
+543,28422,1918,1962,2,3.0,4637,4850,443.0,2.0,500.0,2019,Suburb,Ranch,Good,Very Good,Attached,Asphalt,No,No,662700
+544,36150,1984,2006,3,3.0,3656,707,754.0,,0.0,2020,Green,Bungalow,Average,Average,Built-in,Metal,Yes,Yes,588041
+545,28650,1947,1998,2,1.0,4422,2997,639.0,3.0,500.0,2018,Downtown,Ranch,Fair,Fair,Carport,Slate,No,No,594114
+546,28772,1943,2003,1,1.0,4567,4690,2171.0,,0.0,2020,Waterfront,Cape Cod,Good,Average,Carport,Tile,Yes,No,706106
+547,30061,1960,1959,4,2.0,2533,2383,2705.0,4.0,0.0,2018,Modern,Ranch,Good,Fair,Attached,Slate,Yes,Yes,571617
+548,26651,1917,2002,3,2.0,5787,3386,1300.0,3.0,0.0,2019,Waterfront,Modern,Good,Poor,Detached,Asphalt,Yes,Yes,983101
+549,24432,1904,1993,2,2.0,2846,977,2869.0,0.0,200.0,2019,Green,Modern,Excellent,Good,Attached,Wood Shake,No,Yes,529800
+550,16605,1872,1996,1,2.0,2870,1261,2711.0,2.0,300.0,2021,Suburb,Colonial,Average,Average,Built-in,Metal,Yes,No,433458
+551,11117,2018,2002,6,2.0,4091,689,2407.0,,0.0,2021,Green,Cape Cod,Excellent,Poor,Attached,Asphalt,No,No,830881
+552,12561,1902,1995,1,2.0,2316,1255,,2.0,0.0,2020,Suburb,Cape Cod,Good,Very Good,Built-in,Metal,No,Yes,440676
+553,1717,2013,1962,3,0.5,5317,1946,1492.0,2.0,0.0,2019,Modern,Ranch,Good,Average,Attached,Asphalt,Yes,Yes,812469
+554,42876,1924,1986,3,1.5,1616,5431,2008.0,2.0,400.0,2021,Downtown,Victorian,Very Good,Average,Carport,Asphalt,Yes,No,441883
+555,21658,1919,1973,2,2.0,5512,2163,1651.0,2.0,500.0,2019,Hill,Ranch,Good,Average,Built-in,Asphalt,Yes,Yes,788274
+556,4567,1940,1951,2,2.5,3456,2335,1723.0,0.0,0.0,2018,Valley,Ranch,Average,Average,Attached,Tile,Yes,Yes,540481
+557,18509,1976,1963,3,1.5,2636,4728,1919.0,2.0,0.0,2021,Waterfront,Colonial,Very Good,Average,Carport,Slate,Yes,No,678147
+558,25352,1961,1959,4,2.0,4742,4650,918.0,0.0,500.0,2020,Suburb,Victorian,Good,Very Good,Attached,Wood Shake,Yes,Yes,764753
+559,39813,1934,1984,3,2.5,3791,4560,1173.0,2.0,0.0,2021,Valley,Ranch,Good,Average,None,Slate,Yes,Yes,626357
+560,27392,1944,1974,4,2.0,5355,5105,2499.0,3.0,0.0,2019,Green,Contemporary,Very Good,Good,Built-in,Slate,Yes,No,845193
+561,12638,1960,1952,6,1.0,1668,5265,1185.0,2.0,500.0,2022,Valley,Contemporary,Good,Fair,None,Metal,Yes,Yes,439364
+562,1712,1884,1966,4,2.0,4064,4112,119.0,4.0,200.0,2022,Valley,Cape Cod,Good,Very Good,Attached,Tile,No,Yes,670839
+563,8843,1944,1961,3,2.0,3903,2189,,2.0,500.0,2019,Hill,Cape Cod,Very Good,Good,Attached,Tile,No,Yes,671224
+564,41655,1948,2003,3,3.5,5873,1816,1947.0,2.0,500.0,2018,Suburb,Victorian,Good,Very Good,Built-in,Asphalt,No,Yes,847241
+565,34796,1939,1973,4,1.5,1589,5329,2146.0,2.0,300.0,2021,Green,Contemporary,Fair,Average,Carport,Slate,Yes,No,376016
+566,24848,1969,1978,4,2.5,1492,3686,1190.0,4.0,500.0,2022,Waterfront,Modern,Very Good,Very Good,Attached,Wood Shake,Yes,Yes,627197
+567,28684,1996,1992,3,1.0,4158,4520,1686.0,,0.0,2018,Suburb,Modern,Fair,Very Good,Attached,Metal,No,Yes,587437
+568,45725,1973,1974,4,2.0,1681,4854,1999.0,1.0,0.0,2019,Downtown,Victorian,Very Good,Good,Attached,Tile,No,Yes,480503
+569,40056,2003,2009,1,2.0,4231,1645,2561.0,4.0,400.0,2018,Green,Ranch,Excellent,Fair,Carport,Asphalt,Yes,Yes,782102
+570,20188,1973,2014,3,2.0,4229,4894,2711.0,2.0,0.0,2019,Waterfront,Cape Cod,Average,Poor,Built-in,Wood Shake,Yes,Yes,702936
+571,37035,1890,1977,3,2.0,1501,1060,400.0,0.0,500.0,2021,Green,Victorian,Fair,Average,Attached,Slate,Yes,Yes,341746
+572,48595,1953,1965,2,1.5,742,2412,2412.0,2.0,,2018,Suburb,Contemporary,Average,Fair,Attached,Wood Shake,No,Yes,206009
+573,18806,2012,1996,2,2.0,4049,2364,1349.0,3.0,300.0,2021,Waterfront,Victorian,Good,Good,Detached,Tile,Yes,Yes,797022
+574,21763,1894,2007,4,2.5,2477,796,2628.0,2.0,0.0,2018,Downtown,Contemporary,Excellent,Good,Attached,Metal,Yes,Yes,625887
+575,19255,1954,1976,3,2.0,3901,2909,1656.0,2.0,0.0,2019,Historic,Cape Cod,Good,Good,Built-in,Slate,No,No,697223
+576,39141,1980,2002,3,3.0,1049,3136,620.0,3.0,300.0,2019,Waterfront,Modern,Average,Average,Attached,Metal,Yes,Yes,388758
+577,6404,1946,1991,3,2.5,2267,1961,2875.0,2.0,0.0,2018,Historic,Victorian,Good,Average,Detached,Wood Shake,Yes,Yes,585036
+578,36211,2000,2008,3,2.0,1829,4792,246.0,2.0,0.0,2019,Valley,Cape Cod,Very Good,Average,Carport,Wood Shake,Yes,Yes,495151
+579,24490,1959,1996,2,1.0,3659,2768,2481.0,1.0,0.0,2020,Modern,Cape Cod,Good,Average,Detached,Asphalt,Yes,Yes,565324
+580,8657,1925,1983,4,2.0,4487,1494,1116.0,2.0,300.0,2020,Green,Bungalow,Very Good,Good,Attached,Slate,Yes,Yes,765457
+581,33779,1960,1986,4,2.5,2480,507,2662.0,2.0,200.0,2021,Hill,Contemporary,Average,Average,Built-in,Wood Shake,Yes,No,493255
+582,46111,2014,1955,4,1.5,1283,3091,2990.0,3.0,300.0,2020,Downtown,Bungalow,Very Good,Good,Attached,Tile,Yes,Yes,492414
+583,37508,1936,1956,4,3.0,5227,3015,623.0,2.0,0.0,2020,Waterfront,Modern,Average,Good,Carport,Tile,No,No,853820
+584,21450,1947,1974,3,1.5,4077,4915,,2.0,0.0,2022,Downtown,Cape Cod,Average,Very Good,Attached,Metal,No,Yes,621012
+585,6944,2014,1982,2,3.0,4101,1917,1839.0,0.0,0.0,2022,Valley,Cape Cod,Very Good,Average,Built-in,Tile,Yes,Yes,671721
+586,44586,2020,2004,3,1.0,3885,2816,2903.0,2.0,400.0,2022,Historic,Ranch,Good,Good,Attached,Wood Shake,Yes,No,684314
+587,48620,2018,2007,2,3.0,2894,4432,2109.0,0.0,300.0,2022,Hill,Contemporary,Average,Fair,Attached,Tile,No,Yes,470751
+588,4214,1931,1956,5,2.0,5985,1787,299.0,0.0,0.0,2019,Downtown,Ranch,Excellent,Average,Attached,Slate,Yes,Yes,989953
+589,22652,1964,2006,2,2.0,1862,3344,402.0,0.0,0.0,2021,Historic,Modern,Good,Good,None,Metal,Yes,Yes,484900
+590,47652,1920,1961,2,1.5,998,1618,1671.0,2.0,0.0,2021,Valley,Ranch,Average,Good,None,Slate,Yes,Yes,219574
+591,46212,1906,1965,5,2.0,4047,1052,252.0,2.0,0.0,2020,Valley,Cape Cod,Good,Average,Attached,Wood Shake,Yes,Yes,659224
+592,15697,1973,1992,5,4.0,2639,1160,1757.0,2.0,0.0,2021,Valley,Contemporary,Very Good,Average,Attached,Wood Shake,Yes,Yes,652356
+593,42855,1882,1956,4,1.5,1488,1215,2525.0,3.0,0.0,2020,Green,Colonial,Good,Good,Attached,Tile,No,Yes,342921
+594,48259,1970,2000,1,1.0,5645,4085,1392.0,1.0,0.0,2021,Modern,Contemporary,Average,Average,Attached,Asphalt,Yes,Yes,693726
+595,2028,1981,2022,1,2.5,3589,4261,1964.0,2.0,500.0,2018,Green,Contemporary,Good,Good,Built-in,Asphalt,No,Yes,557504
+596,1998,1945,1981,3,2.0,2077,3029,159.0,3.0,0.0,2018,Historic,Bungalow,Good,Very Good,Attached,Wood Shake,Yes,No,510666
+597,41254,1880,1957,2,2.0,5973,4470,204.0,2.0,500.0,2021,Waterfront,Colonial,Very Good,Good,Built-in,Wood Shake,No,No,916397
+598,48580,1874,2021,1,2.5,2649,3907,1161.0,2.0,300.0,2019,Suburb,Colonial,Average,Good,Built-in,Metal,Yes,Yes,412541
+599,15223,1956,1994,3,1.5,3972,1958,1391.0,0.0,0.0,2020,Downtown,Colonial,Good,Good,Detached,Wood Shake,Yes,No,558994
+600,18079,1897,2008,5,3.0,1577,3767,857.0,2.0,0.0,2021,Modern,Contemporary,Poor,Very Good,Built-in,Wood Shake,Yes,No,388397
+601,8700,1943,1953,3,2.0,5934,1354,759.0,2.0,0.0,2020,Suburb,Modern,Good,Good,Attached,Metal,Yes,Yes,833498
+602,25766,1919,2016,4,1.5,4442,5260,1590.0,3.0,0.0,2022,Valley,Colonial,Excellent,Fair,Attached,Slate,No,No,780405
+603,38239,1988,1978,4,2.5,2277,4037,2768.0,2.0,,2021,Suburb,Victorian,Average,Average,Built-in,Slate,Yes,Yes,461568
+604,5660,1883,1978,3,2.5,3839,2397,2115.0,,0.0,2019,Historic,Ranch,Average,Excellent,Attached,Metal,Yes,Yes,700671
+605,36570,2004,1977,4,2.0,3192,772,132.0,2.0,0.0,2022,Green,Modern,Good,Average,Attached,Metal,Yes,Yes,632856
+606,18401,1919,1993,3,2.5,3455,4587,1723.0,4.0,0.0,2021,Valley,Victorian,Very Good,Good,Carport,Slate,No,Yes,638405
+607,33607,1908,1953,2,1.5,2603,1772,2966.0,0.0,0.0,2018,Green,Contemporary,Average,Very Good,Detached,Slate,Yes,Yes,361184
+608,6786,1915,1958,4,2.0,2082,4874,429.0,3.0,0.0,2021,Modern,Contemporary,Good,Good,Attached,Slate,No,Yes,460199
+609,9635,1886,1954,2,3.0,4940,4519,2355.0,2.0,0.0,2018,Valley,Victorian,Very Good,Average,Built-in,Slate,No,Yes,797414
+610,22664,1914,2005,6,1.5,3022,1315,2697.0,,0.0,2018,Hill,Bungalow,Very Good,Fair,Attached,Tile,No,Yes,580580
+611,38559,1958,1999,2,2.0,3256,4871,1197.0,2.0,0.0,2021,Hill,Bungalow,Very Good,Average,None,Metal,Yes,No,594107
+612,24876,1941,1964,4,3.0,5998,1422,2459.0,2.0,200.0,2021,Modern,Victorian,Good,Average,Attached,Asphalt,Yes,Yes,883258
+613,32967,1917,1981,3,3.5,2561,5237,96.0,2.0,0.0,2018,Historic,Bungalow,Excellent,Excellent,Detached,Tile,Yes,Yes,744851
+614,12430,1979,1977,2,2.0,2566,5100,1706.0,2.0,300.0,2020,Historic,Ranch,Average,Good,Built-in,Asphalt,No,Yes,531384
+615,23272,1994,1971,1,2.0,4747,5367,1177.0,0.0,0.0,2022,Suburb,Ranch,Average,Good,Attached,Asphalt,No,Yes,549855
+616,41719,1892,1966,4,2.5,3875,1764,1718.0,1.0,0.0,2019,Modern,Contemporary,Good,Average,Built-in,Wood Shake,Yes,Yes,684199
+617,2467,2022,2008,4,3.5,1798,4224,1265.0,3.0,0.0,2021,Green,Bungalow,Good,Fair,Carport,Metal,No,Yes,425587
+618,28492,1978,2020,4,3.0,5947,3287,1327.0,4.0,0.0,2022,Downtown,Colonial,Very Good,Average,Built-in,Tile,Yes,Yes,987068
+619,2362,1951,2006,3,1.5,2434,3222,,2.0,0.0,2022,Modern,Victorian,Average,Average,Attached,Metal,Yes,Yes,454061
+620,19840,1918,1975,4,2.0,5363,4723,1050.0,2.0,0.0,2020,Suburb,Ranch,Very Good,Good,Detached,Slate,Yes,Yes,904855
+621,25544,1988,1974,4,2.0,4116,3050,,2.0,0.0,2022,Historic,Cape Cod,Very Good,Good,Carport,Metal,No,Yes,815420
+622,22845,1995,1959,4,3.0,5326,3449,2249.0,2.0,0.0,2021,Downtown,Bungalow,Good,Average,Attached,Asphalt,No,No,791067
+623,22989,2014,1994,3,2.5,1380,2173,2809.0,4.0,0.0,2022,Modern,Cape Cod,Very Good,Good,Detached,Slate,No,Yes,438949
+624,12474,1896,1960,4,2.5,2770,5087,2921.0,2.0,0.0,2021,Suburb,Bungalow,Average,Excellent,Attached,Metal,No,No,519406
+625,24225,1907,2002,4,4.0,5866,3592,580.0,3.0,500.0,2021,Waterfront,Ranch,Average,Average,Attached,Metal,Yes,Yes,1005563
+626,38797,1922,2021,3,1.0,5524,3338,2417.0,4.0,400.0,2018,Green,Ranch,Very Good,Good,Attached,Asphalt,No,Yes,821945
+627,10648,1886,2017,4,1.5,2429,2166,532.0,3.0,0.0,2020,Waterfront,Colonial,Good,Average,None,Slate,Yes,Yes,607165
+628,25014,1939,1977,4,2.0,2891,5011,1175.0,1.0,0.0,2019,Green,Bungalow,Average,Good,Detached,Asphalt,No,Yes,525199
+629,39402,1892,2014,2,2.0,1367,2695,1125.0,0.0,0.0,2018,Downtown,Bungalow,Good,Average,Attached,Metal,No,Yes,333572
+630,10224,2012,1998,1,1.0,2312,1884,898.0,,200.0,2019,Hill,Modern,Very Good,Good,Carport,Tile,Yes,Yes,467496
+631,38398,1890,1996,3,1.0,1380,4903,2654.0,2.0,0.0,2021,Green,Contemporary,Good,Average,Detached,Tile,Yes,Yes,332610
+632,25694,1905,2001,3,2.5,1672,4454,1469.0,1.0,0.0,2018,Downtown,Colonial,Average,Poor,Built-in,Wood Shake,Yes,Yes,330361
+633,8101,1949,2003,4,3.0,3546,3399,2920.0,2.0,0.0,2022,Suburb,Ranch,Good,Very Good,Attached,Tile,No,Yes,662400
+634,38914,1996,2009,2,2.0,2832,560,1252.0,2.0,400.0,2022,Valley,Cape Cod,Very Good,Fair,Carport,Slate,Yes,Yes,555989
+635,8031,1988,2006,4,2.0,3163,4447,769.0,2.0,0.0,2019,Waterfront,Ranch,Fair,Average,Detached,Wood Shake,Yes,No,626101
+636,49436,1923,1996,5,1.5,3229,2790,833.0,2.0,0.0,2021,Valley,Victorian,Average,Good,Built-in,Slate,No,Yes,560257
+637,24925,1898,1980,2,2.5,3203,972,1904.0,2.0,200.0,2019,Waterfront,Contemporary,Good,Average,Attached,Tile,Yes,Yes,646818
+638,18637,1906,1995,5,2.5,5622,1458,2985.0,2.0,0.0,2020,Suburb,Ranch,Good,Good,Attached,Tile,Yes,Yes,874483
+639,36607,2007,1975,6,2.5,5092,1032,2283.0,2.0,300.0,2022,Waterfront,Bungalow,Average,Good,Attached,Metal,Yes,No,885428
+640,8356,2015,1954,4,1.5,3883,993,2209.0,1.0,300.0,2018,Downtown,Ranch,Average,Average,Carport,Slate,Yes,No,582881
+641,12816,1977,2001,4,1.0,4733,581,553.0,2.0,0.0,2018,Valley,Bungalow,Fair,Fair,Attached,Asphalt,No,No,636066
+642,45561,2017,2003,6,1.0,3867,5474,2835.0,2.0,0.0,2018,Historic,Bungalow,Fair,Good,Built-in,Metal,Yes,Yes,755769
+643,2842,1873,1982,4,2.5,3697,3470,,0.0,0.0,2022,Valley,Colonial,Average,Average,Attached,Slate,Yes,Yes,567251
+644,22977,1948,1999,3,3.0,3927,511,1196.0,2.0,0.0,2021,Suburb,Ranch,Good,Very Good,Attached,Wood Shake,Yes,Yes,670494
+645,48032,2003,1987,4,3.0,2852,5044,1660.0,2.0,0.0,2022,Historic,Colonial,Good,Average,Attached,Slate,Yes,Yes,639607
+646,40381,1961,1976,4,2.0,2428,1261,558.0,2.0,0.0,2022,Valley,Cape Cod,Good,Good,Built-in,Wood Shake,No,No,515271
+647,28869,1960,1964,4,3.0,2724,3685,,2.0,300.0,2018,Green,Cape Cod,Good,Very Good,Built-in,Wood Shake,No,Yes,563312
+648,24622,1965,2010,3,3.5,1029,525,2264.0,2.0,500.0,2022,Modern,Contemporary,Average,Good,None,Tile,Yes,Yes,357459
+649,20365,1878,1970,4,2.0,3186,2306,1840.0,2.0,0.0,2018,Green,Bungalow,Good,Average,Carport,Asphalt,Yes,Yes,588954
+650,19224,1966,1995,2,2.0,1855,4657,1147.0,3.0,0.0,2021,Suburb,Cape Cod,Average,Good,Attached,Slate,Yes,No,373680
+651,23856,1979,2018,5,3.5,2590,4824,804.0,1.0,200.0,2020,Modern,Contemporary,Average,Good,Built-in,Asphalt,Yes,Yes,477695
+652,28262,1945,1955,3,2.0,5177,5202,,4.0,200.0,2018,Hill,Ranch,Average,Good,Attached,Wood Shake,Yes,Yes,774332
+653,29595,1910,1987,2,3.0,2885,4159,2248.0,2.0,,2019,Downtown,Contemporary,Excellent,Fair,Carport,Tile,No,Yes,570286
+654,15107,2012,2011,3,4.0,5638,2025,2449.0,1.0,500.0,2020,Green,Contemporary,Average,Good,Attached,Asphalt,Yes,Yes,834962
+655,43648,1942,2011,1,2.5,3017,1260,274.0,1.0,0.0,2021,Waterfront,Ranch,Excellent,Fair,Built-in,Metal,Yes,Yes,695315
+656,27732,1927,1995,4,3.0,4321,1094,205.0,2.0,300.0,2020,Modern,Colonial,Good,Poor,Attached,Wood Shake,Yes,Yes,673848
+657,19049,1913,1962,5,2.5,5191,1555,1723.0,2.0,200.0,2018,Waterfront,Colonial,Good,Good,Attached,Metal,Yes,Yes,918616
+658,42759,1907,1952,4,2.5,3211,2354,866.0,0.0,0.0,2021,Waterfront,Bungalow,Very Good,Fair,Attached,Asphalt,No,No,652892
+659,27556,1955,1955,2,2.0,1149,3583,92.0,1.0,400.0,2019,Hill,Bungalow,Fair,Good,Attached,Asphalt,Yes,No,301739
+660,41562,1989,1957,2,1.0,2054,4416,1065.0,2.0,300.0,2018,Downtown,Ranch,Average,Very Good,Attached,Asphalt,Yes,Yes,352277
+661,38380,1878,1993,4,2.0,1993,4175,2426.0,0.0,500.0,2018,Valley,Ranch,Excellent,Very Good,Built-in,Slate,Yes,No,494314
+662,2624,1925,1982,5,2.5,3165,2548,1351.0,3.0,0.0,2021,Modern,Modern,Good,Good,Built-in,Wood Shake,No,Yes,637725
+663,27031,2000,1999,3,1.0,3802,1958,2112.0,2.0,0.0,2021,Valley,Modern,Fair,Good,Attached,Wood Shake,Yes,No,558329
+664,37209,1991,1960,3,0.5,2549,1719,364.0,2.0,0.0,2020,Green,Victorian,Fair,Average,Attached,Wood Shake,No,No,423105
+665,25103,1977,1977,3,1.5,3875,4728,820.0,2.0,0.0,2019,Downtown,Cape Cod,Very Good,Good,Attached,Slate,Yes,Yes,678883
+666,21170,1918,2019,5,2.5,4981,4681,1507.0,0.0,0.0,2020,Historic,Bungalow,Very Good,Average,Carport,Asphalt,No,Yes,926799
+667,35878,1994,1990,4,4.0,3899,1999,2029.0,3.0,0.0,2020,Downtown,Contemporary,Good,Average,Attached,Asphalt,No,Yes,698054
+668,7888,2012,1965,3,4.0,1933,2330,1924.0,1.0,,2018,Waterfront,Cape Cod,Average,Good,Detached,Metal,Yes,No,475823
+669,39369,1990,2017,3,2.0,2137,3895,2587.0,,400.0,2021,Valley,Victorian,Very Good,Average,Attached,Slate,No,Yes,473470
+670,28090,2021,1997,5,3.0,4052,1703,1085.0,2.0,0.0,2018,Downtown,Cape Cod,Average,Average,Attached,Tile,No,Yes,686855
+671,26589,1989,2005,1,2.5,4730,4770,2538.0,1.0,0.0,2019,Valley,Victorian,Good,Good,Attached,Slate,Yes,Yes,658466
+672,29478,1892,2013,3,2.0,952,3310,1296.0,2.0,0.0,2020,Downtown,Colonial,Good,Average,Attached,Metal,Yes,No,361501
+673,30010,2008,2008,4,2.5,718,3592,2276.0,3.0,200.0,2019,Suburb,Contemporary,Average,Average,Attached,Metal,Yes,No,284779
+674,16785,1897,2011,2,1.5,3459,3544,1043.0,2.0,300.0,2021,Green,Colonial,Good,Poor,Attached,Metal,No,Yes,565396
+675,45782,1880,1960,2,3.5,5955,5173,2.0,3.0,500.0,2021,Modern,Modern,Very Good,Good,Attached,Asphalt,No,Yes,870158
+676,21952,1886,1967,4,2.0,922,4014,1753.0,3.0,0.0,2022,Waterfront,Victorian,Very Good,Good,Detached,Tile,No,No,530026
+677,6048,1881,1968,5,2.0,702,2298,910.0,2.0,0.0,2019,Downtown,Cape Cod,Good,Good,Attached,Metal,No,No,345968
+678,22533,1993,2004,4,2.5,1959,3075,306.0,2.0,500.0,2018,Hill,Modern,Average,Average,Attached,Wood Shake,No,Yes,429925
+679,10735,1992,1975,5,2.0,5649,644,2479.0,2.0,0.0,2019,Downtown,Contemporary,Average,Good,Attached,Asphalt,Yes,Yes,842632
+680,5009,1996,1955,4,1.5,5023,5357,135.0,2.0,400.0,2020,Suburb,Contemporary,Average,Good,Carport,Tile,Yes,Yes,762899
+681,31655,1943,1953,4,2.5,5294,4426,1932.0,,0.0,2021,Green,Bungalow,Good,Average,Detached,Wood Shake,No,Yes,795875
+682,14416,1920,1978,3,1.0,3268,1877,2562.0,4.0,0.0,2021,Hill,Ranch,Good,Average,Built-in,Tile,Yes,Yes,517890
+683,26770,1962,2008,4,2.5,2585,3646,2240.0,2.0,500.0,2019,Hill,Colonial,Average,Good,Attached,Tile,Yes,Yes,531551
+684,43644,1908,1966,6,2.0,5958,2325,1608.0,2.0,0.0,2019,Green,Bungalow,Average,Good,Attached,Wood Shake,No,Yes,838662
+685,44218,1939,1992,3,2.5,1999,1293,1438.0,2.0,0.0,2019,Downtown,Cape Cod,Average,Good,Attached,Slate,Yes,Yes,483896
+686,40598,1921,2015,3,2.5,3038,2101,872.0,2.0,0.0,2020,Suburb,Bungalow,Good,Average,Attached,Tile,Yes,Yes,539319
+687,44256,1890,1983,3,2.0,1776,4914,1141.0,3.0,,2020,Hill,Cape Cod,Good,Good,Detached,Slate,Yes,Yes,415576
+688,15983,1971,1957,2,2.5,4458,1610,665.0,2.0,,2018,Modern,Colonial,Good,Good,Carport,Tile,Yes,No,696883
+689,1804,1931,1962,2,2.5,3881,4553,208.0,,0.0,2019,Waterfront,Colonial,Very Good,Good,Carport,Wood Shake,No,No,742547
+690,35282,1960,1957,4,2.5,5510,5293,951.0,1.0,0.0,2018,Historic,Contemporary,Very Good,Good,Attached,Tile,Yes,Yes,968078
+691,35599,2017,2014,6,2.5,1647,4437,1057.0,3.0,0.0,2022,Waterfront,Contemporary,Good,Very Good,Attached,Metal,Yes,No,597702
+692,29316,2018,1992,3,3.0,4438,4463,648.0,2.0,0.0,2020,Valley,Victorian,Average,Very Good,Attached,Metal,Yes,Yes,641994
+693,25260,1940,1988,2,1.5,3431,5442,1341.0,4.0,0.0,2021,Valley,Modern,Good,Good,Attached,Tile,Yes,No,549187
+694,34891,1920,2008,2,2.0,4707,1282,2167.0,0.0,0.0,2022,Suburb,Contemporary,Good,Good,Carport,Wood Shake,Yes,Yes,619600
+695,18612,1979,1993,5,3.5,1569,1616,626.0,2.0,400.0,2021,Hill,Bungalow,Average,Poor,Attached,Wood Shake,Yes,Yes,504203
+696,39097,1990,1958,3,2.0,5866,2250,524.0,1.0,300.0,2022,Waterfront,Victorian,Excellent,Good,None,Asphalt,Yes,Yes,1001411
+697,47496,2020,1986,3,1.5,793,3076,1604.0,2.0,,2018,Waterfront,Cape Cod,Good,Good,Detached,Wood Shake,Yes,Yes,424078
+698,3405,2021,1985,3,2.0,3687,4527,1868.0,2.0,0.0,2018,Historic,Victorian,Good,Average,Attached,Slate,Yes,Yes,733073
+699,37695,1908,1977,3,1.0,5355,3836,768.0,1.0,200.0,2020,Suburb,Bungalow,Good,Fair,Attached,Tile,No,Yes,729756
+700,47040,2014,1991,3,1.5,2475,4887,2559.0,2.0,0.0,2021,Modern,Contemporary,Average,Fair,Detached,Metal,No,Yes,416959
+701,24000,1882,1992,5,4.0,2960,1987,2094.0,2.0,400.0,2022,Hill,Cape Cod,Fair,Poor,Attached,Wood Shake,No,No,542542
+702,35920,2009,1991,4,2.0,1135,4375,771.0,2.0,0.0,2019,Suburb,Bungalow,Good,Average,Attached,Metal,Yes,Yes,381442
+703,38978,1949,2015,4,2.0,5647,4131,739.0,2.0,0.0,2019,Downtown,Ranch,Average,Poor,Attached,Asphalt,Yes,Yes,781266
+704,21859,1948,2004,3,4.0,5000,4692,521.0,2.0,0.0,2020,Waterfront,Contemporary,Average,Good,Attached,Tile,No,Yes,835716
+705,28809,1873,2021,4,3.5,3844,4458,1400.0,1.0,200.0,2021,Suburb,Modern,Excellent,Average,Detached,Wood Shake,Yes,No,720399
+706,29160,1935,1997,4,2.0,4287,3897,2181.0,2.0,300.0,2019,Suburb,Cape Cod,Good,Average,Attached,Metal,No,Yes,717663
+707,12303,1906,1971,2,1.5,5895,573,247.0,2.0,300.0,2020,Historic,Bungalow,Poor,Very Good,Built-in,Wood Shake,No,Yes,812430
+708,23032,1878,1976,4,3.0,776,1859,1341.0,2.0,0.0,2020,Modern,Contemporary,Average,Fair,Built-in,Asphalt,No,Yes,275095
+709,27126,1956,2016,3,2.5,1515,1591,2483.0,3.0,400.0,2021,Downtown,Colonial,Good,Very Good,Attached,Metal,No,Yes,399830
+710,31654,2017,1962,4,2.5,1467,5353,1858.0,2.0,300.0,2019,Valley,Ranch,Average,Good,Detached,Metal,No,Yes,414673
+711,15143,1938,1994,3,3.0,4385,2441,685.0,2.0,0.0,2019,Waterfront,Cape Cod,Poor,Average,Attached,Tile,No,Yes,765052
+712,45772,1913,1959,6,2.5,805,3648,585.0,3.0,400.0,2019,Historic,Cape Cod,Good,Fair,Built-in,Tile,Yes,Yes,506899
+713,49829,1989,1958,2,2.0,4616,4803,2398.0,4.0,500.0,2018,Modern,Modern,Fair,Fair,Attached,Metal,No,Yes,635035
+714,7490,1996,2003,4,2.5,3573,1744,142.0,2.0,0.0,2019,Modern,Contemporary,Good,Average,Attached,Tile,Yes,Yes,667947
+715,18940,1895,1976,4,2.0,4046,1785,966.0,4.0,0.0,2022,Suburb,Colonial,Good,Fair,Attached,Metal,No,Yes,677424
+716,39713,1917,1983,4,2.5,3848,5005,2851.0,2.0,0.0,2018,Waterfront,Contemporary,Fair,Average,Built-in,Slate,Yes,Yes,764970
+717,43656,1890,1950,3,2.5,3848,3536,717.0,2.0,0.0,2018,Green,Colonial,Average,Fair,Attached,Wood Shake,Yes,No,571073
+718,45897,1939,1981,3,1.0,2165,1270,642.0,2.0,200.0,2018,Valley,Modern,Good,Good,Attached,Slate,No,Yes,479314
+719,42121,1973,2020,4,2.0,3287,2343,2548.0,2.0,0.0,2018,Green,Ranch,Good,Fair,Attached,Slate,Yes,No,603544
+720,4630,1913,2016,3,2.0,944,573,369.0,1.0,300.0,2020,Green,Cape Cod,Average,Good,Attached,Wood Shake,No,Yes,228444
+721,20387,1903,1969,3,2.0,3325,2160,1109.0,3.0,300.0,2022,Green,Colonial,Average,Average,Built-in,Metal,Yes,Yes,633551
+722,42730,1980,1984,4,2.5,4549,4849,786.0,3.0,0.0,2021,Modern,Victorian,Excellent,Good,Detached,Metal,No,No,788891
+723,25804,1907,1966,3,2.0,2105,1319,2786.0,2.0,0.0,2019,Suburb,Modern,Fair,Average,Carport,Tile,No,Yes,326998
+724,8414,1968,1967,3,3.0,1681,4318,1483.0,2.0,400.0,2018,Modern,Modern,Excellent,Good,Attached,Asphalt,No,Yes,464057
+725,14623,2002,1994,3,1.0,4508,831,949.0,1.0,300.0,2021,Downtown,Bungalow,Fair,Average,Attached,Metal,Yes,Yes,710940
+726,35421,1944,2002,3,2.5,841,1921,,,300.0,2020,Modern,Ranch,Average,Good,Built-in,Wood Shake,Yes,Yes,356169
+727,12275,2007,2017,4,3.0,1592,4155,521.0,2.0,200.0,2021,Waterfront,Victorian,Good,Poor,Detached,Asphalt,No,No,544420
+728,12323,1968,2014,4,2.5,3099,5431,2536.0,2.0,300.0,2018,Modern,Victorian,Average,Good,Attached,Wood Shake,Yes,Yes,561074
+729,22747,1994,1950,4,2.0,5340,2191,1952.0,3.0,300.0,2022,Modern,Bungalow,Average,Fair,Detached,Wood Shake,Yes,Yes,786877
+730,26233,1941,2007,6,3.5,3660,5050,2444.0,0.0,0.0,2021,Green,Colonial,Average,Good,Built-in,Wood Shake,Yes,Yes,591480
+731,25259,1884,1975,3,2.0,2899,4908,2943.0,0.0,,2018,Historic,Colonial,Excellent,Fair,Attached,Asphalt,Yes,No,715864
+732,1967,1920,1969,2,0.5,2169,727,354.0,2.0,300.0,2018,Downtown,Victorian,Good,Average,Built-in,Slate,Yes,No,435285
+733,31003,1931,1959,1,2.0,3400,3381,946.0,2.0,300.0,2019,Valley,Ranch,Good,Fair,Attached,Wood Shake,Yes,Yes,498817
+734,10637,2001,2008,3,1.0,3705,5453,2335.0,3.0,300.0,2019,Valley,Colonial,Good,Average,Carport,Tile,Yes,Yes,632020
+735,47727,1876,1990,5,3.5,5558,3365,1482.0,2.0,0.0,2022,Waterfront,Modern,Very Good,Good,Detached,Metal,No,No,993197
+736,37787,1898,1954,3,1.5,4074,3075,1647.0,2.0,0.0,2019,Valley,Contemporary,Good,Excellent,Attached,Metal,Yes,Yes,630065
+737,20429,2020,2014,3,3.0,5419,5022,,2.0,0.0,2022,Hill,Bungalow,Average,Average,Attached,Metal,No,No,729927
+738,41551,1879,1966,3,3.0,1355,964,1314.0,1.0,500.0,2020,Historic,Ranch,Average,Good,None,Asphalt,Yes,No,395580
+739,33221,1921,1971,4,1.5,3468,777,2898.0,2.0,400.0,2020,Waterfront,Colonial,Average,Good,Built-in,Tile,Yes,Yes,639794
+740,34607,1938,1990,4,2.5,742,4614,2885.0,1.0,400.0,2019,Modern,Contemporary,Average,Good,Attached,Tile,Yes,Yes,326327
+741,28655,1915,2017,2,1.0,3011,565,2215.0,2.0,0.0,2020,Hill,Victorian,Average,Fair,Detached,Tile,Yes,No,437670
+742,39032,1996,2018,6,2.0,5822,4762,949.0,2.0,200.0,2021,Valley,Bungalow,Poor,Fair,Detached,Tile,Yes,Yes,845123
+743,6135,1929,1960,3,0.5,2360,902,620.0,0.0,500.0,2021,Modern,Colonial,Excellent,Very Good,Attached,Tile,No,Yes,511693
+744,21459,1874,2005,2,3.5,5391,4483,427.0,0.0,400.0,2021,Waterfront,Victorian,Excellent,Average,Attached,Slate,Yes,Yes,950261
+745,40110,1957,2000,5,4.0,5808,5004,1725.0,2.0,0.0,2020,Green,Colonial,Fair,Good,Detached,Tile,No,No,841098
+746,48905,1941,1970,2,1.5,2924,3978,2537.0,2.0,0.0,2021,Hill,Bungalow,Average,Good,Attached,Tile,Yes,Yes,475312
+747,41380,2001,1975,5,1.5,2810,3944,2402.0,3.0,0.0,2022,Valley,Modern,Average,Average,Attached,Asphalt,Yes,Yes,534300
+748,39388,1873,1968,6,2.5,1657,5192,2243.0,1.0,200.0,2018,Suburb,Cape Cod,Average,Average,Built-in,Asphalt,Yes,Yes,405667
+749,14516,1973,2009,4,1.5,1260,4919,544.0,1.0,500.0,2019,Suburb,Modern,Average,Good,Attached,Tile,No,Yes,277446
+750,36847,1906,2020,4,3.0,2030,3539,2764.0,0.0,400.0,2022,Downtown,Cape Cod,Excellent,Fair,Attached,Slate,Yes,Yes,564542
+751,32771,1969,1996,3,2.5,2012,1937,823.0,2.0,0.0,2021,Suburb,Contemporary,Fair,Average,Attached,Tile,No,Yes,436760
+752,18608,1901,2020,5,2.0,2521,928,2979.0,2.0,0.0,2018,Green,Victorian,Average,Average,Detached,Tile,Yes,No,477985
+753,28832,1987,1975,3,3.0,3702,3182,1002.0,3.0,,2019,Hill,Cape Cod,Fair,Excellent,Detached,Tile,Yes,No,584146
+754,35649,1879,1989,4,2.0,4103,3277,658.0,2.0,400.0,2022,Green,Modern,Excellent,Average,Detached,Wood Shake,Yes,No,737982
+755,46745,2021,1954,5,3.0,5645,3878,2986.0,1.0,200.0,2019,Historic,Bungalow,Excellent,Good,Attached,Slate,No,Yes,999484
+756,7013,1915,1970,6,3.5,3351,892,2827.0,2.0,400.0,2020,Suburb,Victorian,Very Good,Fair,Detached,Metal,No,Yes,752993
+757,6104,1907,1953,4,1.5,2514,5041,2058.0,3.0,500.0,2021,Waterfront,Colonial,Good,Fair,Carport,Tile,Yes,Yes,633991
+758,11436,1948,1972,3,0.5,2441,841,2443.0,2.0,0.0,2022,Waterfront,Cape Cod,Average,Very Good,Attached,Metal,No,Yes,521188
+759,1309,1902,1964,5,4.0,5401,632,730.0,,500.0,2022,Waterfront,Cape Cod,Average,Good,Attached,Slate,Yes,Yes,927682
+760,20555,1918,1957,4,3.0,4508,764,1832.0,4.0,0.0,2018,Suburb,Ranch,Good,Average,Built-in,Tile,No,Yes,723639
+761,25093,1926,1990,5,1.0,3577,4688,408.0,2.0,0.0,2018,Modern,Cape Cod,Very Good,Good,Attached,Metal,No,Yes,657794
+762,30848,1977,1968,4,3.0,3970,2185,,2.0,400.0,2018,Green,Cape Cod,Average,Fair,Attached,Metal,No,Yes,616983
+763,39192,1992,1995,3,2.0,4783,1934,83.0,2.0,400.0,2019,Suburb,Colonial,Average,Good,Attached,Slate,No,No,648794
+764,2315,1926,1977,3,1.5,1445,2160,2203.0,2.0,0.0,2021,Downtown,Bungalow,Good,Fair,Attached,Tile,Yes,Yes,366778
+765,29012,2015,2017,4,3.0,1257,4317,706.0,0.0,400.0,2019,Historic,Contemporary,Average,Good,Attached,Wood Shake,No,No,447443
+766,36261,1883,1964,4,1.5,4001,2854,1961.0,2.0,300.0,2021,Modern,Victorian,Good,Good,Attached,Slate,Yes,No,701901
+767,9715,2016,1986,3,3.5,1641,765,2519.0,1.0,,2022,Historic,Colonial,Good,Average,Carport,Wood Shake,Yes,Yes,498531
+768,47618,2015,1950,4,1.5,4723,5241,2666.0,3.0,0.0,2019,Modern,Victorian,Fair,Very Good,Detached,Tile,Yes,Yes,706623
+769,48580,2011,2016,3,2.5,2996,1636,1447.0,3.0,0.0,2019,Modern,Modern,Good,Excellent,Detached,Metal,Yes,No,579703
+770,25133,2007,1973,4,1.5,1639,5049,133.0,2.0,0.0,2019,Valley,Ranch,Excellent,Average,Attached,Slate,Yes,Yes,510286
+771,5458,1874,1976,3,2.0,2310,5426,787.0,1.0,0.0,2020,Downtown,Bungalow,Average,Very Good,Detached,Slate,Yes,Yes,404784
+772,21609,2015,1989,2,2.5,2425,1890,2954.0,0.0,0.0,2021,Hill,Colonial,Average,Good,Attached,Slate,Yes,No,416449
+773,8270,1901,2012,2,1.5,1684,1612,863.0,2.0,400.0,2021,Waterfront,Ranch,Fair,Good,Built-in,Asphalt,Yes,Yes,420859
+774,8238,1894,2010,2,2.0,2287,2734,666.0,2.0,500.0,2019,Suburb,Cape Cod,Good,Excellent,Built-in,Tile,No,Yes,445960
+775,22468,1963,1985,3,2.0,4721,3366,276.0,2.0,300.0,2020,Valley,Bungalow,Very Good,Good,Detached,Asphalt,Yes,Yes,774259
+776,47840,1986,1973,2,1.0,2036,3568,1775.0,2.0,0.0,2019,Valley,Bungalow,Average,Good,Attached,Slate,No,Yes,264225
+777,21684,1975,1973,2,3.0,3837,2679,881.0,2.0,0.0,2021,Modern,Contemporary,Average,Very Good,Built-in,Slate,Yes,Yes,554284
+778,19317,1989,1953,5,2.0,1361,5467,2060.0,2.0,0.0,2022,Suburb,Modern,Excellent,Good,Attached,Wood Shake,Yes,Yes,586272
+779,11644,1876,2016,5,2.5,732,1134,2389.0,2.0,0.0,2020,Downtown,Contemporary,Very Good,Good,Attached,Asphalt,Yes,Yes,433408
+780,41334,1975,1983,3,2.0,4114,4131,2082.0,2.0,0.0,2020,Valley,Contemporary,Good,Average,Attached,Metal,Yes,Yes,580264
+781,10002,1979,2006,6,2.0,1856,1899,2606.0,2.0,0.0,2019,Historic,Victorian,Average,Good,Carport,Tile,Yes,No,490495
+782,1684,1936,1998,1,1.0,3826,5286,1237.0,1.0,500.0,2022,Downtown,Victorian,Average,Good,Attached,Metal,Yes,Yes,519104
+783,1704,1992,2002,4,2.0,760,3239,2452.0,0.0,0.0,2021,Suburb,Cape Cod,Very Good,Good,Built-in,Metal,Yes,Yes,367515
+784,42243,1901,1972,4,2.0,4628,3670,2705.0,2.0,0.0,2018,Modern,Ranch,Good,Average,Attached,Tile,Yes,Yes,646332
+785,49226,2020,2018,3,2.5,2243,2365,158.0,0.0,300.0,2021,Downtown,Modern,Good,Fair,Attached,Slate,No,Yes,490631
+786,30489,1955,2002,3,3.0,971,2455,,2.0,500.0,2021,Modern,Bungalow,Fair,Poor,Detached,Wood Shake,Yes,Yes,339466
+787,14063,2021,2011,3,2.0,5995,5177,2596.0,2.0,300.0,2022,Historic,Cape Cod,Good,Good,Attached,Slate,Yes,Yes,918370
+788,19684,1903,1990,3,1.0,4776,2718,1851.0,3.0,0.0,2020,Waterfront,Modern,Very Good,Average,Built-in,Slate,No,Yes,881950
+789,33906,1887,2006,4,1.5,4088,1889,278.0,2.0,0.0,2021,Modern,Modern,Excellent,Good,Detached,Asphalt,Yes,Yes,736857
+790,11160,1909,2009,2,1.5,3452,5379,2526.0,0.0,0.0,2020,Modern,Ranch,Fair,Good,Detached,Metal,No,Yes,443712
+791,40057,2013,2003,2,1.5,3409,3630,110.0,2.0,0.0,2022,Green,Victorian,Good,Very Good,Detached,Metal,Yes,No,543329
+792,16406,1907,2019,2,2.0,1854,4776,2478.0,3.0,0.0,2022,Suburb,Modern,Good,Average,Attached,Metal,Yes,No,346335
+793,24874,2022,2006,3,1.5,5921,4614,541.0,1.0,200.0,2019,Historic,Modern,Very Good,Excellent,Attached,Wood Shake,Yes,Yes,976381
+794,24824,1985,1959,3,1.5,5105,1749,1138.0,2.0,0.0,2018,Suburb,Modern,Very Good,Average,Attached,Wood Shake,Yes,Yes,822503
+795,4936,1937,1989,2,1.0,4553,3666,359.0,,0.0,2022,Historic,Colonial,Excellent,Good,Attached,Wood Shake,Yes,No,813344
+796,12216,1976,1956,5,0.5,2445,1745,2419.0,2.0,400.0,2022,Historic,Modern,Excellent,Good,Carport,Tile,No,No,695487
+797,6109,1956,1987,3,1.0,4132,553,1238.0,2.0,0.0,2020,Valley,Modern,Average,Average,Detached,Wood Shake,Yes,Yes,546066
+798,33501,1873,2010,2,1.5,1037,3410,1756.0,2.0,500.0,2022,Valley,Bungalow,Very Good,Fair,Built-in,Asphalt,Yes,Yes,373532
+799,14756,1946,1952,4,2.0,709,2896,,3.0,300.0,2021,Valley,Contemporary,Good,Fair,Detached,Asphalt,Yes,No,356411
+800,49512,1938,2000,1,2.0,4844,942,,1.0,500.0,2019,Waterfront,Colonial,Average,Good,Attached,Slate,Yes,Yes,698929
+801,40065,2022,1996,4,1.5,1430,5175,2825.0,3.0,0.0,2019,Waterfront,Modern,Average,Average,Detached,Slate,Yes,Yes,496223
+802,36116,1926,2017,4,2.0,5590,4111,2167.0,2.0,0.0,2021,Historic,Contemporary,Fair,Excellent,Built-in,Slate,Yes,Yes,832152
+803,46406,1877,1987,3,2.0,2348,4877,975.0,,0.0,2022,Hill,Modern,Very Good,Average,Attached,Slate,Yes,Yes,576753
+804,18400,2021,1985,1,1.5,4928,2907,912.0,0.0,0.0,2018,Suburb,Ranch,Average,Excellent,Built-in,Asphalt,Yes,Yes,638211
+805,23249,2014,1990,3,0.5,4354,1322,1151.0,1.0,0.0,2022,Valley,Ranch,Very Good,Average,Detached,Slate,Yes,No,706509
+806,5844,1957,2018,2,2.0,2830,4202,722.0,3.0,,2019,Suburb,Contemporary,Good,Fair,Attached,Asphalt,Yes,Yes,507078
+807,39044,1931,1962,2,2.5,5171,3439,2570.0,3.0,400.0,2018,Modern,Colonial,Good,Average,Detached,Wood Shake,Yes,Yes,783155
+808,46843,1972,2007,3,1.5,3096,5236,1711.0,,0.0,2020,Historic,Bungalow,Average,Very Good,Attached,Wood Shake,Yes,Yes,619511
+809,44083,1883,1999,3,1.5,5066,1531,324.0,2.0,300.0,2020,Downtown,Colonial,Good,Good,Attached,Tile,Yes,Yes,780956
+810,27957,1920,1979,3,3.0,2206,2516,1529.0,3.0,0.0,2022,Historic,Colonial,Good,Fair,Built-in,Slate,No,Yes,544641
+811,37487,1913,2011,4,2.0,2858,1062,1549.0,0.0,0.0,2022,Waterfront,Ranch,Average,Average,Carport,Wood Shake,No,Yes,588356
+812,48498,1953,1974,4,1.5,3616,3038,1073.0,,0.0,2018,Hill,Ranch,Very Good,Average,Built-in,Wood Shake,No,No,693463
+813,8539,1906,1976,2,3.0,4871,840,,3.0,0.0,2018,Downtown,Bungalow,Good,Good,Built-in,Metal,No,Yes,712408
+814,15789,2005,2000,2,3.0,3929,5067,1607.0,2.0,200.0,2022,Suburb,Cape Cod,Fair,Average,Carport,Metal,No,Yes,625562
+815,44425,1938,2006,5,2.0,4303,4275,2116.0,2.0,0.0,2019,Waterfront,Cape Cod,Very Good,Good,Carport,Asphalt,No,Yes,867065
+816,29838,1951,1996,4,2.0,2366,2796,390.0,2.0,400.0,2020,Valley,Cape Cod,Fair,Good,Attached,Tile,No,Yes,415840
+817,33349,1878,1988,5,1.5,5124,734,,2.0,0.0,2018,Downtown,Modern,Good,Very Good,Attached,Metal,No,Yes,751101
+818,38431,1885,1965,3,1.0,4836,1616,15.0,0.0,0.0,2019,Waterfront,Bungalow,Good,Good,Attached,Tile,No,Yes,717697
+819,44244,1944,1971,4,2.5,5986,2408,845.0,4.0,0.0,2022,Suburb,Modern,Poor,Average,Detached,Wood Shake,Yes,Yes,854632
+820,9727,2014,2003,3,1.0,3669,1917,868.0,2.0,0.0,2021,Historic,Contemporary,Good,Excellent,Carport,Asphalt,Yes,Yes,684294
+821,42648,2020,1970,3,2.0,3389,5419,567.0,3.0,300.0,2018,Suburb,Contemporary,Good,Average,Attached,Tile,No,Yes,605101
+822,25585,1937,2021,3,3.5,3026,1791,2179.0,3.0,0.0,2021,Downtown,Victorian,Good,Average,Detached,Metal,Yes,Yes,632251
+823,38926,1962,1965,3,3.5,3510,3988,2019.0,0.0,200.0,2019,Green,Cape Cod,Average,Very Good,Detached,Wood Shake,No,Yes,543407
+824,44108,2001,2008,3,1.5,3216,5227,2320.0,1.0,300.0,2020,Downtown,Ranch,Average,Fair,Attached,Slate,Yes,No,491336
+825,24228,1891,1980,3,2.5,4171,4154,1646.0,2.0,0.0,2019,Historic,Victorian,Average,Average,Attached,Wood Shake,Yes,Yes,688714
+826,20498,1881,1991,4,2.0,712,1028,2531.0,2.0,,2020,Downtown,Victorian,Excellent,Fair,Attached,Metal,No,Yes,361449
+827,21058,1896,1981,5,3.0,5719,3824,2597.0,2.0,0.0,2019,Hill,Ranch,Fair,Fair,Attached,Metal,No,Yes,836003
+828,16554,1896,2008,3,2.0,3670,2480,356.0,2.0,0.0,2018,Valley,Victorian,Good,Poor,Detached,Slate,Yes,Yes,601076
+829,45538,1925,1983,3,0.5,4321,3439,1656.0,2.0,400.0,2018,Waterfront,Cape Cod,Very Good,Poor,Attached,Wood Shake,No,No,774109
+830,2552,1904,1958,2,1.5,4383,1829,2280.0,1.0,,2021,Historic,Colonial,Very Good,Average,Detached,Tile,No,Yes,740677
+831,41064,1966,1960,4,2.0,4173,1733,35.0,2.0,300.0,2019,Suburb,Modern,Very Good,Very Good,Attached,Tile,Yes,Yes,748871
+832,13473,1885,1959,3,2.0,3822,2253,,2.0,400.0,2019,Suburb,Cape Cod,Excellent,Good,Detached,Wood Shake,Yes,Yes,679447
+833,38741,1936,1966,6,3.0,4164,3300,1027.0,2.0,0.0,2021,Valley,Bungalow,Good,Good,Attached,Tile,Yes,Yes,757967
+834,27998,1981,2017,3,2.5,1352,3433,2091.0,1.0,0.0,2022,Downtown,Ranch,Average,Good,Carport,Wood Shake,Yes,No,310679
+835,17081,1951,1997,3,2.0,1320,3259,2615.0,2.0,500.0,2019,Downtown,Colonial,Fair,Very Good,Attached,Wood Shake,Yes,Yes,332897
+836,14351,1925,2001,4,2.0,4490,3275,2787.0,0.0,0.0,2019,Suburb,Contemporary,Average,Very Good,Carport,Metal,Yes,Yes,613951
+837,40949,1996,1974,4,1.0,2345,3987,113.0,2.0,400.0,2019,Valley,Bungalow,Good,Very Good,Built-in,Asphalt,Yes,No,502656
+838,8249,2002,1970,3,3.0,2943,4350,1772.0,2.0,400.0,2022,Suburb,Bungalow,Average,Very Good,Built-in,Metal,No,No,499942
+839,43589,2005,2014,3,3.5,5212,3027,2444.0,0.0,300.0,2018,Downtown,Bungalow,Very Good,Average,Attached,Tile,Yes,Yes,798885
+840,9317,1896,2012,6,4.0,5459,5497,1197.0,2.0,0.0,2021,Historic,Victorian,Fair,Good,Attached,Asphalt,Yes,Yes,957890
+841,8241,2012,2000,1,3.0,4191,1390,1278.0,2.0,0.0,2022,Waterfront,Victorian,Average,Good,Attached,Wood Shake,Yes,Yes,685469
+842,27234,1988,1985,5,1.5,4411,2565,465.0,0.0,200.0,2020,Downtown,Victorian,Good,Good,Attached,Tile,No,Yes,688441
+843,24686,2007,2015,2,1.0,4388,1688,1487.0,1.0,0.0,2020,Historic,Cape Cod,Average,Good,Carport,Slate,No,Yes,681546
+844,11509,2020,1964,4,2.5,2079,4797,846.0,3.0,0.0,2022,Waterfront,Victorian,Very Good,Fair,Attached,Tile,Yes,No,690501
+845,19015,1896,1988,4,3.0,4943,1240,,2.0,0.0,2022,Modern,Colonial,Excellent,Fair,None,Asphalt,No,Yes,848923
+846,30220,1950,2019,3,1.5,2745,1869,440.0,4.0,0.0,2018,Hill,Victorian,Very Good,Very Good,Built-in,Asphalt,No,Yes,576244
+847,33003,1939,1950,5,0.5,3748,1889,2116.0,2.0,300.0,2020,Valley,Ranch,Average,Good,Attached,Wood Shake,No,Yes,597609
+848,43618,1883,1972,1,3.0,2088,2500,325.0,2.0,500.0,2021,Historic,Bungalow,Very Good,Average,Detached,Slate,No,Yes,567947
+849,5937,1903,1988,3,1.0,1101,1971,1765.0,2.0,400.0,2019,Hill,Colonial,Fair,Average,Attached,Wood Shake,Yes,No,272960
+850,6154,1999,2006,4,2.0,3353,2036,66.0,2.0,400.0,2019,Downtown,Contemporary,Very Good,Good,Attached,Slate,Yes,Yes,683852
+851,44388,1967,1983,3,2.5,5024,818,303.0,2.0,0.0,2018,Modern,Victorian,Poor,Average,Attached,Slate,Yes,Yes,687781
+852,38960,1963,1990,4,1.5,4623,2764,971.0,2.0,200.0,2018,Valley,Contemporary,Average,Average,Carport,Wood Shake,Yes,Yes,634030
+853,41111,2012,2022,1,1.0,967,2394,483.0,2.0,0.0,2020,Historic,Bungalow,Excellent,Fair,Attached,Tile,Yes,Yes,485146
+854,21156,1902,1962,2,3.0,5830,4211,928.0,1.0,0.0,2021,Modern,Colonial,Good,Fair,Detached,Metal,No,Yes,766592
+855,23133,1949,2019,2,2.5,4921,5319,1440.0,1.0,0.0,2021,Green,Bungalow,Very Good,Average,Attached,Slate,Yes,Yes,736569
+856,21263,1891,1955,2,4.0,2425,3322,148.0,2.0,0.0,2022,Downtown,Contemporary,Good,Good,Detached,Asphalt,No,Yes,499342
+857,38232,2017,2001,3,2.0,1812,5008,2631.0,2.0,0.0,2018,Valley,Cape Cod,Very Good,Poor,Attached,Wood Shake,Yes,Yes,489576
+858,28469,1931,1952,4,1.0,3375,1775,2295.0,2.0,0.0,2019,Green,Colonial,Excellent,Average,Attached,Tile,Yes,No,684927
+859,9241,2005,2012,5,2.5,5484,3583,1124.0,3.0,200.0,2019,Valley,Modern,Good,Good,Attached,Slate,Yes,Yes,842402
+860,15688,1964,1998,4,2.0,1980,900,2749.0,2.0,0.0,2020,Downtown,Cape Cod,Good,Good,Attached,Tile,Yes,Yes,447867
+861,6869,1914,1996,2,1.5,1932,1223,95.0,1.0,0.0,2019,Downtown,Colonial,Good,Average,Detached,Wood Shake,No,Yes,422318
+862,5600,2001,2004,3,3.0,5076,2829,281.0,2.0,0.0,2021,Modern,Victorian,Excellent,Good,Attached,Asphalt,No,No,842459
+863,40337,1931,2013,2,1.5,5238,1635,2369.0,3.0,0.0,2021,Modern,Contemporary,Average,Excellent,None,Slate,Yes,No,680301
+864,37886,2022,2014,3,1.5,2563,3270,528.0,0.0,0.0,2018,Historic,Bungalow,Good,Very Good,Attached,Slate,No,Yes,558220
+865,13315,1902,2016,3,1.0,5632,5346,2310.0,2.0,300.0,2020,Valley,Bungalow,Average,Good,Attached,Tile,No,Yes,686051
+866,46302,1876,1964,2,2.0,5184,767,1642.0,2.0,0.0,2019,Historic,Bungalow,Average,Good,Attached,Wood Shake,Yes,Yes,798583
+867,7554,1881,1981,3,2.0,1316,1069,579.0,1.0,,2018,Modern,Ranch,Fair,Average,Attached,Metal,No,Yes,290425
+868,18444,1960,2017,5,2.0,846,3056,1663.0,,0.0,2022,Valley,Ranch,Good,Good,Carport,Slate,Yes,No,368907
+869,25514,2001,1967,3,2.5,5316,2473,2341.0,1.0,400.0,2022,Historic,Victorian,Very Good,Good,Built-in,Asphalt,Yes,No,941443
+870,41418,1997,1992,3,3.0,5425,1045,1631.0,3.0,400.0,2019,Downtown,Modern,Average,Average,Detached,Slate,No,No,785853
+871,16483,1882,1984,1,1.5,4377,3322,2442.0,2.0,0.0,2019,Downtown,Ranch,Good,Good,Carport,Slate,Yes,Yes,672509
+872,7538,1927,2007,3,1.0,988,4960,2560.0,2.0,0.0,2019,Green,Colonial,Good,Good,Built-in,Metal,Yes,Yes,310489
+873,7390,1954,1982,5,0.5,2109,5142,2968.0,2.0,0.0,2021,Suburb,Cape Cod,Good,Excellent,Detached,Metal,Yes,Yes,546898
+874,12937,2008,1963,2,1.5,713,770,809.0,2.0,0.0,2019,Modern,Contemporary,Very Good,Average,Built-in,Wood Shake,No,Yes,351684
+875,23715,1970,1983,3,2.5,956,1238,2967.0,2.0,0.0,2022,Historic,Victorian,Good,Average,Attached,Slate,No,Yes,474712
+876,25371,2020,2010,1,2.5,2421,1757,692.0,0.0,0.0,2019,Suburb,Cape Cod,Average,Good,Detached,Slate,Yes,No,411074
+877,46715,1944,1953,3,3.0,2123,558,,2.0,500.0,2020,Suburb,Modern,Average,Fair,Built-in,Tile,Yes,Yes,411490
+878,43979,1986,2008,1,1.5,5653,4681,951.0,1.0,0.0,2022,Hill,Cape Cod,Very Good,Good,Attached,Tile,Yes,Yes,774888
+879,42540,1878,1978,4,2.0,3690,5358,1854.0,2.0,0.0,2020,Valley,Colonial,Excellent,Fair,Carport,Asphalt,No,Yes,659876
+880,19571,1951,1955,4,2.0,1895,889,1360.0,0.0,0.0,2022,Waterfront,Bungalow,Average,Good,Attached,Asphalt,Yes,Yes,429782
+881,37334,2015,1998,4,1.0,5259,1218,1031.0,2.0,0.0,2018,Hill,Ranch,Average,Good,Carport,Tile,No,Yes,709932
+882,34734,1968,1989,3,2.5,5065,4744,1466.0,1.0,200.0,2022,Modern,Colonial,Good,Fair,Attached,Asphalt,No,Yes,780610
+883,5488,1875,2014,4,4.0,1944,5178,1964.0,3.0,500.0,2022,Green,Modern,Good,Average,Attached,Slate,No,Yes,476106
+884,11461,1875,2018,3,2.0,3923,620,538.0,2.0,0.0,2020,Valley,Victorian,Good,Average,Attached,Metal,Yes,Yes,606407
+885,30032,1974,1976,3,2.5,4170,3152,819.0,2.0,0.0,2020,Waterfront,Cape Cod,Excellent,Average,Carport,Slate,Yes,No,892189
+886,12614,1911,1955,4,2.0,4867,2803,1681.0,3.0,0.0,2022,Suburb,Colonial,Very Good,Good,Attached,Tile,Yes,No,779454
+887,25254,1888,1962,1,1.5,4669,5361,271.0,2.0,500.0,2022,Green,Victorian,Very Good,Good,Detached,Wood Shake,Yes,Yes,749366
+888,22808,1972,2013,2,2.5,2006,3411,1028.0,4.0,300.0,2021,Waterfront,Bungalow,Good,Average,Detached,Wood Shake,No,Yes,540699
+889,23269,1974,2011,4,2.0,2821,1299,1922.0,0.0,400.0,2018,Downtown,Modern,Average,Good,Attached,Tile,Yes,Yes,515420
+890,46959,1995,1968,3,1.0,3102,3880,1242.0,2.0,0.0,2018,Modern,Modern,Good,Poor,None,Slate,Yes,No,532597
+891,38845,1923,1992,4,2.5,1196,2606,,2.0,,2019,Green,Cape Cod,Good,Good,Attached,Asphalt,No,Yes,384537
+892,37968,1923,1969,3,3.0,4099,1609,592.0,3.0,200.0,2022,Downtown,Ranch,Average,Poor,Detached,Asphalt,Yes,Yes,669812
+893,24361,1995,2017,5,2.0,5783,1750,1605.0,2.0,0.0,2022,Historic,Contemporary,Average,Very Good,Attached,Wood Shake,Yes,No,913580
+894,15016,1934,1993,5,2.0,4306,3140,114.0,3.0,300.0,2022,Green,Modern,Good,Good,Attached,Tile,No,Yes,768763
+895,41049,1987,1972,5,3.0,1609,2149,2310.0,2.0,200.0,2022,Green,Colonial,Good,Good,Attached,Tile,Yes,No,454301
+896,40444,1933,1951,3,3.0,1072,1845,1677.0,3.0,0.0,2018,Valley,Colonial,Good,Good,Built-in,Metal,No,Yes,331229
+897,18207,1878,1971,2,2.5,5157,3456,1445.0,2.0,0.0,2020,Hill,Colonial,Average,Very Good,Carport,Wood Shake,No,Yes,618220
+898,20077,1963,2006,3,1.5,2044,2946,206.0,1.0,500.0,2021,Modern,Bungalow,Good,Very Good,Attached,Tile,No,Yes,457298
+899,28993,1885,2021,1,3.0,1023,5494,2350.0,3.0,300.0,2020,Suburb,Modern,Average,Good,Attached,Metal,Yes,No,287897
+900,44228,1957,1956,1,1.5,3131,3864,111.0,3.0,0.0,2020,Modern,Modern,Good,Average,None,Asphalt,Yes,No,497930
+901,27629,2004,2005,4,2.5,5370,984,1440.0,2.0,300.0,2018,Valley,Colonial,Good,Very Good,Attached,Wood Shake,Yes,Yes,841312
+902,48192,2001,2016,3,1.0,5531,1302,1882.0,0.0,0.0,2021,Green,Cape Cod,Very Good,Poor,Detached,Wood Shake,Yes,Yes,850783
+903,17582,1933,1965,6,2.5,3484,2215,184.0,1.0,0.0,2022,Suburb,Ranch,Very Good,Very Good,Detached,Tile,No,Yes,696693
+904,24924,2020,2000,3,2.0,3093,2415,1764.0,2.0,200.0,2018,Downtown,Cape Cod,Very Good,Good,Attached,Tile,No,No,544998
+905,24621,1950,2021,3,2.0,4620,3983,900.0,0.0,300.0,2018,Modern,Ranch,Good,Very Good,Detached,Slate,Yes,Yes,635130
+906,11788,2020,1961,2,2.0,1915,2257,220.0,2.0,400.0,2021,Hill,Modern,Good,Very Good,Carport,Asphalt,No,No,372260
+907,23874,2009,2002,5,1.5,2395,2309,1467.0,,200.0,2019,Hill,Cape Cod,Fair,Fair,Attached,Asphalt,No,Yes,478866
+908,6540,1929,1954,4,2.5,2607,3507,1093.0,2.0,400.0,2018,Downtown,Modern,Good,Good,Built-in,Metal,Yes,Yes,512851
+909,44521,1991,1976,4,3.0,5514,3725,2945.0,0.0,300.0,2020,Waterfront,Victorian,Good,Fair,Detached,Metal,Yes,Yes,961154
+910,11778,2004,1961,5,3.5,1480,3995,2669.0,2.0,0.0,2020,Hill,Modern,Good,Fair,Attached,Slate,Yes,Yes,449992
+911,46462,1936,1966,3,1.5,1719,2820,2474.0,2.0,,2022,Waterfront,Cape Cod,Good,Average,Attached,Asphalt,No,No,462796
+912,20562,1884,1955,3,2.5,3965,2170,2691.0,2.0,500.0,2018,Suburb,Colonial,Excellent,Fair,Built-in,Metal,Yes,Yes,688309
+913,5732,1953,1954,3,2.5,2103,5115,2615.0,2.0,200.0,2022,Hill,Contemporary,Average,Good,Attached,Asphalt,No,Yes,392044
+914,31021,2010,2006,4,2.0,2126,1651,2012.0,2.0,0.0,2018,Historic,Bungalow,Average,Excellent,Attached,Asphalt,Yes,Yes,529213
+915,14868,2020,1977,3,0.5,1363,5247,2490.0,2.0,300.0,2021,Green,Modern,Excellent,Good,Carport,Metal,No,Yes,487182
+916,15478,1923,2018,3,2.5,3347,2723,600.0,3.0,,2018,Downtown,Modern,Very Good,Average,Built-in,Tile,Yes,No,644299
+917,23495,1988,2008,5,3.5,710,3167,1160.0,2.0,,2019,Green,Colonial,Poor,Very Good,None,Tile,No,Yes,365227
+918,1602,1897,1982,6,2.5,1738,710,503.0,3.0,0.0,2020,Green,Victorian,Very Good,Very Good,Attached,Metal,No,No,564753
+919,18322,1905,2011,4,2.0,3525,2994,2178.0,2.0,0.0,2021,Modern,Contemporary,Average,Good,Built-in,Slate,Yes,Yes,579668
+920,1355,1923,1999,4,2.0,3703,5181,217.0,2.0,400.0,2020,Waterfront,Modern,Good,Good,Detached,Wood Shake,No,No,687601
+921,47081,1983,1968,4,1.5,5380,4762,2735.0,1.0,500.0,2022,Historic,Ranch,Good,Very Good,None,Asphalt,No,No,864388
+922,10017,1953,2018,2,2.5,1775,3007,2218.0,2.0,500.0,2021,Suburb,Ranch,Good,Average,Carport,Wood Shake,No,Yes,442384
+923,29999,1913,2015,2,2.5,3788,3463,1498.0,2.0,0.0,2019,Suburb,Ranch,Very Good,Very Good,None,Metal,Yes,No,636351
+924,9450,1892,1996,4,1.5,2489,3928,611.0,2.0,0.0,2020,Hill,Bungalow,Average,Very Good,None,Asphalt,Yes,Yes,468339
+925,3425,1913,1988,4,3.0,3736,3875,1152.0,2.0,0.0,2018,Hill,Bungalow,Average,Very Good,Attached,Wood Shake,No,Yes,611465
+926,45547,2012,2017,1,1.5,5538,4455,56.0,2.0,0.0,2018,Historic,Contemporary,Good,Average,Built-in,Tile,No,No,799530
+927,49813,1984,1982,5,4.0,4353,4205,1204.0,2.0,0.0,2018,Valley,Modern,Average,Very Good,Attached,Slate,Yes,Yes,759619
+928,18048,1976,1962,2,2.0,3875,3905,245.0,,200.0,2021,Valley,Modern,Excellent,Good,Built-in,Wood Shake,No,Yes,690659
+929,40877,1888,2003,3,1.5,4999,4538,143.0,2.0,0.0,2019,Hill,Modern,Good,Good,None,Slate,Yes,No,730491
+930,5921,1991,1956,4,2.0,1776,1552,367.0,4.0,500.0,2019,Valley,Bungalow,Average,Very Good,Attached,Tile,No,No,402268
+931,16334,2008,1963,2,2.0,1673,1213,1482.0,2.0,0.0,2019,Downtown,Contemporary,Good,Poor,Detached,Wood Shake,Yes,Yes,404608
+932,47691,2000,1968,2,1.0,2565,3388,2265.0,2.0,500.0,2020,Historic,Modern,Average,Average,Built-in,Metal,Yes,Yes,529157
+933,6426,2001,2003,3,2.5,3825,1187,615.0,2.0,300.0,2021,Downtown,Colonial,Average,Very Good,Attached,Asphalt,Yes,Yes,543840
+934,6422,1931,1969,4,2.5,1999,829,1881.0,3.0,0.0,2018,Valley,Victorian,Good,Very Good,Attached,Tile,Yes,Yes,511009
+935,19330,1919,1978,3,2.5,4106,2246,1588.0,2.0,200.0,2020,Hill,Cape Cod,Excellent,Very Good,Attached,Slate,Yes,Yes,785115
+936,18602,1900,1973,4,1.0,5850,1707,2489.0,2.0,400.0,2019,Green,Ranch,Good,Average,Attached,Slate,Yes,Yes,812352
+937,20481,1968,2012,4,2.0,1858,2642,2888.0,1.0,0.0,2018,Green,Ranch,Average,Good,Detached,Tile,Yes,Yes,400859
+938,39938,1881,2006,1,1.0,3829,1284,698.0,2.0,0.0,2021,Downtown,Colonial,Good,Fair,Detached,Metal,Yes,Yes,519213
+939,2831,1929,1957,6,2.5,804,3196,875.0,2.0,200.0,2022,Suburb,Modern,Poor,Good,Attached,Metal,No,Yes,321729
+940,42240,1892,2011,1,1.0,4267,4320,1685.0,2.0,0.0,2019,Modern,Contemporary,Average,Average,None,Slate,Yes,Yes,552628
+941,41741,1899,1978,5,3.0,5048,4218,2823.0,3.0,0.0,2019,Green,Contemporary,Very Good,Good,Detached,Tile,Yes,Yes,954754
+942,24633,1905,1966,3,2.5,5090,3193,2809.0,2.0,200.0,2019,Green,Bungalow,Excellent,Good,Detached,Tile,Yes,No,869418
+943,40950,1879,2015,5,2.0,1881,1125,944.0,2.0,0.0,2019,Hill,Modern,Average,Excellent,Attached,Asphalt,No,Yes,382850
+944,35974,1950,1955,2,2.0,5344,4734,922.0,2.0,0.0,2018,Historic,Contemporary,Good,Good,Detached,Slate,No,Yes,847073
+945,37154,2016,2007,3,1.5,3838,4208,2982.0,2.0,0.0,2021,Waterfront,Modern,Excellent,Good,Attached,Metal,Yes,Yes,853826
+946,47571,1958,2018,2,2.0,5094,1261,1746.0,2.0,400.0,2020,Waterfront,Ranch,Average,Average,Built-in,Wood Shake,No,Yes,718794
+947,9452,1959,1977,2,3.0,4234,4479,24.0,2.0,0.0,2018,Hill,Cape Cod,Average,Good,Detached,Metal,No,Yes,595123
+948,39818,1940,2011,4,3.0,4896,4029,,2.0,0.0,2021,Valley,Cape Cod,Excellent,Good,Attached,Metal,Yes,Yes,877723
+949,46840,1958,1990,3,0.5,3827,2055,1687.0,0.0,200.0,2020,Green,Cape Cod,Good,Poor,Carport,Wood Shake,No,Yes,568342
+950,11567,1972,2018,4,2.5,2474,4133,1559.0,2.0,0.0,2019,Green,Ranch,Average,Good,Attached,Slate,Yes,Yes,485254
+951,26589,1879,1990,2,2.5,4514,1175,2811.0,,300.0,2021,Downtown,Bungalow,Good,Very Good,Attached,Asphalt,Yes,Yes,676183
+952,2362,1948,1998,3,2.5,5669,4687,1083.0,2.0,0.0,2019,Downtown,Cape Cod,Fair,Average,None,Metal,Yes,Yes,747845
+953,31226,1958,1998,4,1.0,791,536,433.0,2.0,300.0,2021,Hill,Ranch,Good,Average,Attached,Metal,No,Yes,310496
+954,7529,1914,2020,3,1.5,1146,4336,2926.0,0.0,0.0,2022,Suburb,Modern,Very Good,Good,Built-in,Slate,Yes,Yes,364826
+955,49215,2000,1952,4,1.5,808,2287,1089.0,1.0,0.0,2019,Historic,Cape Cod,Good,Very Good,Detached,Slate,Yes,Yes,457998
+956,5932,1980,1959,4,3.0,5112,3227,2957.0,2.0,300.0,2019,Valley,Colonial,Good,Average,Attached,Tile,Yes,Yes,790825
+957,40356,1888,1984,4,2.0,3939,4380,2612.0,2.0,,2019,Green,Bungalow,Average,Very Good,None,Slate,Yes,Yes,598565
+958,4896,2004,1951,3,2.0,4753,2394,1951.0,2.0,,2018,Suburb,Colonial,Average,Very Good,Attached,Slate,Yes,No,664819
+959,45543,2019,1973,4,3.5,5237,636,,2.0,0.0,2020,Hill,Modern,Poor,Average,Attached,Metal,Yes,Yes,839521
+960,7468,1892,1987,5,2.5,1945,3576,95.0,4.0,0.0,2019,Hill,Bungalow,Very Good,Average,Carport,Asphalt,Yes,Yes,586254
+961,43863,1929,1971,4,3.0,3420,4383,167.0,2.0,500.0,2019,Green,Colonial,Good,Good,Detached,Metal,No,Yes,589439
+962,8861,1981,1975,3,2.0,977,1161,2089.0,0.0,0.0,2018,Suburb,Bungalow,Average,Excellent,Built-in,Slate,Yes,Yes,291223
+963,9558,2010,1992,4,1.5,3756,2310,,2.0,400.0,2018,Waterfront,Modern,Good,Good,Built-in,Tile,Yes,No,711851
+964,17916,2014,2004,4,3.5,5364,914,2151.0,,0.0,2022,Hill,Contemporary,Very Good,Average,Attached,Asphalt,Yes,Yes,899417
+965,28034,2006,1988,4,2.0,5805,842,1868.0,3.0,0.0,2021,Historic,Cape Cod,Good,Average,Attached,Tile,Yes,Yes,999080
+966,7671,1899,1978,1,1.5,3622,3229,2567.0,1.0,300.0,2019,Modern,Bungalow,Average,Good,Attached,Wood Shake,Yes,Yes,420860
+967,27369,1922,1969,2,2.0,3213,3950,1998.0,2.0,,2021,Valley,Cape Cod,Average,Good,Carport,Tile,Yes,Yes,459853
+968,15669,1876,1990,4,1.0,1538,4165,2329.0,1.0,500.0,2018,Suburb,Cape Cod,Average,Average,Attached,Tile,No,Yes,321325
+969,14210,1876,2003,3,2.0,3501,4237,2994.0,,300.0,2018,Waterfront,Contemporary,Very Good,Good,Attached,Slate,Yes,Yes,734969
+970,9243,1965,1969,4,3.0,729,4397,1133.0,2.0,0.0,2022,Suburb,Modern,Good,Fair,Attached,Slate,Yes,Yes,376718
+971,13499,1967,1968,3,3.5,1957,4741,2010.0,4.0,0.0,2020,Waterfront,Bungalow,Good,Good,Attached,Slate,Yes,Yes,600000
+972,17028,1879,2015,3,3.5,1064,4918,748.0,0.0,,2018,Waterfront,Bungalow,Very Good,Fair,Detached,Slate,No,Yes,432276
+973,24575,1935,1979,2,1.5,2500,2669,1891.0,1.0,200.0,2019,Historic,Contemporary,Excellent,Poor,None,Slate,No,Yes,633159
+974,8038,2009,2002,2,2.0,1604,2378,830.0,1.0,200.0,2022,Valley,Ranch,Average,Very Good,Attached,Tile,Yes,Yes,294655
+975,17213,1909,1983,5,1.0,5493,4470,48.0,3.0,0.0,2020,Hill,Contemporary,Average,Average,Attached,Wood Shake,Yes,Yes,788665
+976,36540,1982,1971,5,3.0,2878,5196,114.0,3.0,0.0,2022,Waterfront,Contemporary,Good,Good,Built-in,Slate,No,Yes,696964
+977,20423,1983,2016,4,2.0,3550,5070,1178.0,0.0,0.0,2018,Hill,Contemporary,Fair,Fair,Attached,Wood Shake,Yes,Yes,634032
+978,49747,1952,1955,3,2.5,3536,3117,1672.0,0.0,0.0,2020,Valley,Modern,Very Good,Average,Carport,Wood Shake,Yes,Yes,635773
+979,35829,2007,1976,4,2.5,5146,2015,2550.0,2.0,500.0,2021,Hill,Victorian,Very Good,Average,Detached,Metal,Yes,Yes,871179
+980,11467,1975,1959,4,2.0,879,1074,70.0,1.0,0.0,2020,Green,Contemporary,Good,Fair,Attached,Metal,Yes,Yes,371919
+981,11854,1944,2022,4,2.0,4573,4942,1359.0,1.0,0.0,2019,Historic,Bungalow,Average,Poor,None,Asphalt,No,No,733628
+982,18560,1920,1997,2,3.5,4660,3367,66.0,0.0,0.0,2021,Historic,Colonial,Average,Very Good,Attached,Metal,No,Yes,704599
+983,48345,1907,2019,4,3.5,1886,4044,1516.0,0.0,0.0,2021,Downtown,Ranch,Good,Poor,Attached,Slate,No,Yes,415682
+984,5112,1997,2008,4,2.0,4659,4977,1673.0,2.0,0.0,2019,Historic,Contemporary,Very Good,Fair,Attached,Wood Shake,Yes,Yes,876345
+985,29324,1939,2008,6,2.0,1473,571,1777.0,0.0,0.0,2021,Waterfront,Contemporary,Average,Very Good,None,Asphalt,Yes,Yes,439523
+986,28585,1949,1951,1,4.0,5305,3068,966.0,2.0,400.0,2018,Valley,Ranch,Fair,Average,Built-in,Metal,Yes,Yes,734526
+987,28200,1976,1978,4,0.5,5160,3937,,3.0,200.0,2020,Historic,Contemporary,Average,Good,Attached,Tile,No,Yes,880314
+988,2905,1993,2017,4,2.0,1052,3480,1789.0,2.0,300.0,2020,Suburb,Bungalow,Excellent,Fair,Built-in,Asphalt,No,Yes,478650
+989,6922,1990,2014,3,1.0,5902,1617,612.0,2.0,0.0,2019,Valley,Victorian,Good,Average,Detached,Slate,Yes,Yes,837785
+990,8067,1985,1975,2,2.0,5207,2886,1886.0,0.0,200.0,2018,Waterfront,Contemporary,Very Good,Good,Attached,Wood Shake,Yes,No,821642
+991,28439,1881,1959,3,1.0,5530,4008,1622.0,2.0,0.0,2021,Valley,Ranch,Very Good,Excellent,Built-in,Slate,Yes,Yes,794121
+992,12913,2020,2002,3,2.0,3728,1859,696.0,2.0,200.0,2020,Historic,Contemporary,Good,Fair,Built-in,Slate,No,Yes,728145
+993,11889,2011,2008,3,1.5,817,5259,2650.0,2.0,0.0,2020,Suburb,Modern,Average,Average,Detached,Tile,Yes,Yes,239881
+994,15218,1962,1971,4,2.0,1181,2015,2295.0,1.0,300.0,2020,Downtown,Bungalow,Average,Poor,Attached,Tile,Yes,Yes,311210
+995,21419,1873,2000,4,4.0,4987,539,1237.0,3.0,0.0,2020,Waterfront,Bungalow,Good,Average,Attached,Wood Shake,Yes,No,916736
+996,28746,1989,1997,4,3.0,3337,1882,2406.0,1.0,500.0,2022,Modern,Victorian,Very Good,Very Good,Built-in,Metal,Yes,Yes,698423
+997,14346,1884,1970,5,3.0,806,2530,248.0,2.0,0.0,2019,Green,Modern,Average,Fair,Built-in,Slate,No,Yes,318528
+998,26118,1966,1971,3,2.5,5177,3121,637.0,4.0,300.0,2021,Waterfront,Modern,Average,Very Good,Detached,Metal,No,Yes,843130
+999,36658,2015,1979,3,1.0,5578,2400,949.0,2.0,0.0,2021,Valley,Victorian,Good,Average,Built-in,Wood Shake,No,No,778811
+1000,5624,1903,1974,4,1.5,943,2717,1904.0,2.0,400.0,2019,Modern,Cape Cod,Average,Very Good,Built-in,Slate,No,Yes,247498
+1001,12087,1903,1977,2,3.5,3332,5296,1111.0,3.0,0.0,2018,Modern,Cape Cod,Good,Good,Carport,Metal,Yes,No,577999
+1002,10411,1995,2014,3,2.0,5263,5106,2710.0,2.0,400.0,2019,Hill,Colonial,Average,Very Good,Attached,Slate,Yes,Yes,742156
+1003,39410,1882,1994,3,1.0,1565,1783,,0.0,500.0,2020,Modern,Cape Cod,Average,Average,Attached,Tile,Yes,Yes,295897
+1004,17689,1881,2017,2,2.5,3681,1083,722.0,4.0,400.0,2020,Hill,Contemporary,Good,Good,Attached,Tile,No,No,530133
+1005,42727,1886,1956,4,2.0,2261,958,2473.0,2.0,200.0,2019,Green,Modern,Good,Good,Attached,Asphalt,Yes,Yes,533869
+1006,15343,1888,1998,3,1.5,1303,2765,770.0,3.0,0.0,2019,Modern,Colonial,Good,Good,Built-in,Wood Shake,No,No,311498
+1007,30046,2017,1958,3,4.0,3762,3166,1947.0,1.0,300.0,2021,Suburb,Colonial,Average,Very Good,Carport,Metal,Yes,Yes,619313
+1008,23650,1930,1985,1,3.0,4718,1315,702.0,2.0,0.0,2021,Downtown,Bungalow,Very Good,Good,Attached,Slate,Yes,No,736853
+1009,42905,1949,1950,4,2.0,5892,3011,2128.0,2.0,300.0,2022,Downtown,Contemporary,Fair,Very Good,Carport,Asphalt,No,Yes,784905
+1010,1417,1995,1959,3,4.0,2715,746,926.0,4.0,0.0,2022,Modern,Bungalow,Fair,Average,Detached,Wood Shake,No,Yes,536235
+1011,47985,1985,1985,4,2.5,2358,5325,137.0,2.0,400.0,2020,Valley,Ranch,Good,Good,Detached,Wood Shake,Yes,No,494141
+1012,20235,1893,2022,3,2.5,4080,916,2517.0,0.0,0.0,2022,Valley,Cape Cod,Average,Very Good,Detached,Wood Shake,Yes,Yes,646412
+1013,48377,1903,1995,2,1.0,4467,4963,2397.0,2.0,0.0,2022,Hill,Bungalow,Good,Average,Attached,Metal,No,Yes,618884
+1014,14534,1984,1981,3,1.5,4470,4217,1149.0,1.0,0.0,2018,Historic,Modern,Excellent,Good,Attached,Tile,No,Yes,873170
+1015,39628,1991,1981,2,2.5,2313,607,1940.0,2.0,0.0,2019,Downtown,Modern,Good,Excellent,Detached,Asphalt,Yes,Yes,441121
+1016,2146,2020,1955,3,3.0,5655,3131,1891.0,,0.0,2021,Historic,Contemporary,Good,Good,Carport,Metal,Yes,No,952538
+1017,12254,1993,1997,3,2.5,2579,1338,1878.0,2.0,0.0,2022,Downtown,Colonial,Good,Average,Detached,Slate,Yes,Yes,504383
+1018,15003,1903,1987,5,1.5,4808,5013,1253.0,2.0,0.0,2021,Historic,Modern,Average,Average,Attached,Metal,Yes,Yes,749005
+1019,49453,1990,1966,2,1.0,3046,5416,1483.0,1.0,500.0,2022,Historic,Cape Cod,Good,Very Good,Attached,Slate,No,Yes,538297
+1020,47814,1910,1976,4,3.0,1799,1921,1368.0,2.0,200.0,2022,Downtown,Bungalow,Average,Excellent,None,Slate,Yes,Yes,390962
+1021,24000,1883,2003,2,1.5,1774,5278,309.0,2.0,200.0,2020,Green,Cape Cod,Excellent,Excellent,Attached,Wood Shake,Yes,Yes,481843
+1022,33343,1889,1999,3,2.0,1486,4412,1043.0,2.0,0.0,2018,Suburb,Bungalow,Average,Good,Carport,Metal,Yes,Yes,422073
+1023,7769,2020,1984,3,1.0,848,755,1670.0,0.0,0.0,2019,Suburb,Contemporary,Good,Good,Detached,Tile,Yes,Yes,386270
+1024,31405,2012,1974,5,1.0,2454,3327,1564.0,2.0,300.0,2019,Valley,Cape Cod,Excellent,Average,Detached,Slate,Yes,Yes,627694
+1025,43401,2020,1977,3,2.5,2869,1337,1583.0,0.0,0.0,2020,Historic,Bungalow,Very Good,Fair,Built-in,Wood Shake,Yes,No,685082
+1026,27686,1997,1964,2,2.5,4456,3462,1500.0,2.0,0.0,2020,Historic,Cape Cod,Excellent,Fair,Attached,Tile,Yes,Yes,831786
+1027,46887,2007,1953,3,2.0,1879,2782,2316.0,0.0,0.0,2019,Green,Victorian,Good,Poor,Detached,Metal,Yes,Yes,361578
+1028,38276,1917,2022,2,1.5,4009,1052,769.0,3.0,0.0,2019,Historic,Contemporary,Average,Very Good,Detached,Tile,Yes,Yes,651617
+1029,40351,1975,1976,2,3.0,3123,680,15.0,1.0,0.0,2018,Green,Contemporary,Very Good,Very Good,Detached,Metal,Yes,No,606088
+1030,3348,2006,1975,4,1.5,4877,4752,605.0,2.0,500.0,2022,Historic,Modern,Average,Good,Built-in,Slate,Yes,Yes,817047
+1031,40301,2022,1968,2,2.0,5287,1977,1381.0,2.0,0.0,2018,Historic,Contemporary,Average,Excellent,Attached,Asphalt,Yes,Yes,829890
+1032,14241,1957,1966,1,3.5,1624,1070,812.0,2.0,0.0,2019,Green,Ranch,Good,Excellent,Detached,Asphalt,Yes,Yes,383286
+1033,46675,2021,1992,4,1.5,2303,5452,1990.0,2.0,0.0,2022,Hill,Modern,Good,Good,Attached,Slate,Yes,Yes,511061
+1034,43833,1960,1990,3,3.5,3752,2227,2529.0,2.0,0.0,2019,Waterfront,Modern,Very Good,Good,Attached,Tile,No,Yes,816237
+1035,3128,1893,1991,2,1.5,4918,1091,894.0,2.0,0.0,2018,Historic,Cape Cod,Excellent,Average,Detached,Metal,No,Yes,895604
+1036,3217,1963,1999,3,2.0,5503,5016,1567.0,2.0,0.0,2018,Hill,Victorian,Very Good,Good,Attached,Asphalt,Yes,Yes,825085
+1037,21918,1900,1989,4,2.0,3077,2760,2316.0,0.0,400.0,2018,Suburb,Modern,Fair,Average,Detached,Metal,No,Yes,489620
+1038,33554,1884,1988,3,3.5,4180,3447,413.0,2.0,0.0,2022,Historic,Colonial,Good,Average,Attached,Slate,Yes,No,773686
+1039,41056,1873,1972,3,2.0,5786,847,24.0,2.0,0.0,2021,Suburb,Bungalow,Very Good,Very Good,Attached,Tile,Yes,Yes,867026
+1040,48662,1900,2001,2,2.0,3882,665,2004.0,0.0,0.0,2021,Valley,Bungalow,Excellent,Average,Attached,Metal,Yes,No,649938
+1041,21428,1898,1996,4,4.0,3517,4943,315.0,1.0,0.0,2019,Waterfront,Contemporary,Good,Average,Attached,Tile,Yes,Yes,743792
+1042,47045,1921,2012,3,2.0,3860,3396,570.0,3.0,0.0,2022,Downtown,Cape Cod,Average,Good,Built-in,Asphalt,Yes,Yes,607491
+1043,1309,1966,2018,4,2.0,5505,4993,724.0,4.0,0.0,2020,Waterfront,Victorian,Very Good,Good,Detached,Metal,No,Yes,964280
+1044,17944,2022,1992,4,1.5,5589,1082,1849.0,2.0,0.0,2021,Historic,Bungalow,Average,Average,Carport,Wood Shake,No,No,806782
+1045,23722,1959,1997,4,2.5,1411,4006,1299.0,2.0,0.0,2022,Historic,Colonial,Good,Average,Attached,Asphalt,Yes,Yes,569086
+1046,11165,1915,1983,3,0.5,3286,4903,1953.0,2.0,0.0,2022,Green,Victorian,Good,Excellent,Built-in,Tile,Yes,No,536625
+1047,3519,1893,1989,3,1.0,3348,3538,388.0,2.0,200.0,2021,Waterfront,Ranch,Good,Average,Detached,Slate,Yes,Yes,681050
+1048,41109,1968,2010,3,2.5,2417,3345,2769.0,,,2022,Waterfront,Bungalow,Very Good,Very Good,Attached,Wood Shake,Yes,Yes,648984
+1049,6587,1874,1999,2,2.0,5052,3266,443.0,3.0,300.0,2022,Valley,Modern,Good,Good,Built-in,Metal,No,No,733059
+1050,35687,1989,2016,2,3.5,1570,4694,2744.0,1.0,,2021,Modern,Colonial,Good,Average,Built-in,Asphalt,No,No,384725
+1051,9812,1890,2011,4,3.0,4274,1765,970.0,4.0,200.0,2018,Suburb,Cape Cod,Poor,Average,Attached,Metal,No,Yes,686513
+1052,2642,1894,2007,3,2.5,5604,4753,2768.0,2.0,500.0,2019,Green,Cape Cod,Average,Good,Detached,Metal,No,Yes,710564
+1053,44636,1901,1982,3,3.0,970,5149,2415.0,2.0,0.0,2020,Downtown,Colonial,Average,Very Good,Attached,Wood Shake,Yes,Yes,253646
+1054,20516,1910,1965,4,2.5,2243,5246,1964.0,0.0,,2019,Green,Bungalow,Very Good,Average,Attached,Wood Shake,Yes,Yes,512605
+1055,28834,1979,1997,4,1.5,1249,3467,2389.0,3.0,400.0,2018,Modern,Contemporary,Average,Fair,Attached,Wood Shake,Yes,Yes,314526
+1056,15531,1982,1959,2,2.5,5933,2774,,2.0,0.0,2018,Waterfront,Ranch,Good,Fair,Carport,Wood Shake,Yes,Yes,870590
+1057,33593,1896,1987,4,1.5,5363,2970,303.0,2.0,200.0,2022,Downtown,Modern,Good,Good,Attached,Slate,No,Yes,784052
+1058,27914,1999,1968,2,2.0,4714,2790,763.0,,200.0,2019,Waterfront,Ranch,Good,Average,Attached,Tile,Yes,Yes,764619
+1059,37558,1982,1985,4,3.0,5154,3077,1973.0,1.0,0.0,2018,Green,Ranch,Good,Fair,Detached,Wood Shake,Yes,No,822684
+1060,29553,2007,2008,4,2.0,2412,4160,815.0,2.0,0.0,2019,Suburb,Bungalow,Good,Average,Built-in,Asphalt,No,Yes,555235
+1061,43378,1977,2012,4,3.0,3940,1568,2159.0,2.0,0.0,2018,Downtown,Modern,Good,Good,Built-in,Metal,No,Yes,635510
+1062,42052,2015,1995,4,1.5,2062,3236,877.0,2.0,,2020,Modern,Bungalow,Good,Very Good,Attached,Wood Shake,Yes,No,482409
+1063,19288,1943,1952,1,2.5,5593,5329,2977.0,2.0,400.0,2018,Hill,Bungalow,Fair,Good,Detached,Asphalt,No,Yes,758238
+1064,32337,2000,2014,3,1.0,1984,2450,702.0,2.0,,2019,Suburb,Contemporary,Very Good,Average,Attached,Slate,Yes,Yes,473640
+1065,13519,1979,1957,4,2.5,1586,591,2893.0,2.0,0.0,2022,Modern,Colonial,Very Good,Average,Detached,Asphalt,Yes,Yes,517125
+1066,1535,1876,2000,3,2.5,2958,3593,943.0,2.0,0.0,2019,Downtown,Cape Cod,Average,Average,Detached,Asphalt,Yes,Yes,562187
+1067,44229,1874,2022,5,2.5,5082,2719,2326.0,2.0,0.0,2021,Waterfront,Contemporary,Good,Fair,Built-in,Slate,Yes,Yes,852085
+1068,3208,2003,1955,3,1.5,2485,1887,2429.0,1.0,0.0,2019,Modern,Cape Cod,Excellent,Good,Built-in,Slate,Yes,Yes,555921
+1069,9867,1975,1988,3,1.0,5538,4774,2060.0,3.0,0.0,2020,Waterfront,Contemporary,Average,Average,Detached,Metal,Yes,Yes,867122
+1070,37598,1935,2009,3,1.0,4243,2785,302.0,3.0,400.0,2020,Suburb,Bungalow,Very Good,Average,Detached,Wood Shake,No,Yes,763073
+1071,6556,1977,1977,3,2.5,5842,3706,1579.0,2.0,,2020,Suburb,Contemporary,Fair,Good,Attached,Asphalt,No,No,752863
+1072,20319,1969,2003,4,3.5,995,3424,159.0,2.0,0.0,2018,Modern,Cape Cod,Good,Good,Attached,Tile,Yes,Yes,480771
+1073,9462,1881,1986,4,1.5,2753,779,2201.0,2.0,200.0,2020,Waterfront,Contemporary,Very Good,Good,None,Tile,No,Yes,664958
+1074,6715,2020,1958,4,2.5,3297,2118,2801.0,2.0,0.0,2019,Downtown,Victorian,Good,Very Good,Attached,Metal,Yes,Yes,569082
+1075,37459,1999,2005,4,3.0,1380,3287,2228.0,2.0,500.0,2022,Modern,Modern,Good,Good,Detached,Tile,Yes,Yes,490164
+1076,45225,1917,2008,5,2.0,5590,870,1203.0,1.0,0.0,2020,Hill,Colonial,Very Good,Good,Built-in,Metal,No,Yes,860891
+1077,7251,1937,1951,4,2.5,4998,3683,2424.0,2.0,400.0,2019,Green,Cape Cod,Very Good,Good,Attached,Wood Shake,Yes,Yes,845255
+1078,23152,1983,2010,1,3.0,1024,4334,2823.0,2.0,0.0,2018,Valley,Modern,Good,Average,Carport,Metal,Yes,Yes,278624
+1079,9307,1884,2007,4,1.5,2991,2203,1191.0,0.0,200.0,2018,Suburb,Colonial,Good,Fair,Built-in,Slate,No,Yes,488802
+1080,43132,2008,2009,3,2.0,5122,2768,,2.0,0.0,2022,Waterfront,Victorian,Good,Very Good,Built-in,Slate,Yes,Yes,828293
+1081,31823,1957,1989,2,0.5,1686,803,2063.0,2.0,0.0,2022,Downtown,Bungalow,Very Good,Very Good,Attached,Slate,No,Yes,351310
+1082,24625,1961,1985,4,3.5,3818,4274,1114.0,,0.0,2019,Suburb,Cape Cod,Excellent,Good,Detached,Slate,Yes,No,781341
+1083,22504,1929,1986,3,3.0,1460,1848,1143.0,2.0,500.0,2022,Downtown,Colonial,Very Good,Good,Attached,Slate,Yes,Yes,478453
+1084,16824,1925,1967,2,2.5,4393,2922,1979.0,3.0,0.0,2022,Suburb,Colonial,Good,Average,Detached,Slate,Yes,Yes,664297
+1085,20582,1883,2012,2,1.0,1736,4128,252.0,2.0,0.0,2018,Waterfront,Colonial,Average,Good,Built-in,Slate,Yes,Yes,371485
+1086,25230,1885,1971,1,2.0,1606,2928,1432.0,,0.0,2019,Downtown,Victorian,Very Good,Excellent,Attached,Slate,Yes,Yes,358716
+1087,1377,1992,1960,5,1.0,1064,3533,2078.0,0.0,0.0,2022,Waterfront,Modern,Very Good,Very Good,Detached,Slate,No,Yes,516348
+1088,41645,1992,2007,1,0.5,4113,1168,730.0,1.0,0.0,2019,Downtown,Victorian,Very Good,Average,Attached,Wood Shake,Yes,Yes,630420
+1089,21911,1891,2006,3,2.5,1769,999,2336.0,,0.0,2020,Suburb,Colonial,Average,Average,Built-in,Slate,Yes,Yes,386142
+1090,18284,1946,1953,3,3.5,5069,1914,497.0,2.0,0.0,2018,Valley,Contemporary,Very Good,Good,Detached,Metal,Yes,No,872252
+1091,15360,2015,1956,3,3.0,2955,1029,1428.0,2.0,,2018,Green,Colonial,Fair,Average,Attached,Wood Shake,Yes,No,535410
+1092,18749,1941,2010,5,2.5,4386,4121,547.0,2.0,0.0,2018,Green,Contemporary,Average,Average,Attached,Tile,No,Yes,693470
+1093,19820,1927,2003,1,1.0,4919,3956,960.0,,400.0,2021,Valley,Bungalow,Good,Good,Carport,Asphalt,No,No,712961
+1094,44603,1972,2017,3,2.0,3781,1254,131.0,2.0,0.0,2019,Green,Victorian,Good,Poor,Attached,Wood Shake,No,Yes,608656
+1095,10810,2003,1950,4,2.0,3958,2847,1347.0,2.0,500.0,2020,Modern,Contemporary,Average,Good,Attached,Slate,Yes,Yes,702560
+1096,30587,1982,2004,5,2.5,2807,5410,,3.0,200.0,2022,Hill,Victorian,Good,Good,Attached,Wood Shake,Yes,Yes,651316
+1097,29473,1996,1952,4,3.0,3633,1226,,2.0,0.0,2020,Hill,Ranch,Good,Very Good,Attached,Asphalt,Yes,Yes,657962
+1098,41011,2003,1987,4,2.0,3529,5326,2032.0,1.0,400.0,2019,Modern,Modern,Poor,Very Good,Built-in,Asphalt,No,No,575245
+1099,13254,1891,1950,2,2.0,1141,5423,520.0,2.0,0.0,2018,Modern,Ranch,Average,Good,Built-in,Slate,Yes,No,260243
+1100,9104,2009,1987,3,1.0,5706,3149,29.0,2.0,300.0,2021,Historic,Contemporary,Very Good,Good,Attached,Slate,Yes,No,888858
+1101,7865,1895,1978,3,2.0,5821,2546,2674.0,2.0,300.0,2019,Waterfront,Ranch,Average,Good,Attached,Metal,Yes,Yes,870408
+1102,7284,1908,1954,5,2.0,2259,3315,2051.0,1.0,300.0,2019,Downtown,Cape Cod,Average,Excellent,Attached,Asphalt,No,Yes,396036
+1103,22826,1925,1970,2,1.0,2441,1374,508.0,2.0,200.0,2022,Hill,Modern,Good,Average,None,Slate,No,Yes,435588
+1104,38738,1974,2020,2,2.0,1325,3779,1260.0,1.0,400.0,2020,Suburb,Contemporary,Good,Very Good,Detached,Asphalt,No,Yes,358914
+1105,19874,2020,2016,3,3.0,4563,3484,1558.0,3.0,500.0,2020,Modern,Bungalow,Very Good,Average,Built-in,Metal,Yes,Yes,795442
+1106,10484,1909,1996,2,2.5,2390,2678,15.0,2.0,0.0,2022,Green,Bungalow,Very Good,Fair,Built-in,Tile,No,Yes,507128
+1107,20396,1875,1984,2,1.0,5793,4307,996.0,2.0,300.0,2021,Valley,Modern,Very Good,Average,Carport,Asphalt,Yes,Yes,825281
+1108,3492,1928,2017,5,1.5,3481,1107,1607.0,2.0,0.0,2018,Downtown,Modern,Average,Good,Carport,Metal,No,Yes,593430
+1109,35316,1891,2018,3,2.0,790,1134,1839.0,1.0,200.0,2018,Historic,Contemporary,Good,Average,Attached,Metal,No,Yes,372384
+1110,12546,1888,1950,4,2.0,3706,5079,2016.0,1.0,0.0,2021,Valley,Victorian,Good,Good,None,Metal,No,Yes,596158
+1111,46858,1990,2017,4,2.0,5002,3227,1253.0,4.0,200.0,2022,Green,Cape Cod,Average,Very Good,Carport,Wood Shake,No,No,755668
+1112,19681,1942,1961,3,2.0,1788,1574,1743.0,1.0,,2019,Modern,Contemporary,Fair,Average,Attached,Slate,Yes,Yes,369356
+1113,37755,1875,2009,2,2.5,5311,2414,2310.0,0.0,0.0,2020,Downtown,Victorian,Good,Good,Built-in,Asphalt,Yes,Yes,662433
+1114,28027,1885,1976,3,3.0,1880,1088,1088.0,,300.0,2019,Modern,Victorian,Poor,Average,Built-in,Wood Shake,Yes,No,398041
+1115,5318,1874,2005,3,2.0,2601,3731,2312.0,2.0,,2020,Hill,Victorian,Excellent,Good,Built-in,Asphalt,Yes,No,568784
+1116,12602,1951,1972,4,3.0,5190,2804,1361.0,2.0,0.0,2019,Hill,Contemporary,Very Good,Good,Attached,Wood Shake,Yes,Yes,868023
+1117,3270,1926,1974,3,2.0,5893,4338,377.0,0.0,200.0,2022,Waterfront,Colonial,Average,Average,Detached,Slate,Yes,Yes,861199
+1118,42457,2003,1970,1,1.0,886,2473,1198.0,2.0,0.0,2022,Green,Colonial,Average,Excellent,Attached,Metal,No,Yes,155089
+1119,28502,1991,2010,3,2.0,2297,2555,475.0,2.0,0.0,2021,Historic,Bungalow,Excellent,Good,Built-in,Asphalt,Yes,No,612548
+1120,32410,1895,2012,5,2.5,4108,3980,1289.0,2.0,500.0,2019,Downtown,Colonial,Good,Very Good,None,Metal,No,No,655864
+1121,18886,1953,2001,4,3.5,4447,2579,328.0,0.0,200.0,2019,Historic,Colonial,Very Good,Good,Detached,Slate,No,Yes,842733
+1122,25819,2018,1974,4,2.5,3370,3552,1839.0,2.0,200.0,2021,Suburb,Victorian,Good,Very Good,Detached,Asphalt,Yes,Yes,667315
+1123,32573,1931,2004,4,3.0,5525,4982,1186.0,2.0,0.0,2021,Historic,Victorian,Very Good,Average,Built-in,Tile,Yes,Yes,924990
+1124,23251,2018,1995,3,3.0,939,1751,437.0,2.0,200.0,2022,Modern,Modern,Good,Average,Attached,Tile,Yes,Yes,356836
+1125,16674,1920,1981,4,2.5,3280,4295,1390.0,2.0,300.0,2022,Modern,Victorian,Poor,Good,Detached,Tile,No,Yes,540095
+1126,7088,1934,2004,2,2.0,4936,4322,1773.0,0.0,400.0,2019,Hill,Contemporary,Average,Very Good,Built-in,Slate,Yes,Yes,613058
+1127,6708,1981,1954,4,2.0,838,4802,1222.0,1.0,400.0,2022,Waterfront,Modern,Good,Average,Attached,Tile,Yes,No,445221
+1128,26353,2021,1985,4,4.0,3206,3889,1523.0,,500.0,2022,Green,Cape Cod,Excellent,Excellent,Attached,Asphalt,No,Yes,753658
+1129,10746,1980,1998,1,3.0,4865,2280,2063.0,2.0,0.0,2019,Modern,Modern,Fair,Fair,Built-in,Tile,Yes,Yes,639195
+1130,2222,1947,2007,4,1.0,5180,3104,1844.0,4.0,300.0,2021,Hill,Colonial,Good,Average,Attached,Asphalt,No,Yes,790777
+1131,34487,1901,1988,5,3.0,5425,4188,1319.0,2.0,300.0,2019,Valley,Victorian,Average,Average,Carport,Slate,Yes,Yes,798814
+1132,12089,1929,2010,3,1.5,2945,5388,867.0,2.0,0.0,2018,Hill,Colonial,Very Good,Good,Attached,Metal,No,Yes,530226
+1133,33484,1988,1958,4,2.0,5000,2224,2558.0,3.0,400.0,2019,Downtown,Victorian,Very Good,Very Good,Attached,Wood Shake,No,No,814973
+1134,2420,1971,1955,2,1.5,2449,3284,1811.0,1.0,0.0,2018,Green,Colonial,Good,Average,Detached,Tile,No,Yes,450199
+1135,45328,1890,1984,4,2.5,1267,4219,983.0,2.0,0.0,2019,Waterfront,Cape Cod,Average,Good,Detached,Wood Shake,Yes,Yes,491512
+1136,33454,1965,1988,3,3.0,5777,2177,1262.0,2.0,200.0,2018,Modern,Colonial,Poor,Average,Detached,Metal,Yes,No,839527
+1137,18634,1984,1971,3,2.0,5600,948,2628.0,1.0,0.0,2018,Downtown,Colonial,Good,Good,Detached,Slate,No,Yes,772169
+1138,3636,2017,1990,5,1.0,1581,5187,1324.0,2.0,,2019,Suburb,Contemporary,Good,Fair,Detached,Slate,Yes,No,422061
+1139,39441,1934,1954,5,2.0,5769,581,2053.0,2.0,0.0,2022,Suburb,Cape Cod,Average,Good,Detached,Metal,Yes,No,814311
+1140,3543,1987,1991,4,2.5,1339,1906,1018.0,2.0,0.0,2020,Hill,Bungalow,Excellent,Good,Attached,Wood Shake,No,No,484419
+1141,20329,1984,2016,3,2.0,4661,1980,1789.0,2.0,0.0,2022,Waterfront,Cape Cod,Good,Good,Attached,Tile,Yes,Yes,858690
+1142,33565,1918,1979,5,2.0,5120,1579,806.0,2.0,0.0,2018,Historic,Colonial,Very Good,Fair,Attached,Asphalt,Yes,Yes,938020
+1143,38680,1928,2006,2,1.5,5237,4098,1893.0,1.0,0.0,2019,Waterfront,Ranch,Average,Average,Attached,Slate,No,No,748357
+1144,48014,1989,2022,5,2.0,5599,5014,1409.0,2.0,300.0,2019,Waterfront,Ranch,Poor,Good,Attached,Metal,Yes,Yes,936549
+1145,45172,1916,1978,3,2.0,3035,4683,2666.0,2.0,0.0,2019,Waterfront,Ranch,Good,Very Good,Attached,Wood Shake,Yes,Yes,650895
+1146,47497,2016,1986,2,2.5,5021,4180,1318.0,3.0,300.0,2019,Hill,Contemporary,Good,Very Good,None,Tile,No,No,746007
+1147,25010,1875,1962,4,1.0,5883,3203,1141.0,1.0,0.0,2020,Downtown,Modern,Good,Very Good,Attached,Wood Shake,No,Yes,808595
+1148,30786,2019,1981,3,2.5,5762,4810,404.0,1.0,500.0,2021,Hill,Colonial,Very Good,Excellent,Attached,Tile,Yes,Yes,883310
+1149,7671,1918,1995,3,1.5,3685,4256,1786.0,2.0,,2018,Historic,Cape Cod,Good,Average,Built-in,Asphalt,No,No,629576
+1150,7659,2014,1972,3,2.0,1259,2258,593.0,3.0,0.0,2020,Downtown,Ranch,Average,Average,Attached,Asphalt,No,No,377870
+1151,41931,1918,1994,2,2.0,1413,3099,2613.0,,300.0,2022,Historic,Contemporary,Excellent,Poor,Attached,Metal,Yes,Yes,512277
+1152,37296,1949,1966,2,2.5,5293,3050,2799.0,,500.0,2021,Valley,Modern,Good,Average,Attached,Metal,Yes,Yes,813376
+1153,21403,1995,2015,1,3.5,4688,4353,11.0,4.0,200.0,2021,Valley,Ranch,Average,Good,Attached,Tile,Yes,Yes,691543
+1154,15682,1946,1955,3,3.0,956,3246,,4.0,0.0,2019,Green,Victorian,Fair,Very Good,Attached,Tile,No,Yes,305152
+1155,20055,1974,1967,2,2.5,1276,2792,2925.0,2.0,200.0,2020,Modern,Bungalow,Very Good,Average,Attached,Tile,No,Yes,418545
+1156,36959,2008,1971,4,2.0,737,2001,1317.0,2.0,0.0,2022,Modern,Colonial,Very Good,Good,Carport,Tile,Yes,Yes,433277
+1157,5056,1961,1982,3,3.0,2772,4904,1542.0,1.0,0.0,2019,Downtown,Bungalow,Fair,Good,Attached,Asphalt,No,Yes,523346
+1158,21909,2015,1979,5,2.5,5205,730,2125.0,3.0,400.0,2019,Hill,Bungalow,Average,Good,Attached,Metal,No,Yes,750630
+1159,49838,1940,1981,5,1.5,1160,4750,613.0,2.0,0.0,2018,Historic,Victorian,Very Good,Average,Detached,Metal,Yes,No,519199
+1160,17778,1932,1991,3,3.0,2140,1698,1986.0,4.0,0.0,2021,Historic,Victorian,Excellent,Good,Attached,Slate,No,Yes,710116
+1161,36742,2009,1959,4,2.0,5178,614,868.0,0.0,400.0,2022,Modern,Victorian,Good,Average,Attached,Metal,Yes,Yes,802596
+1162,40966,1921,1985,4,1.5,2532,1913,811.0,2.0,400.0,2021,Modern,Modern,Very Good,Very Good,Built-in,Metal,No,Yes,561580
+1163,11447,1874,1983,6,2.0,5364,4906,1822.0,2.0,0.0,2020,Suburb,Ranch,Good,Excellent,Carport,Wood Shake,Yes,No,879954
+1164,34861,1978,2022,4,1.5,5867,1492,766.0,2.0,,2018,Historic,Cape Cod,Average,Average,Built-in,Wood Shake,Yes,Yes,881301
+1165,36184,1984,1977,2,2.0,4099,2847,81.0,1.0,0.0,2019,Hill,Colonial,Poor,Average,Attached,Slate,No,Yes,492158
+1166,7079,1965,1960,4,1.5,1132,1541,1744.0,2.0,400.0,2018,Suburb,Victorian,Average,Good,None,Tile,Yes,Yes,319804
+1167,13598,1989,1988,4,1.5,4851,511,2256.0,2.0,0.0,2019,Hill,Contemporary,Good,Good,Attached,Slate,No,Yes,802652
+1168,15453,1952,1996,4,1.5,2451,4176,521.0,2.0,300.0,2018,Waterfront,Colonial,Excellent,Poor,Attached,Slate,Yes,No,709004
+1169,45179,1980,1968,3,2.5,2747,5325,1327.0,1.0,300.0,2019,Historic,Cape Cod,Average,Very Good,Attached,Asphalt,No,No,507977
+1170,12089,1922,1964,5,2.5,5697,3565,993.0,2.0,500.0,2021,Waterfront,Colonial,Good,Average,Built-in,Metal,Yes,Yes,1013773
+1171,45465,2018,1977,5,2.0,3540,2536,2512.0,2.0,0.0,2021,Valley,Colonial,Poor,Average,Attached,Asphalt,Yes,Yes,642345
+1172,14299,1906,1973,3,1.0,956,3546,1525.0,1.0,0.0,2021,Valley,Victorian,Very Good,Good,Detached,Metal,No,No,333610
+1173,2114,1917,2021,2,1.5,1371,2850,1469.0,2.0,0.0,2021,Downtown,Victorian,Excellent,Average,Carport,Slate,No,No,437453
+1174,11841,1940,1958,2,3.0,1189,1040,2675.0,3.0,0.0,2018,Historic,Ranch,Average,Average,Attached,Metal,No,Yes,357782
+1175,26238,1964,1996,4,2.0,4414,3360,1513.0,,300.0,2019,Modern,Cape Cod,Good,Good,Detached,Tile,No,Yes,692887
+1176,3743,1935,1982,4,2.0,2796,576,780.0,2.0,0.0,2021,Suburb,Victorian,Average,Average,Attached,Tile,Yes,Yes,499052
+1177,11757,1920,2011,4,1.0,2382,3567,1451.0,2.0,0.0,2018,Waterfront,Victorian,Good,Good,Attached,Slate,Yes,Yes,619575
+1178,11680,2020,1968,3,2.5,5111,523,558.0,2.0,0.0,2019,Hill,Colonial,Average,Excellent,Attached,Wood Shake,Yes,Yes,718037
+1179,9083,1945,2016,4,2.0,3160,1175,2138.0,1.0,400.0,2018,Historic,Ranch,Good,Very Good,Detached,Tile,Yes,No,646827
+1180,45541,1876,1989,3,1.5,5229,2894,2037.0,4.0,500.0,2021,Downtown,Bungalow,Very Good,Poor,Attached,Slate,No,No,839979
+1181,18668,1971,1996,3,1.0,5821,4767,1753.0,3.0,0.0,2020,Hill,Victorian,Good,Fair,Built-in,Asphalt,No,No,878429
+1182,16628,1941,2014,4,2.0,4612,3898,859.0,2.0,0.0,2018,Waterfront,Contemporary,Average,Good,None,Wood Shake,Yes,Yes,757680
+1183,27515,1961,1978,6,3.0,2675,3259,1612.0,,500.0,2021,Historic,Victorian,Average,Good,Carport,Tile,No,Yes,633548
+1184,34895,1875,1999,5,3.0,3916,988,,2.0,200.0,2022,Modern,Bungalow,Good,Very Good,Attached,Slate,No,Yes,635861
+1185,28606,1997,1962,5,2.5,2089,1985,,2.0,500.0,2019,Waterfront,Colonial,Good,Good,Attached,Slate,No,Yes,612514
+1186,21215,1910,1950,3,2.5,5215,4159,2049.0,2.0,,2021,Historic,Cape Cod,Average,Average,Attached,Asphalt,Yes,No,784296
+1187,41215,2000,1983,3,1.0,4556,3735,1380.0,1.0,0.0,2022,Historic,Ranch,Very Good,Good,Built-in,Asphalt,Yes,Yes,850530
+1188,38519,1895,1997,4,2.5,2284,2919,824.0,2.0,0.0,2018,Waterfront,Colonial,Good,Very Good,None,Wood Shake,No,No,541612
+1189,16643,1928,1997,5,2.5,5639,3995,1592.0,3.0,400.0,2018,Waterfront,Cape Cod,Average,Very Good,Built-in,Tile,No,Yes,876800
+1190,47703,1971,1998,2,1.5,3663,1256,,1.0,0.0,2022,Hill,Modern,Average,Average,Detached,Slate,Yes,Yes,568528
+1191,40027,1941,2013,3,3.0,5229,3024,1081.0,1.0,0.0,2022,Downtown,Victorian,Excellent,Good,Attached,Wood Shake,No,Yes,844506
+1192,1426,1912,2010,2,1.5,5759,4750,1203.0,,400.0,2019,Waterfront,Cape Cod,Average,Average,Built-in,Wood Shake,Yes,Yes,838822
+1193,28932,1931,1978,4,2.0,1676,756,492.0,3.0,0.0,2018,Valley,Contemporary,Very Good,Good,Attached,Asphalt,Yes,Yes,509051
+1194,42863,1979,1988,3,2.5,4064,2279,668.0,2.0,400.0,2022,Green,Cape Cod,Good,Fair,Attached,Slate,No,Yes,633180
+1195,45709,1928,1975,3,2.5,745,5269,74.0,2.0,0.0,2020,Downtown,Modern,Good,Very Good,Carport,Metal,Yes,Yes,305912
+1196,21830,1902,1966,2,2.5,1893,2615,2991.0,2.0,500.0,2020,Valley,Victorian,Good,Good,Detached,Asphalt,Yes,No,438157
+1197,41264,1955,2020,3,1.0,4042,3848,370.0,2.0,500.0,2022,Hill,Modern,Poor,Very Good,Attached,Slate,Yes,No,595162
+1198,45627,1907,1962,5,3.0,5212,5268,,0.0,500.0,2019,Waterfront,Bungalow,Average,Excellent,Attached,Wood Shake,Yes,No,847779
+1199,4668,1979,2018,3,2.0,5643,1972,328.0,0.0,0.0,2018,Downtown,Victorian,Average,Average,Attached,Wood Shake,Yes,No,731396
+1200,5097,1977,1975,4,2.0,946,758,589.0,2.0,0.0,2020,Modern,Contemporary,Very Good,Good,Detached,Tile,Yes,No,423898
+1201,49182,1957,1998,4,4.0,3919,4575,1790.0,2.0,,2022,Waterfront,Victorian,Good,Very Good,Attached,Metal,No,Yes,804165
+1202,15018,2006,2016,5,2.5,5025,806,776.0,4.0,200.0,2022,Historic,Modern,Good,Good,Carport,Asphalt,No,Yes,950034
+1203,35860,1885,1956,2,1.0,1491,1618,2022.0,2.0,500.0,2021,Waterfront,Ranch,Average,Good,Attached,Tile,Yes,Yes,390124
+1204,12353,1991,2007,6,2.5,1336,3517,2351.0,0.0,0.0,2022,Modern,Modern,Good,Average,Attached,Tile,Yes,No,455489
+1205,23416,2009,1998,4,1.0,4475,4841,578.0,2.0,200.0,2019,Downtown,Victorian,Average,Good,Attached,Metal,No,Yes,670345
+1206,37544,1951,2002,6,1.0,3121,3280,220.0,2.0,,2020,Waterfront,Victorian,Average,Average,Attached,Asphalt,No,Yes,673773
+1207,37485,2015,2014,5,2.0,5533,2158,1187.0,1.0,0.0,2021,Waterfront,Cape Cod,Average,Good,Detached,Asphalt,Yes,No,937191
+1208,2945,1977,2011,3,4.0,1788,686,1503.0,3.0,400.0,2020,Suburb,Ranch,Good,Fair,Built-in,Wood Shake,Yes,Yes,485422
+1209,48823,1941,1966,2,1.5,4883,2297,2422.0,3.0,0.0,2020,Suburb,Colonial,Good,Poor,Attached,Asphalt,Yes,No,685923
+1210,20556,1915,1992,3,2.5,3859,1424,1707.0,1.0,300.0,2019,Downtown,Ranch,Good,Fair,Detached,Tile,Yes,Yes,615711
+1211,37140,1944,1974,3,1.5,1412,1284,1745.0,2.0,0.0,2022,Downtown,Colonial,Good,Average,Built-in,Wood Shake,Yes,Yes,398624
+1212,35922,1916,1952,2,2.5,5396,3944,187.0,0.0,500.0,2019,Historic,Contemporary,Excellent,Good,Attached,Asphalt,No,Yes,905206
+1213,38730,1978,1978,2,2.0,4344,3696,1214.0,2.0,500.0,2022,Historic,Victorian,Very Good,Poor,Attached,Metal,No,No,838253
+1214,40582,1955,1981,3,2.5,4590,1860,1109.0,2.0,0.0,2021,Green,Cape Cod,Good,Average,Attached,Tile,No,Yes,704777
+1215,4008,1953,1975,1,1.5,3286,840,2521.0,,400.0,2019,Waterfront,Bungalow,Very Good,Good,Detached,Slate,Yes,No,630151
+1216,12994,1978,1965,2,2.5,5009,1062,843.0,4.0,200.0,2019,Valley,Bungalow,Excellent,Good,Attached,Metal,No,No,849681
+1217,10824,1892,1974,3,4.0,2808,5246,530.0,0.0,0.0,2018,Downtown,Modern,Good,Good,Attached,Metal,Yes,Yes,580764
+1218,33180,1878,2003,2,2.5,5493,3499,1070.0,2.0,300.0,2019,Modern,Ranch,Good,Very Good,Detached,Asphalt,Yes,Yes,744977
+1219,40524,1941,1977,3,2.0,4314,1693,962.0,3.0,,2018,Waterfront,Ranch,Fair,Fair,None,Wood Shake,No,Yes,700661
+1220,38280,1998,2022,3,3.5,1942,3610,2522.0,2.0,0.0,2022,Valley,Bungalow,Very Good,Average,Attached,Wood Shake,Yes,Yes,527595
+1221,33709,2014,2005,3,0.5,2759,568,1169.0,0.0,400.0,2022,Suburb,Colonial,Average,Average,Attached,Tile,Yes,Yes,414922
+1222,14524,2019,2014,5,2.5,4186,2928,2993.0,1.0,500.0,2022,Historic,Ranch,Fair,Very Good,Detached,Asphalt,Yes,Yes,719543
+1223,42038,2014,1990,3,3.0,5979,4098,1405.0,2.0,0.0,2018,Modern,Colonial,Good,Good,Attached,Wood Shake,No,Yes,818875
+1224,26450,2020,2000,3,1.0,5796,2872,516.0,4.0,0.0,2022,Downtown,Colonial,Very Good,Average,Attached,Slate,Yes,No,893972
+1225,35693,1991,2020,3,2.0,5032,5056,1888.0,3.0,0.0,2020,Waterfront,Colonial,Good,Fair,Detached,Asphalt,No,Yes,879251
+1226,44382,1999,1978,4,1.5,4510,1343,2473.0,3.0,300.0,2019,Suburb,Colonial,Very Good,Good,Carport,Asphalt,No,Yes,751315
+1227,9273,2013,1968,5,2.0,4600,1073,1491.0,3.0,0.0,2018,Green,Cape Cod,Very Good,Average,Built-in,Wood Shake,No,Yes,816884
+1228,9877,1928,2015,5,2.5,3305,4714,1117.0,2.0,0.0,2022,Hill,Modern,Good,Good,Attached,Metal,Yes,No,631048
+1229,9370,1929,1990,4,2.0,5899,3096,132.0,3.0,200.0,2020,Suburb,Modern,Good,Very Good,Built-in,Asphalt,Yes,Yes,839042
+1230,9966,1892,1994,2,2.0,5442,5241,,4.0,200.0,2019,Waterfront,Cape Cod,Good,Good,Attached,Metal,Yes,Yes,906865
+1231,37668,1953,1964,3,2.0,3734,1978,590.0,2.0,0.0,2019,Green,Bungalow,Excellent,Very Good,Attached,Tile,Yes,No,719757
+1232,8083,1940,1952,1,2.0,5268,2573,1543.0,2.0,300.0,2022,Historic,Modern,Very Good,Average,Carport,Tile,No,Yes,855084
+1233,47294,2002,1960,5,1.5,4907,2013,2206.0,2.0,300.0,2020,Valley,Contemporary,Excellent,Good,Carport,Wood Shake,Yes,Yes,911049
+1234,43214,1958,2002,4,3.0,4751,1468,2708.0,1.0,,2018,Modern,Cape Cod,Average,Very Good,Attached,Tile,No,Yes,767122
+1235,6271,1920,1995,4,0.5,4063,2696,1885.0,0.0,0.0,2022,Modern,Ranch,Average,Good,Attached,Wood Shake,Yes,No,529962
+1236,14790,2018,1979,3,3.0,4721,2011,1626.0,3.0,0.0,2019,Hill,Contemporary,Fair,Good,Attached,Wood Shake,No,Yes,675316
+1237,47019,1986,2006,4,2.5,2545,1154,747.0,3.0,0.0,2019,Modern,Cape Cod,Good,Good,Detached,Metal,Yes,Yes,608587
+1238,46380,1960,1967,3,2.0,1082,3492,1497.0,1.0,300.0,2019,Hill,Modern,Very Good,Very Good,Carport,Metal,Yes,Yes,417316
+1239,3290,1956,2000,1,2.5,4812,5150,800.0,2.0,0.0,2022,Green,Ranch,Average,Fair,Attached,Tile,No,No,618870
+1240,6599,1999,1997,3,2.0,5288,5020,2457.0,3.0,,2021,Historic,Ranch,Average,Average,Attached,Metal,Yes,Yes,815657
+1241,47065,2011,2015,4,2.0,4510,792,,2.0,0.0,2021,Hill,Colonial,Fair,Average,Attached,Asphalt,Yes,Yes,680643
+1242,21256,1988,1957,3,1.0,2596,3101,1379.0,2.0,0.0,2021,Downtown,Bungalow,Good,Very Good,Attached,Slate,Yes,Yes,490225
+1243,23659,1998,1971,5,2.0,2209,5026,679.0,2.0,0.0,2020,Waterfront,Colonial,Average,Excellent,Built-in,Asphalt,Yes,Yes,535050
+1244,47540,1942,1955,2,1.5,4912,4912,2161.0,3.0,0.0,2022,Green,Cape Cod,Average,Fair,Built-in,Asphalt,No,Yes,680195
+1245,38448,1957,2006,4,0.5,2278,4993,896.0,3.0,0.0,2019,Modern,Colonial,Very Good,Fair,Attached,Wood Shake,No,Yes,460280
+1246,30034,1904,1985,3,2.0,1579,2088,1546.0,,400.0,2020,Hill,Contemporary,Good,Very Good,Attached,Slate,Yes,No,362828
+1247,6057,1952,2006,3,1.0,2862,1095,1793.0,1.0,200.0,2021,Suburb,Modern,Good,Average,Attached,Wood Shake,Yes,No,481146
+1248,20397,1932,1998,4,1.5,2272,3093,2112.0,3.0,200.0,2018,Valley,Contemporary,Good,Average,Attached,Metal,No,No,539404
+1249,11695,1932,1994,4,1.0,2348,2623,,0.0,500.0,2020,Waterfront,Modern,Very Good,Poor,Attached,Metal,No,Yes,593826
+1250,17541,1969,2015,4,1.0,5439,2443,1295.0,2.0,0.0,2020,Historic,Contemporary,Average,Average,Detached,Slate,No,No,816593
+1251,39656,1899,1994,5,1.5,2059,1415,1685.0,1.0,0.0,2022,Modern,Ranch,Excellent,Good,Attached,Tile,No,Yes,531775
+1252,28996,1914,1969,4,4.0,5131,4369,1385.0,2.0,200.0,2020,Suburb,Modern,Good,Average,Attached,Metal,Yes,Yes,846461
+1253,6244,1957,2013,3,0.5,3669,3294,2193.0,2.0,400.0,2022,Downtown,Modern,Average,Good,Built-in,Asphalt,Yes,Yes,626456
+1254,47463,1888,2016,4,2.5,4660,3578,942.0,1.0,0.0,2018,Hill,Contemporary,Average,Very Good,Attached,Slate,Yes,No,680745
+1255,21116,1969,1952,3,1.5,4511,1475,1309.0,3.0,,2019,Suburb,Victorian,Average,Fair,Built-in,Slate,Yes,Yes,646384
+1256,38311,1969,2003,3,3.5,4942,1575,1033.0,0.0,400.0,2019,Waterfront,Ranch,Very Good,Fair,Detached,Metal,No,No,817647
+1257,26217,1936,2013,2,1.0,4917,3489,2786.0,3.0,500.0,2021,Modern,Cape Cod,Good,Very Good,Built-in,Metal,Yes,No,716360
+1258,32495,1945,1989,4,3.5,780,3967,2233.0,3.0,400.0,2021,Suburb,Ranch,Good,Good,Attached,Wood Shake,No,Yes,349021
+1259,22866,1956,2008,4,2.5,3432,1951,1620.0,2.0,300.0,2018,Downtown,Cape Cod,Average,Average,Built-in,Wood Shake,Yes,No,546276
+1260,11216,1876,2004,3,0.5,3409,4323,2882.0,2.0,0.0,2019,Valley,Victorian,Very Good,Average,Attached,Asphalt,No,Yes,608451
+1261,22106,1873,2011,4,3.0,3122,4432,808.0,2.0,0.0,2021,Green,Contemporary,Very Good,Average,None,Slate,Yes,Yes,626991
+1262,11284,1893,1953,5,2.0,4341,2528,,2.0,0.0,2020,Hill,Contemporary,Good,Good,Built-in,Tile,Yes,No,709275
+1263,3059,1983,2009,2,1.5,5299,862,2260.0,,0.0,2022,Waterfront,Ranch,Good,Fair,Attached,Tile,Yes,Yes,873393
+1264,43249,1928,1979,3,2.5,1367,2929,1553.0,2.0,0.0,2021,Modern,Contemporary,Very Good,Good,Attached,Slate,No,Yes,405518
+1265,28138,1937,1951,4,3.5,3196,4132,1595.0,,200.0,2018,Green,Bungalow,Very Good,Fair,Carport,Asphalt,Yes,Yes,632831
+1266,3782,1945,2011,3,2.0,4199,2818,1623.0,,300.0,2019,Hill,Bungalow,Good,Very Good,Carport,Wood Shake,No,Yes,667379
+1267,25742,1969,1998,4,2.0,4198,3585,26.0,3.0,0.0,2018,Hill,Cape Cod,Fair,Average,Carport,Wood Shake,Yes,Yes,682630
+1268,35019,2015,1958,2,3.0,2144,2845,1013.0,1.0,200.0,2022,Historic,Victorian,Very Good,Good,Built-in,Wood Shake,Yes,Yes,572573
+1269,29265,1983,1980,3,2.5,2045,4098,1091.0,2.0,500.0,2022,Hill,Modern,Average,Poor,Built-in,Tile,No,Yes,386936
+1270,3379,1996,2010,4,3.0,1889,4829,2837.0,2.0,200.0,2018,Suburb,Bungalow,Poor,Fair,Detached,Tile,Yes,Yes,409597
+1271,4017,1957,1997,4,2.5,1158,2231,,3.0,0.0,2021,Suburb,Cape Cod,Very Good,Good,Attached,Asphalt,Yes,Yes,485004
+1272,29252,1947,1974,4,1.5,1912,526,1132.0,0.0,0.0,2021,Green,Contemporary,Good,Good,Attached,Tile,Yes,Yes,488566
+1273,22208,1959,1985,5,3.5,5259,592,73.0,2.0,0.0,2019,Valley,Victorian,Very Good,Good,Detached,Metal,No,Yes,920046
+1274,43760,1909,1957,4,1.0,1611,3164,2625.0,1.0,0.0,2019,Downtown,Cape Cod,Good,Good,Attached,Tile,Yes,Yes,392564
+1275,26161,1930,2022,4,1.5,1725,808,679.0,2.0,400.0,2020,Modern,Cape Cod,Excellent,Fair,Detached,Wood Shake,Yes,No,544593
+1276,8611,2009,2007,1,2.0,3111,551,1391.0,3.0,0.0,2020,Green,Bungalow,Average,Good,Attached,Asphalt,Yes,Yes,459345
+1277,29371,1970,1994,3,2.0,771,818,2833.0,2.0,0.0,2019,Modern,Colonial,Very Good,Average,Detached,Slate,Yes,No,381552
+1278,24870,1934,2011,1,0.5,3385,2492,848.0,2.0,0.0,2020,Green,Victorian,Average,Fair,Attached,Slate,Yes,No,412141
+1279,19749,1920,1988,4,3.0,1893,4776,869.0,2.0,0.0,2018,Waterfront,Ranch,Poor,Good,Attached,Asphalt,No,Yes,509034
+1280,34836,1903,2007,3,2.0,2548,4391,236.0,3.0,400.0,2021,Suburb,Cape Cod,Good,Very Good,Attached,Metal,No,Yes,524270
+1281,39558,2006,2013,4,2.0,3084,5242,2774.0,2.0,0.0,2020,Hill,Bungalow,Very Good,Good,Attached,Slate,Yes,Yes,668361
+1282,49602,1892,1993,3,3.0,2722,4456,2425.0,3.0,400.0,2020,Downtown,Ranch,Average,Very Good,Carport,Wood Shake,No,Yes,494254
+1283,30165,1891,1978,4,2.0,4441,3192,2708.0,2.0,200.0,2018,Green,Victorian,Good,Excellent,Detached,Slate,No,Yes,704288
+1284,7945,1998,2008,5,1.0,5807,3518,2877.0,2.0,0.0,2022,Waterfront,Bungalow,Average,Fair,Carport,Slate,No,Yes,882616
+1285,39300,1939,2020,3,1.5,5448,2524,905.0,1.0,0.0,2019,Modern,Ranch,Fair,Excellent,Attached,Wood Shake,Yes,Yes,724274
+1286,28037,1981,1958,5,3.5,1998,4931,2423.0,2.0,,2018,Waterfront,Modern,Good,Good,Attached,Tile,Yes,Yes,659148
+1287,12785,1987,1955,3,1.0,4802,2025,618.0,1.0,0.0,2022,Waterfront,Cape Cod,Excellent,Very Good,Attached,Metal,No,No,872705
+1288,39865,2014,1978,3,2.0,1604,1778,2700.0,3.0,0.0,2018,Modern,Modern,Average,Good,Attached,Wood Shake,Yes,Yes,378462
+1289,26822,1991,2007,5,2.0,3726,1013,,2.0,0.0,2021,Waterfront,Colonial,Good,Good,Attached,Wood Shake,Yes,No,756093
+1290,13642,1950,1966,3,2.0,2728,4837,2243.0,4.0,400.0,2018,Valley,Contemporary,Excellent,Good,Attached,Asphalt,No,Yes,622851
+1291,42106,1987,1965,5,0.5,5411,2233,2854.0,0.0,200.0,2018,Waterfront,Victorian,Good,Average,Carport,Metal,Yes,Yes,870800
+1292,14387,1963,1952,2,2.0,3320,3870,2940.0,1.0,300.0,2021,Downtown,Contemporary,Good,Very Good,Carport,Tile,Yes,Yes,547872
+1293,38941,1885,1970,1,2.0,3346,4421,,3.0,200.0,2019,Green,Contemporary,Average,Fair,Carport,Wood Shake,Yes,No,463491
+1294,35549,1996,2013,5,4.0,5565,3000,2984.0,,0.0,2022,Suburb,Ranch,Good,Average,None,Tile,No,Yes,845872
+1295,11393,1929,1985,2,1.5,2989,3964,846.0,2.0,0.0,2020,Downtown,Colonial,Good,Poor,Attached,Wood Shake,Yes,Yes,587128
+1296,48490,1899,2011,6,2.0,4572,2759,2865.0,3.0,0.0,2019,Hill,Victorian,Good,Average,Detached,Wood Shake,No,No,727277
+1297,17738,1897,1991,5,2.0,2185,5263,1923.0,2.0,300.0,2018,Historic,Modern,Very Good,Average,Attached,Asphalt,Yes,Yes,633409
+1298,41711,1984,1991,2,2.0,3851,5189,2611.0,1.0,0.0,2020,Valley,Contemporary,Good,Poor,Attached,Slate,Yes,Yes,606135
+1299,27699,1937,2010,3,2.5,2140,3159,633.0,3.0,300.0,2021,Valley,Ranch,Fair,Good,Built-in,Metal,Yes,No,406903
+1300,21146,2002,1962,2,1.5,1465,755,2726.0,0.0,0.0,2019,Hill,Contemporary,Very Good,Good,Carport,Asphalt,Yes,No,384608
+1301,17008,1915,1960,3,1.5,5179,2002,1017.0,3.0,500.0,2022,Modern,Bungalow,Good,Fair,Built-in,Tile,Yes,Yes,737993
+1302,45339,1968,2003,2,2.5,3138,5156,7.0,0.0,400.0,2019,Downtown,Modern,Excellent,Average,Built-in,Wood Shake,Yes,Yes,649815
+1303,46668,1913,1965,3,2.0,4792,2610,1392.0,2.0,0.0,2019,Downtown,Contemporary,Good,Excellent,Attached,Wood Shake,No,No,695532
+1304,12298,1877,1957,3,2.0,5483,906,1068.0,0.0,0.0,2020,Hill,Bungalow,Fair,Fair,Attached,Metal,Yes,No,720651
+1305,48363,1894,2008,3,1.5,1849,3349,2391.0,2.0,200.0,2021,Modern,Bungalow,Good,Average,Attached,Asphalt,Yes,Yes,457296
+1306,31978,1960,2006,6,1.5,4265,3676,1780.0,0.0,,2021,Historic,Ranch,Good,Poor,None,Asphalt,Yes,No,780663
+1307,11982,1994,1989,4,0.5,4842,2360,2843.0,3.0,300.0,2019,Waterfront,Ranch,Average,Fair,Carport,Tile,No,Yes,807753
+1308,9819,2018,2008,4,1.0,2672,4854,1642.0,2.0,400.0,2021,Modern,Bungalow,Good,Good,Detached,Asphalt,Yes,Yes,581490
+1309,32780,1922,1951,3,2.0,3366,1222,1216.0,0.0,0.0,2020,Green,Colonial,Good,Average,Attached,Asphalt,Yes,Yes,552695
+1310,20994,1882,1959,4,3.0,1163,1782,848.0,2.0,0.0,2020,Waterfront,Contemporary,Good,Good,Attached,Slate,No,Yes,502832
+1311,4600,1883,1993,3,2.0,4918,1113,1380.0,2.0,300.0,2022,Green,Bungalow,Average,Average,Attached,Metal,Yes,Yes,663991
+1312,8022,1945,1960,4,2.0,2881,3831,61.0,1.0,0.0,2021,Suburb,Bungalow,Good,Good,Carport,Asphalt,Yes,Yes,585416
+1313,41286,1879,1951,6,1.0,2342,3616,1085.0,0.0,0.0,2022,Downtown,Ranch,Average,Good,Attached,Tile,Yes,Yes,435406
+1314,25460,1912,1999,3,2.0,4588,2478,2469.0,2.0,300.0,2018,Downtown,Contemporary,Good,Average,Attached,Wood Shake,No,Yes,706841
+1315,21359,1956,1961,4,1.0,1540,1312,1817.0,0.0,0.0,2020,Hill,Victorian,Average,Poor,Attached,Asphalt,Yes,Yes,365453
+1316,37122,1943,1972,4,3.0,3354,2286,632.0,0.0,0.0,2019,Hill,Modern,Fair,Fair,Carport,Asphalt,Yes,No,509030
+1317,14875,1926,1967,5,2.5,4818,830,791.0,2.0,0.0,2020,Waterfront,Ranch,Average,Good,Detached,Wood Shake,No,No,791398
+1318,9270,2008,2011,4,4.0,1265,2712,2598.0,2.0,200.0,2018,Modern,Contemporary,Average,Fair,Detached,Slate,Yes,Yes,381384
+1319,36211,1918,2011,3,3.0,1664,1716,1300.0,2.0,0.0,2019,Downtown,Contemporary,Good,Good,Attached,Metal,No,No,436797
+1320,22891,2014,1987,3,2.0,2982,4982,2653.0,0.0,300.0,2021,Downtown,Cape Cod,Excellent,Average,Attached,Slate,Yes,Yes,601289
+1321,33121,1975,2016,1,2.0,1695,3837,1454.0,4.0,0.0,2021,Valley,Colonial,Good,Average,Attached,Tile,Yes,Yes,407670
+1322,10803,1913,1987,4,1.5,1887,2875,1138.0,3.0,0.0,2020,Green,Modern,Good,Poor,Built-in,Asphalt,Yes,No,469494
+1323,49217,1931,2016,1,2.0,5621,1740,1711.0,2.0,400.0,2019,Suburb,Ranch,Excellent,Average,Carport,Slate,Yes,Yes,862981
+1324,20222,1883,2010,5,3.0,5011,819,524.0,1.0,300.0,2019,Suburb,Ranch,Excellent,Fair,Attached,Metal,No,Yes,918491
+1325,13475,2001,1950,2,1.0,3954,4994,2020.0,3.0,0.0,2022,Green,Victorian,Very Good,Average,Attached,Tile,Yes,Yes,614262
+1326,42424,1878,1994,2,3.0,1356,2414,898.0,2.0,300.0,2018,Waterfront,Cape Cod,Fair,Good,Built-in,Slate,Yes,Yes,433987
+1327,22689,1951,1977,3,2.0,3682,4700,2210.0,2.0,0.0,2021,Historic,Cape Cod,Good,Average,Detached,Asphalt,No,Yes,677347
+1328,49138,2002,1970,4,3.0,1813,5291,786.0,,500.0,2020,Modern,Colonial,Very Good,Good,Attached,Metal,Yes,No,481196
+1329,2122,1980,1962,2,3.5,5106,829,2957.0,,400.0,2019,Downtown,Cape Cod,Very Good,Good,Attached,Asphalt,No,Yes,773767
+1330,18627,1874,1976,3,2.5,1256,1159,1360.0,1.0,0.0,2021,Valley,Colonial,Good,Good,Detached,Asphalt,No,No,379753
+1331,48357,1898,1956,3,2.5,3719,4188,2426.0,2.0,300.0,2020,Modern,Contemporary,Poor,Very Good,Detached,Tile,No,No,565016
+1332,7450,1985,1971,3,2.0,3004,3618,172.0,2.0,0.0,2021,Downtown,Contemporary,Excellent,Average,None,Metal,No,Yes,665857
+1333,5725,1978,2002,2,3.0,3280,5416,999.0,2.0,0.0,2020,Hill,Ranch,Good,Average,Carport,Wood Shake,Yes,Yes,606768
+1334,17332,1911,1953,4,3.5,751,2472,1810.0,3.0,0.0,2021,Modern,Victorian,Good,Good,Attached,Asphalt,No,Yes,327995
+1335,3498,2000,1972,3,3.0,2061,2293,63.0,1.0,,2022,Waterfront,Ranch,Good,Good,Built-in,Metal,No,Yes,565871
+1336,21379,1879,2019,1,2.5,1894,3718,1345.0,2.0,400.0,2018,Modern,Cape Cod,Good,Good,Attached,Asphalt,No,Yes,402752
+1337,37520,1972,1982,4,2.5,4719,5057,974.0,2.0,,2021,Historic,Bungalow,Average,Poor,Detached,Slate,Yes,No,768621
+1338,43174,1995,1977,6,3.0,3838,3033,65.0,2.0,0.0,2018,Modern,Contemporary,Average,Good,Detached,Slate,No,No,703073
+1339,15159,1978,1957,4,2.0,2348,2957,1866.0,2.0,500.0,2021,Modern,Bungalow,Excellent,Very Good,Detached,Metal,No,Yes,581671
+1340,32719,1972,1950,3,3.0,1371,3600,1622.0,2.0,500.0,2019,Modern,Cape Cod,Good,Average,Carport,Tile,No,Yes,399892
+1341,10005,1875,1986,5,2.0,1477,4866,457.0,1.0,0.0,2022,Suburb,Victorian,Good,Excellent,Built-in,Wood Shake,Yes,Yes,432026
+1342,44180,1981,2012,5,1.0,5627,3233,1602.0,2.0,300.0,2022,Downtown,Ranch,Very Good,Average,Carport,Slate,Yes,Yes,921087
+1343,24536,1890,1971,4,2.0,2979,4980,2500.0,2.0,0.0,2018,Historic,Contemporary,Good,Fair,Attached,Tile,No,No,606667
+1344,23719,1903,2019,3,2.0,3722,4655,1957.0,2.0,0.0,2019,Green,Victorian,Average,Average,Attached,Wood Shake,Yes,No,582563
+1345,21278,2008,1970,4,1.5,2560,719,1740.0,0.0,200.0,2020,Waterfront,Ranch,Good,Good,Detached,Slate,Yes,Yes,620940
+1346,38909,1883,1984,4,1.0,3839,3318,,2.0,500.0,2022,Green,Ranch,Average,Good,None,Wood Shake,No,Yes,510986
+1347,16658,2010,1954,2,2.0,1774,2406,1959.0,1.0,0.0,2019,Suburb,Bungalow,Average,Good,Attached,Asphalt,Yes,Yes,406897
+1348,35477,1917,2009,3,1.0,2416,3111,,0.0,300.0,2019,Downtown,Modern,Good,Good,Attached,Metal,Yes,Yes,411814
+1349,30678,1990,1995,4,2.0,1983,3093,1954.0,2.0,0.0,2018,Valley,Cape Cod,Excellent,Poor,Attached,Slate,Yes,Yes,638270
+1350,38634,1887,1999,4,2.5,5386,595,279.0,1.0,0.0,2019,Waterfront,Colonial,Very Good,Average,Detached,Slate,Yes,Yes,943669
+1351,12682,2000,1997,3,3.5,2686,1488,2391.0,2.0,0.0,2019,Downtown,Contemporary,Fair,Average,Built-in,Asphalt,Yes,Yes,497682
+1352,15896,1934,1955,4,2.5,3333,1612,1040.0,2.0,200.0,2020,Suburb,Colonial,Good,Excellent,Built-in,Slate,Yes,Yes,626577
+1353,34872,1980,2005,2,4.0,1701,2778,2343.0,4.0,500.0,2018,Suburb,Victorian,Poor,Average,None,Slate,Yes,Yes,393791
+1354,14521,1990,2008,3,2.5,1746,745,2249.0,4.0,400.0,2018,Valley,Colonial,Good,Very Good,Built-in,Slate,Yes,Yes,409622
+1355,2579,1892,1978,4,2.0,2876,2658,961.0,2.0,500.0,2019,Waterfront,Bungalow,Average,Average,Attached,Slate,No,Yes,582370
+1356,47260,1884,2020,3,2.5,3038,4829,2731.0,,0.0,2020,Waterfront,Modern,Very Good,Fair,Detached,Slate,Yes,Yes,711251
+1357,8383,1875,1967,2,2.5,2555,3849,1942.0,0.0,0.0,2021,Historic,Contemporary,Fair,Average,Detached,Tile,Yes,Yes,527033
+1358,45161,1973,1951,5,2.0,1200,3225,1217.0,2.0,500.0,2022,Downtown,Cape Cod,Poor,Average,None,Slate,Yes,Yes,338509
+1359,19071,1930,1957,3,0.5,2933,4577,374.0,2.0,400.0,2018,Historic,Ranch,Good,Excellent,Attached,Asphalt,No,No,581306
+1360,31275,1999,2003,3,2.5,5274,5398,1911.0,1.0,0.0,2020,Suburb,Ranch,Average,Good,Attached,Slate,No,Yes,716482
+1361,46948,1898,1987,5,1.0,3239,3166,34.0,0.0,400.0,2020,Green,Cape Cod,Very Good,Very Good,Attached,Wood Shake,Yes,Yes,620091
+1362,49585,1940,1997,4,2.5,5308,3699,1392.0,1.0,,2019,Suburb,Bungalow,Excellent,Very Good,Detached,Wood Shake,Yes,No,920361
+1363,20363,1896,1976,4,1.5,4414,3254,2076.0,2.0,500.0,2022,Modern,Contemporary,Fair,Good,Attached,Asphalt,Yes,Yes,629907
+1364,3406,2002,1969,5,2.0,3032,1917,774.0,2.0,500.0,2018,Valley,Colonial,Good,Good,Detached,Tile,No,Yes,603275
+1365,25857,1968,1961,2,2.0,1300,1154,220.0,2.0,400.0,2021,Valley,Cape Cod,Excellent,Good,Built-in,Asphalt,Yes,Yes,490898
+1366,21907,1896,1992,4,0.5,5919,2942,,2.0,0.0,2019,Green,Ranch,Very Good,Good,Attached,Tile,Yes,Yes,906388
+1367,38899,2019,2010,3,2.0,4984,610,2838.0,2.0,0.0,2018,Green,Colonial,Excellent,Average,Detached,Metal,No,Yes,809991
+1368,29829,1997,1980,4,2.5,1688,589,,2.0,0.0,2018,Waterfront,Bungalow,Average,Average,Carport,Wood Shake,No,Yes,479211
+1369,37254,2004,2010,3,3.0,2581,1262,493.0,1.0,0.0,2020,Green,Ranch,Average,Good,Detached,Wood Shake,Yes,Yes,471988
+1370,29156,1880,2016,4,3.0,5183,3672,1711.0,2.0,0.0,2022,Historic,Victorian,Average,Poor,Attached,Wood Shake,No,Yes,838118
+1371,3873,1987,1984,3,2.0,2454,2679,2164.0,2.0,0.0,2021,Suburb,Modern,Average,Good,Attached,Tile,Yes,No,434663
+1372,14108,2005,1964,3,2.5,3164,3004,279.0,2.0,500.0,2022,Modern,Colonial,Very Good,Very Good,Detached,Asphalt,No,Yes,624532
+1373,36667,1931,1965,4,2.0,2923,1964,745.0,2.0,0.0,2020,Downtown,Cape Cod,Average,Good,Attached,Tile,Yes,Yes,550409
+1374,38101,1992,1962,4,2.0,5182,597,2996.0,2.0,0.0,2021,Modern,Contemporary,Good,Good,Detached,Wood Shake,Yes,Yes,790840
+1375,42496,2010,1984,4,1.5,2194,792,2811.0,1.0,200.0,2021,Hill,Colonial,Average,Average,None,Wood Shake,No,No,453094
+1376,35372,1979,2008,3,2.0,1552,2339,2342.0,2.0,0.0,2019,Downtown,Colonial,Very Good,Good,Detached,Wood Shake,Yes,No,402236
+1377,25052,1979,1970,3,2.0,1151,2234,1474.0,4.0,0.0,2021,Valley,Colonial,Poor,Average,Attached,Wood Shake,Yes,No,322517
+1378,18985,2002,2003,4,1.0,3024,3119,1857.0,2.0,300.0,2018,Downtown,Cape Cod,Average,Excellent,Attached,Metal,Yes,Yes,476395
+1379,42701,1947,1979,4,2.5,2458,5247,1541.0,0.0,0.0,2022,Green,Bungalow,Good,Excellent,Carport,Wood Shake,Yes,Yes,509100
+1380,12672,1901,1997,4,2.5,5008,2696,1096.0,0.0,500.0,2022,Suburb,Bungalow,Fair,Very Good,Carport,Tile,Yes,Yes,724179
+1381,10296,1892,1984,5,2.0,4053,3966,2889.0,4.0,200.0,2019,Historic,Contemporary,Good,Fair,Attached,Wood Shake,No,Yes,777363
+1382,17758,1905,1987,4,1.0,4836,2406,1059.0,0.0,0.0,2021,Green,Bungalow,Good,Average,Attached,Slate,Yes,Yes,690767
+1383,33189,1912,1980,4,2.0,5941,2221,1922.0,0.0,400.0,2020,Green,Cape Cod,Very Good,Very Good,Built-in,Metal,Yes,No,836311
+1384,27965,1922,1973,4,2.0,5395,4191,2005.0,2.0,400.0,2018,Modern,Contemporary,Good,Very Good,Attached,Wood Shake,Yes,Yes,858940
+1385,39543,1953,1998,5,2.5,4038,2316,496.0,4.0,0.0,2019,Waterfront,Contemporary,Good,Very Good,Attached,Slate,Yes,Yes,837127
+1386,32953,1929,1981,4,2.0,3288,752,2253.0,2.0,0.0,2021,Historic,Bungalow,Excellent,Good,Attached,Tile,Yes,Yes,765435
+1387,27957,1946,2004,4,2.5,2482,4727,2473.0,2.0,0.0,2020,Hill,Ranch,Excellent,Good,Attached,Metal,Yes,Yes,678675
+1388,41252,1894,2007,4,3.0,4220,4019,43.0,2.0,0.0,2021,Waterfront,Bungalow,Good,Fair,Attached,Wood Shake,Yes,Yes,794638
+1389,23480,1999,1952,4,1.5,2479,2407,1851.0,0.0,0.0,2019,Hill,Ranch,Good,Very Good,Attached,Tile,Yes,Yes,470789
+1390,33196,2021,2018,3,4.0,3832,2410,2652.0,3.0,400.0,2020,Hill,Victorian,Good,Good,Attached,Slate,No,No,652691
+1391,14175,1888,1959,3,2.0,4273,3021,453.0,2.0,0.0,2020,Suburb,Bungalow,Good,Fair,Detached,Metal,Yes,Yes,638582
+1392,2922,1940,1974,5,1.5,3918,4349,594.0,2.0,0.0,2020,Suburb,Victorian,Excellent,Average,Detached,Wood Shake,Yes,No,737219
+1393,42109,1979,2017,4,2.0,4457,1558,1356.0,3.0,,2020,Green,Bungalow,Good,Good,Attached,Tile,Yes,Yes,717096
+1394,18025,2010,2010,4,1.0,4716,4038,506.0,4.0,500.0,2021,Valley,Victorian,Average,Good,Carport,Metal,No,Yes,769698
+1395,42060,1965,1978,5,1.5,3537,2822,793.0,2.0,500.0,2020,Valley,Modern,Fair,Fair,Attached,Slate,Yes,Yes,561855
+1396,16946,1886,1968,4,2.0,3081,686,20.0,1.0,,2021,Hill,Victorian,Fair,Average,Attached,Wood Shake,No,Yes,448085
+1397,18329,1962,1992,3,2.5,4939,1448,1399.0,3.0,400.0,2020,Historic,Ranch,Average,Average,Attached,Metal,Yes,Yes,806240
+1398,30702,1904,2015,4,3.0,4636,2790,2667.0,2.0,0.0,2020,Valley,Colonial,Average,Average,Detached,Slate,Yes,Yes,696521
+1399,5563,1996,2010,4,2.5,5128,4859,2461.0,3.0,0.0,2019,Suburb,Contemporary,Good,Very Good,Attached,Slate,No,Yes,823201
+1400,32287,1887,1992,2,1.0,5793,5117,1094.0,3.0,0.0,2021,Valley,Victorian,Average,Good,Attached,Tile,No,No,691477
+1401,48128,1937,1974,3,2.5,2119,5378,1427.0,1.0,0.0,2021,Hill,Colonial,Good,Good,Detached,Slate,Yes,Yes,430644
+1402,49224,1918,1969,3,2.5,4850,5130,1585.0,4.0,0.0,2022,Modern,Cape Cod,Average,Good,Detached,Slate,Yes,No,752211
+1403,9946,2019,1997,3,3.0,2030,709,1814.0,2.0,300.0,2019,Waterfront,Modern,Average,Average,Built-in,Asphalt,Yes,Yes,487999
+1404,28829,1995,1973,3,3.0,3617,2593,1420.0,2.0,0.0,2021,Historic,Modern,Good,Good,Built-in,Slate,No,Yes,715917
+1405,12964,1872,1960,3,3.0,2146,4038,336.0,0.0,0.0,2019,Historic,Cape Cod,Very Good,Excellent,None,Wood Shake,No,Yes,580109
+1406,37037,1958,2004,2,2.0,2140,2063,1667.0,3.0,0.0,2019,Downtown,Cape Cod,Good,Good,Attached,Metal,Yes,No,466651
+1407,37096,1999,1977,3,2.5,4444,525,909.0,2.0,,2019,Green,Cape Cod,Good,Average,Attached,Wood Shake,Yes,Yes,704498
+1408,25327,1938,2018,2,1.5,3544,674,275.0,2.0,0.0,2018,Valley,Ranch,Good,Good,None,Wood Shake,Yes,Yes,528953
+1409,30673,1875,2012,4,4.0,4875,1834,891.0,,0.0,2021,Green,Cape Cod,Average,Very Good,Detached,Tile,Yes,Yes,793885
+1410,37697,1918,2008,5,1.5,5780,821,12.0,2.0,0.0,2019,Green,Ranch,Average,Fair,Built-in,Asphalt,Yes,Yes,797633
+1411,21909,1909,1954,4,0.5,1564,4650,1026.0,2.0,0.0,2018,Historic,Victorian,Average,Average,Attached,Asphalt,No,No,443499
+1412,37135,2014,2000,3,1.5,1171,4547,973.0,3.0,,2018,Modern,Bungalow,Good,Very Good,Attached,Wood Shake,Yes,Yes,392492
+1413,40009,1892,1970,2,3.0,2202,3727,174.0,2.0,0.0,2020,Modern,Cape Cod,Good,Very Good,Attached,Metal,Yes,Yes,438482
+1414,20550,1928,1961,3,2.0,5384,2372,1408.0,3.0,0.0,2020,Suburb,Cape Cod,Good,Good,Attached,Asphalt,Yes,No,797203
+1415,22472,1988,1999,3,2.0,2110,2567,1625.0,3.0,0.0,2021,Waterfront,Modern,Average,Average,Attached,Asphalt,Yes,Yes,564524
+1416,12855,1917,1953,3,3.5,4470,832,1943.0,2.0,0.0,2020,Suburb,Colonial,Very Good,Average,Attached,Wood Shake,Yes,Yes,772262
+1417,23174,2013,1991,3,3.0,2605,3491,2288.0,2.0,0.0,2021,Valley,Bungalow,Average,Good,Detached,Asphalt,Yes,Yes,470372
+1418,14381,2016,1987,3,2.0,5359,1410,546.0,2.0,0.0,2018,Hill,Modern,Average,Very Good,Attached,Tile,Yes,No,684873
+1419,25363,1910,1974,4,1.5,4701,4996,2061.0,2.0,0.0,2018,Modern,Victorian,Average,Fair,Attached,Wood Shake,No,No,638772
+1420,8119,2008,1963,3,3.0,4204,1449,1218.0,2.0,0.0,2021,Modern,Cape Cod,Good,Average,Attached,Asphalt,No,Yes,710629
+1421,27012,1970,1981,3,3.0,4183,2575,1420.0,2.0,0.0,2020,Downtown,Modern,Average,Very Good,Attached,Asphalt,Yes,No,601389
+1422,26062,1948,1960,4,2.0,5262,3014,1454.0,1.0,0.0,2020,Downtown,Ranch,Good,Average,Attached,Asphalt,Yes,Yes,808634
+1423,12346,1986,2010,3,2.5,1298,3831,2772.0,,0.0,2021,Modern,Colonial,Very Good,Good,Attached,Wood Shake,Yes,Yes,435245
+1424,32763,2005,1967,2,1.5,1691,3529,1433.0,1.0,500.0,2022,Waterfront,Colonial,Average,Average,Attached,Metal,Yes,Yes,455114
+1425,30069,2022,1976,4,3.0,2632,600,2.0,0.0,0.0,2020,Historic,Ranch,Good,Very Good,Built-in,Slate,Yes,Yes,557823
+1426,24450,1962,2004,4,2.5,3484,5146,2738.0,2.0,500.0,2019,Historic,Cape Cod,Average,Excellent,Attached,Asphalt,Yes,Yes,622839
+1427,4011,1969,2003,4,2.0,3741,2900,1842.0,1.0,400.0,2020,Modern,Cape Cod,Good,Average,Built-in,Slate,Yes,No,616622
+1428,6153,1991,1970,3,1.0,766,3871,746.0,1.0,200.0,2022,Historic,Bungalow,Poor,Very Good,Carport,Slate,Yes,Yes,388288
+1429,30377,1917,1993,3,3.0,4098,2843,2816.0,0.0,0.0,2018,Downtown,Ranch,Excellent,Excellent,Detached,Asphalt,No,No,700971
+1430,25163,1909,1954,3,2.5,3450,852,871.0,2.0,0.0,2018,Hill,Cape Cod,Good,Excellent,Attached,Asphalt,No,Yes,577396
+1431,23092,2013,1990,2,1.5,1169,3455,494.0,3.0,0.0,2018,Historic,Colonial,Very Good,Average,Attached,Slate,No,Yes,535421
+1432,41783,1971,2008,5,2.5,2424,1518,2464.0,1.0,300.0,2020,Green,Cape Cod,Average,Good,Detached,Metal,Yes,Yes,507009
+1433,10242,1943,2003,4,2.5,4685,1679,1414.0,2.0,400.0,2018,Suburb,Victorian,Very Good,Average,None,Slate,No,Yes,812488
+1434,49575,1906,1971,3,2.0,2331,4036,627.0,2.0,400.0,2022,Modern,Cape Cod,Very Good,Average,None,Metal,No,No,479630
+1435,49894,2018,2014,4,2.5,1474,4150,1075.0,1.0,300.0,2022,Historic,Bungalow,Very Good,Good,Attached,Tile,No,Yes,583919
+1436,3062,1901,2013,3,2.5,3712,3002,,2.0,0.0,2020,Green,Contemporary,Very Good,Average,Detached,Metal,Yes,No,700741
+1437,33287,1949,2020,5,3.5,5932,4319,1487.0,1.0,0.0,2019,Hill,Modern,Average,Good,Carport,Wood Shake,No,No,850447
+1438,17150,1955,1953,2,1.0,3203,1479,45.0,2.0,0.0,2020,Modern,Contemporary,Good,Good,Built-in,Asphalt,Yes,Yes,523120
+1439,13412,1984,2014,1,1.0,2186,5334,,0.0,0.0,2018,Green,Victorian,Good,Very Good,Attached,Tile,Yes,Yes,397582
+1440,25358,1896,1964,3,1.5,4719,1476,2057.0,4.0,500.0,2020,Waterfront,Contemporary,Good,Very Good,Attached,Slate,Yes,Yes,775979
+1441,46720,1959,1971,4,2.5,4927,1871,663.0,0.0,0.0,2022,Waterfront,Cape Cod,Very Good,Average,Attached,Metal,No,Yes,922559
+1442,40190,1885,1996,4,2.5,1629,2780,572.0,2.0,400.0,2020,Green,Bungalow,Average,Good,Attached,Tile,No,Yes,344026
+1443,1781,1973,1995,2,3.0,3712,5076,,3.0,400.0,2020,Downtown,Colonial,Average,Good,Built-in,Wood Shake,Yes,Yes,574042
+1444,48604,2021,1963,3,2.5,5724,607,,0.0,0.0,2019,Hill,Colonial,Average,Average,None,Metal,Yes,Yes,811526
+1445,34221,1954,1999,3,2.0,2205,1472,1621.0,2.0,200.0,2022,Green,Victorian,Very Good,Poor,Carport,Slate,Yes,Yes,553726
+1446,41685,1981,1969,3,4.0,5429,2126,2696.0,2.0,0.0,2021,Suburb,Contemporary,Excellent,Very Good,Attached,Slate,Yes,Yes,889866
+1447,2824,2002,1999,5,1.5,3644,1203,912.0,2.0,0.0,2021,Hill,Bungalow,Good,Fair,Built-in,Metal,Yes,Yes,635780
+1448,36188,1890,1982,2,3.0,3519,1374,639.0,1.0,0.0,2022,Suburb,Modern,Good,Very Good,Attached,Wood Shake,Yes,Yes,591503
+1449,16348,1899,2008,3,2.0,5858,4309,2663.0,0.0,300.0,2021,Suburb,Cape Cod,Good,Very Good,Detached,Asphalt,No,No,723967
+1450,36411,1942,1992,4,2.5,1884,2911,2745.0,2.0,0.0,2018,Hill,Contemporary,Good,Good,Detached,Asphalt,Yes,Yes,513780
+1451,39204,1934,1961,3,2.5,988,2607,908.0,2.0,500.0,2021,Modern,Contemporary,Average,Very Good,Attached,Slate,Yes,Yes,308787
+1452,35308,1944,1989,4,2.5,2511,4053,2225.0,2.0,0.0,2018,Valley,Modern,Good,Average,Attached,Wood Shake,No,No,551687
+1453,1360,1995,1969,4,1.5,1227,1773,868.0,1.0,0.0,2022,Hill,Ranch,Good,Very Good,Attached,Slate,No,Yes,346753
+1454,10430,1990,1987,2,2.0,1616,1059,1029.0,2.0,300.0,2021,Green,Cape Cod,Good,Very Good,Attached,Asphalt,No,No,349464
+1455,19323,1992,1952,5,2.0,2408,616,852.0,2.0,400.0,2021,Modern,Victorian,Fair,Fair,Carport,Slate,Yes,Yes,529824
+1456,46380,1890,1977,4,3.0,4274,5469,306.0,2.0,0.0,2018,Suburb,Cape Cod,Very Good,Good,Attached,Metal,No,No,725908
+1457,14650,2013,2005,3,2.0,4019,3546,2595.0,2.0,0.0,2018,Modern,Bungalow,Very Good,Good,Attached,Metal,Yes,Yes,676672
+1458,25654,1991,1962,3,3.0,2106,543,2374.0,2.0,0.0,2020,Modern,Victorian,Good,Poor,Attached,Wood Shake,No,No,480044
+1459,46486,1932,2015,3,2.0,1941,1008,1816.0,2.0,0.0,2019,Historic,Modern,Very Good,Excellent,Carport,Asphalt,No,Yes,507128
+1460,29445,1901,1986,4,2.0,5906,3939,394.0,1.0,200.0,2021,Green,Bungalow,Good,Average,Attached,Wood Shake,No,No,861564
